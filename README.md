@@ -2,6 +2,8 @@
 
 A tool for collecting feature history and timeline data from Azure DevOps work items.
 
+👉 [Quick Start Guide](QUICKSTART.md) for minimal setup instructions.
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) (v14 or higher)
