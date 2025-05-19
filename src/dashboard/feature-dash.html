@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Timeline Dashboard</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --secondary-color: #64748b;
+            --bg-light: #f8fafc;
+            --bg-dark: #1e293b;
+            --text-light: #334155;
+            --text-dark: #f1f5f9;
+            --timeline-bg-light: #e2e8f0;
+            --timeline-bg-dark: #334155;
+            --success-color: #22c55e;
+            --warning-color: #eab308;
+            --danger-color: #ef4444;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, sans-serif;
+            background: var(--bg-light);
+            color: var(--text-light);
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        body.dark-mode {
+            background: var(--bg-dark);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .controls {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .theme-toggle {
+            background: none;
+            border: 2px solid var(--secondary-color);
+            color: var(--text-light);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .dark-mode .theme-toggle {
+            color: var(--text-dark);
+        }
+
+        .filters {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        select, input {
+            padding: 0.5rem;
+            border: 1px solid var(--secondary-color);
+            border-radius: 0.5rem;
+            background: var(--bg-light);
+            color: var(--text-light);
+        }
+
+        .dark-mode select,
+        .dark-mode input {
+            background: var(--bg-dark);
+            color: var(--text-dark);
+        }
+
+        .timeline-container {
+            overflow-x: auto;
+            margin-bottom: 2rem;
+            padding: 1rem;
+            background: var(--timeline-bg-light);
+            border-radius: 0.5rem;
+        }
+
+        .dark-mode .timeline-container {
+            background: var(--timeline-bg-dark);
+        }
+
+        .timeline {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .feature-row {
+            display: flex;
+            align-items: center;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 0.5rem;
+            margin-bottom: 0.5rem;
+            transition: transform 0.2s;
+        }
+
+        .dark-mode .feature-row {
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-row:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-info {
+            flex: 0 0 200px;
+            padding-right: 1rem;
+        }
+
+        .feature-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-meta {
+            font-size: 0.875rem;
+            color: var(--secondary-color);
+        }
+
+        .transition-timeline {
+            flex: 1;
+            position: relative;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .transition-point {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            transform: translateX(-50%);
+            cursor: pointer;
+        }
+
+        .transition-line {
+            position: absolute;
+            height: 4px;
+            background: var(--secondary-color);
+        }
+
+        .tooltip {
+            position: absolute;
+            background: var(--bg-light);
+            color: var(--text-light);
+            padding: 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.875rem;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.2s;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            z-index: 10;
+            white-space: nowrap;
+        }
+
+        .dark-mode .tooltip {
+            background: var(--bg-dark);
+            color: var(--text-dark);
+        }
+
+        .transition-point:hover .tooltip {
+            opacity: 1;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .dark-mode .stat-card {
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .stat-title {
+            font-size: 0.875rem;
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+
+            .dashboard-header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .feature-info {
+                flex: 0 0 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-header">
+            <h1>Feature Timeline Dashboard</h1>
+            <div class="controls">
+                <button class="theme-toggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
+            </div>
+        </div>
+
+        <div class="filters">
+            <select id="productAreaFilter" onchange="filterFeatures()">
+                <option value="">All Product Areas</option>
+            </select>
+            <select id="stateFilter" onchange="filterFeatures()">
+                <option value="">All States</option>
+            </select>
+            <select id="sortBy" onchange="sortFeatures()">
+                <option value="date">Sort by Date</option>
+                <option value="duration">Sort by Duration</option>
+                <option value="transitions">Sort by Transitions</option>
+            </select>
+        </div>
+
+        <div class="stats" id="statsContainer">
+            <!-- Stats will be populated by JavaScript -->
+        </div>
+
+        <div class="timeline-container">
+            <div class="timeline" id="timelineContainer">
+                <!-- Timeline will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Global state
+        let featureData = null;
+        let filteredFeatures = [];
+
+        // Fetch and initialize data
+        async function initDashboard() {
+            try {
+                const response = await fetch('../../feature-timelines.json');
+                featureData = await response.json();
+                filteredFeatures = [...featureData.features];
+                
+                // Initialize filters
+                initializeFilters();
+                
+                // Render initial view
+                renderTimeline();
+                updateStats();
+            } catch (error) {
+                console.error('Error loading feature data:', error);
+            }
+        }
+
+        // Initialize filter options
+        function initializeFilters() {
+            const productAreas = new Set();
+            const states = new Set();
+
+            featureData.features.forEach(feature => {
+                productAreas.add(feature.productArea);
+                states.add(feature.currentState);
+            });
+
+            const productAreaFilter = document.getElementById('productAreaFilter');
+            const stateFilter = document.getElementById('stateFilter');
+
+            productAreas.forEach(area => {
+                const option = document.createElement('option');
+                option.value = area;
+                option.textContent = area;
+                productAreaFilter.appendChild(option);
+            });
+
+            states.forEach(state => {
+                const option = document.createElement('option');
+                option.value = state;
+                option.textContent = state;
+                stateFilter.appendChild(option);
+            });
+        }
+
+        // Filter features based on selected criteria
+        function filterFeatures() {
+            const productArea = document.getElementById('productAreaFilter').value;
+            const state = document.getElementById('stateFilter').value;
+
+            filteredFeatures = featureData.features.filter(feature => {
+                if (productArea && feature.productArea !== productArea) return false;
+                if (state && feature.currentState !== state) return false;
+                return true;
+            });
+
+            renderTimeline();
+            updateStats();
+        }
+
+        // Sort features based on selected criteria
+        function sortFeatures() {
+            const sortBy = document.getElementById('sortBy').value;
+
+            filteredFeatures.sort((a, b) => {
+                switch (sortBy) {
+                    case 'date':
+                        return new Date(b.transitions[0].timestamp) - new Date(a.transitions[0].timestamp);
+                    case 'duration':
+                        return getTotalDuration(b) - getTotalDuration(a);
+                    case 'transitions':
+                        return b.transitions.length - a.transitions.length;
+                    default:
+                        return 0;
+                }
+            });
+
+            renderTimeline();
+        }
+
+        // Calculate total duration for a feature
+        function getTotalDuration(feature) {
+            return feature.transitions.reduce((total, t) => total + (t.duration || 0), 0);
+        }
+
+        // Render the timeline visualization
+        function renderTimeline() {
+            const container = document.getElementById('timelineContainer');
+            container.innerHTML = '';
+
+            const timeRange = getTimeRange();
+            const timeScale = width => (date) => {
+                const percent = (date - timeRange.start) / (timeRange.end - timeRange.start);
+                return percent * width;
+            };
+
+            filteredFeatures.forEach(feature => {
+                const row = document.createElement('div');
+                row.className = 'feature-row';
+
+                const info = document.createElement('div');
+                info.className = 'feature-info';
+                info.innerHTML = `
+                    <div class="feature-title">${feature.title}</div>
+                    <div class="feature-meta">
+                        ${feature.productArea}<br>
+                        ID: ${feature.id}
+                    </div>
+                `;
+
+                const timeline = document.createElement('div');
+                timeline.className = 'transition-timeline';
+
+                // Calculate timeline width based on container
+                const timelineWidth = timeline.offsetWidth || 800;
+                const scale = timeScale(timelineWidth);
+
+                feature.transitions.forEach((t, i) => {
+                    if (i < feature.transitions.length - 1) {
+                        const line = document.createElement('div');
+                        line.className = 'transition-line';
+                        const start = scale(new Date(t.timestamp));
+                        const end = scale(new Date(feature.transitions[i + 1].timestamp));
+                        line.style.left = `${start}px`;
+                        line.style.width = `${end - start}px`;
+                        timeline.appendChild(line);
+                    }
+
+                    const point = document.createElement('div');
+                    point.className = 'transition-point';
+                    point.style.left = `${scale(new Date(t.timestamp))}px`;
+                    
+                    const tooltip = document.createElement('div');
+                    tooltip.className = 'tooltip';
+                    tooltip.innerHTML = `
+                        ${new Date(t.timestamp).toLocaleDateString()}<br>
+                        ${t.fromColumn || 'Start'} → ${t.toColumn}<br>
+                        Duration: ${t.duration?.toFixed(1) || 0} days
+                    `;
+                    
+                    point.appendChild(tooltip);
+                    timeline.appendChild(point);
+                });
+
+                row.appendChild(info);
+                row.appendChild(timeline);
+                container.appendChild(row);
+            });
+        }
+
+        // Get the full time range for the timeline
+        function getTimeRange() {
+            let start = new Date();
+            let end = new Date(0);
+
+            filteredFeatures.forEach(feature => {
+                feature.transitions.forEach(t => {
+                    const date = new Date(t.timestamp);
+                    if (date < start) start = date;
+                    if (date > end) end = date;
+                });
+            });
+
+            // Add some padding to the range
+            start = new Date(start.setDate(start.getDate() - 5));
+            end = new Date(end.setDate(end.getDate() + 5));
+
+            return { start, end };
+        }
+
+        // Update statistics
+        function updateStats() {
+            const statsContainer = document.getElementById('statsContainer');
+            
+            const stats = {
+                totalFeatures: filteredFeatures.length,
+                avgDuration: calculateAverageDuration(),
+                completedFeatures: filteredFeatures.filter(f => f.currentState === 'Done').length,
+                activeFeatures: filteredFeatures.filter(f => f.currentState === 'Active').length
+            };
+
+            statsContainer.innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-title">Total Features</div>
+                    <div class="stat-value">${stats.totalFeatures}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Average Duration (days)</div>
+                    <div class="stat-value">${stats.avgDuration.toFixed(1)}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Completed Features</div>
+                    <div class="stat-value">${stats.completedFeatures}</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Active Features</div>
+                    <div class="stat-value">${stats.activeFeatures}</div>
+                </div>
+            `;
+        }
+
+        // Calculate average duration across all features
+        function calculateAverageDuration() {
+            const totalDuration = filteredFeatures.reduce((sum, feature) => {
+                return sum + getTotalDuration(feature);
+            }, 0);
+            return totalDuration / filteredFeatures.length;
+        }
+
+        // Toggle dark/light theme
+        function toggleTheme() {
+            document.body.classList.toggle('dark-mode');
+        }
+
+        // Initialize the dashboard when the page loads
+        document.addEventListener('DOMContentLoaded', initDashboard);
+
+        // Handle window resize
+        let resizeTimeout;
+        window.addEventListener('resize', () => {
+            clearTimeout(resizeTimeout);
+            resizeTimeout = setTimeout(() => {
+                renderTimeline();
+            }, 250);
+        });
+    </script>
+</body>
+</html>
