@@ -154,18 +154,18 @@ export class FeatureTimelineCollector {
         );
     }
 
-    /**
-     * Calculate duration between transitions in hours
-     */
-    private calculateDuration(startDate: string | null, endDate: string): number {
-        if (!startDate) return 0;
+   /**
+    * Calculate duration between transitions in days
+    */
+   private calculateDuration(startDate: string | null, endDate: string): number {
+       if (!startDate) return 0;
 
-        const start = new Date(startDate).getTime();
-        const end = new Date(endDate).getTime();
-        const diffHours = (end - start) / (1000 * 60 * 60);
-        
-        return Math.round(diffHours * 100) / 100; // Round to 2 decimal places
-    }
+       const start = new Date(startDate).getTime();
+       const end = new Date(endDate).getTime();
+       const diffDays = (end - start) / (1000 * 60 * 60 * 24);
+       
+       return Math.round(diffDays * 100) / 100; // Round to 2 decimal places
+   }
 
     /**
      * Save the collected data to feature-timelines.json

@@ -17,6 +17,7 @@
             --success-color: #22c55e;
             --warning-color: #eab308;
             --danger-color: #ef4444;
+            --danger-bg: rgba(239, 68, 68, 0.1);
         }
 
         body {
@@ -110,7 +111,24 @@
             background: rgba(255, 255, 255, 0.8);
             border-radius: 0.5rem;
             margin-bottom: 0.5rem;
-            transition: transform 0.2s;
+            transition: all 0.2s;
+            border-left: 4px solid transparent;
+        }
+
+        .feature-row.at-risk {
+            background: var(--danger-bg);
+            border-left-color: var(--danger-color);
+        }
+
+        .days-stuck {
+            display: inline-block;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-top: 0.25rem;
+            background: var(--danger-color);
+            color: white;
         }
 
         .dark-mode .feature-row {
@@ -247,6 +265,7 @@
                 <option value="">All States</option>
             </select>
             <select id="sortBy" onchange="sortFeatures()">
+                <option value="at-risk">Sort by Risk (Stuck Features First)</option>
                 <option value="date">Sort by Date</option>
                 <option value="duration">Sort by Duration</option>
                 <option value="transitions">Sort by Transitions</option>
@@ -330,12 +349,37 @@
             updateStats();
         }
 
+        // Calculate days since last transition
+        function getDaysSinceLastTransition(feature) {
+            const lastTransition = feature.transitions[feature.transitions.length - 1];
+            const lastDate = new Date(lastTransition.timestamp);
+            const now = new Date();
+            const diffTime = Math.abs(now - lastDate);
+            return Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+        }
+
+        // Check if feature is at risk (stuck for 20+ days)
+        function isAtRisk(feature) {
+            if (feature.currentState === 'Done') return false;
+            return getDaysSinceLastTransition(feature) >= 20;
+        }
+
         // Sort features based on selected criteria
         function sortFeatures() {
             const sortBy = document.getElementById('sortBy').value;
 
             filteredFeatures.sort((a, b) => {
                 switch (sortBy) {
+                    case 'at-risk':
+                        // Sort by at-risk status first, then by days stuck
+                        const aRisk = isAtRisk(a);
+                        const bRisk = isAtRisk(b);
+                        if (aRisk && !bRisk) return -1;
+                        if (!aRisk && bRisk) return 1;
+                        if (aRisk && bRisk) {
+                            return getDaysSinceLastTransition(b) - getDaysSinceLastTransition(a);
+                        }
+                        return new Date(b.transitions[0].timestamp) - new Date(a.transitions[0].timestamp);
                     case 'date':
                         return new Date(b.transitions[0].timestamp) - new Date(a.transitions[0].timestamp);
                     case 'duration':
@@ -369,6 +413,11 @@
             filteredFeatures.forEach(feature => {
                 const row = document.createElement('div');
                 row.className = 'feature-row';
+                
+                const daysStuck = getDaysSinceLastTransition(feature);
+                if (isAtRisk(feature)) {
+                    row.classList.add('at-risk');
+                }
 
                 const info = document.createElement('div');
                 info.className = 'feature-info';
@@ -377,6 +426,7 @@
                     <div class="feature-meta">
                         ${feature.productArea}<br>
                         ID: ${feature.id}
+                        ${isAtRisk(feature) ? `<div class="days-stuck">Stuck for ${daysStuck} days</div>` : ''}
                     </div>
                 `;
 
@@ -448,7 +498,8 @@
                 totalFeatures: filteredFeatures.length,
                 avgDuration: calculateAverageDuration(),
                 completedFeatures: filteredFeatures.filter(f => f.currentState === 'Done').length,
-                activeFeatures: filteredFeatures.filter(f => f.currentState === 'Active').length
+                activeFeatures: filteredFeatures.filter(f => f.currentState === 'Active').length,
+                atRiskFeatures: filteredFeatures.filter(f => isAtRisk(f)).length
             };
 
             statsContainer.innerHTML = `
@@ -459,6 +510,10 @@
                 <div class="stat-card">
                     <div class="stat-title">Average Duration (days)</div>
                     <div class="stat-value">${stats.avgDuration.toFixed(1)}</div>
+                </div>
+                <div class="stat-card" style="border-left: 4px solid var(--danger-color)">
+                    <div class="stat-title">At Risk Features</div>
+                    <div class="stat-value">${stats.atRiskFeatures}</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-title">Completed Features</div>

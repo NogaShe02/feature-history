@@ -158,16 +158,21 @@ Note: The dashboard HTML file is located in the `src/dashboard/` directory. The 
 - Filter features by product area
 - Filter by current state
 - Sort features by:
+  - Risk (stuck features first)
   - Date
   - Duration
   - Number of transitions
 - Real-time statistics including:
   - Total features
   - Average duration
+  - At-risk features count
   - Completed features count
   - Active features count
 
 #### User Experience
+- Visual indicators for at-risk features
+  - Red highlighting for features stuck over 20 days
+  - "Stuck for X days" badges showing stagnation duration
 - Dark/light theme toggle for comfortable viewing
 - Responsive layout for desktop and mobile
 - Interactive hover states for detailed information
@@ -183,6 +188,7 @@ Note: The dashboard HTML file is located in the `src/dashboard/` directory. The 
 
 The visualization helps analyze feature timelines by:
 - Identifying bottlenecks in feature development
+- Highlighting features that need attention (stuck > 20 days)
 - Comparing feature completion times
 - Tracking state transition patterns
 - Monitoring active vs completed features
