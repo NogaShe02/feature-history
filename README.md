@@ -54,32 +54,60 @@ NODE_ENV=development
 LOG_LEVEL=info
 ```
 
-## Running the Application
+## Usage Workflow
 
-### Development Mode
+1. **Collect Feature Data**
+   - For development: `npm run dev`
+   - For production: `npm run build` followed by `npm start`
+   
+   This will generate the `feature-timelines.json` file with your feature data.
 
-Run the application with hot-reloading:
-```bash
-npm run dev
-```
+2. **View the Dashboard**
+   - Run: `npm run serve`
+   - Open: http://localhost:8080/feature-dash.html
+   
+   The dashboard will display your collected feature data in an interactive visualization.
 
-### Production Mode
+## Commands Overview
 
-1. Build the application:
-```bash
-npm run build
-```
+This application has two main components:
+1. **Data Collector**: Fetches and processes feature data from Azure DevOps
+2. **Dashboard**: Visualizes the collected data
 
-2. Start the application:
-```bash
-npm start
-```
+### Data Collection Commands
 
-## Available Scripts
+- `npm run dev`
+  - Purpose: Development mode for data collection
+  - What it does:
+    - Runs the TypeScript code directly using ts-node
+    - Watches for code changes and reloads automatically
+    - Fetches data from Azure DevOps
+    - Generates feature-timelines.json
+  - Use when: Developing or making one-time data collection
 
-- `npm run build` - Compiles TypeScript code
-- `npm run start` - Runs the compiled application
-- `npm run dev` - Runs the application in development mode with hot-reloading
+- `npm run build`
+  - Purpose: Compiles the TypeScript code
+  - What it does: Creates JavaScript files in the dist/ directory
+  - Use when: Preparing for production deployment
+
+- `npm start`
+  - Purpose: Production mode for data collection
+  - What it does:
+    - Runs the compiled JavaScript code
+    - Fetches data from Azure DevOps
+    - Generates feature-timelines.json
+  - Use when: Running in production environment
+
+### Dashboard Commands
+
+- `npm run serve`
+  - Purpose: Starts the dashboard web server
+  - What it does:
+    - Starts a local HTTP server on port 8080
+    - Serves the feature timeline visualization dashboard
+    - Disables caching for development convenience
+  - Use when: Viewing the feature timeline visualization
+  - Access at: http://localhost:8080/feature-dash.html
 
 ## Features
 
@@ -91,14 +119,14 @@ npm start
 
 ## Data Collection
 
-After setting up your environment variables, run the tool to collect feature data:
-```bash
-npm run dev
-```
-
-This will:
+After setting up your environment variables, the tool will:
 1. Fetch work item data from Azure DevOps
-2. Generate feature history data in `feature-timelines.json`
+2. Process and analyze the work item transitions
+3. Generate feature history data in `feature-timelines.json`
+
+For detailed command usage, see the [Commands Overview](#commands-overview) section above.
+
+Note: Make sure to run the data collection command before viewing the dashboard, as the dashboard requires the `feature-timelines.json` file to be present.
 
 ## Feature Timeline Dashboard
 
@@ -111,8 +139,10 @@ npm run serve
 
 2. Open your browser and navigate to:
 ```
-http://localhost:8080/feature-dash.html
+http://localhost:8080/src/dashboard/feature-dash.html
 ```
+
+Note: The dashboard HTML file is located in the `src/dashboard/` directory. The server will automatically serve files from the project root, so make sure to include the full path when accessing the dashboard.
 
 ### Dashboard Features
 
