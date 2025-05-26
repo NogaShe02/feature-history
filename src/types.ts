@@ -9,6 +9,8 @@ export interface WorkItemFields {
     'System.ChangedDate': string;
     'Microsoft.VSTS.Common.ActivatedBy'?: { displayName: string };
     'Microsoft.VSTS.Scheduling.TargetDate'?: string;
+    // Allow any custom field
+    [key: string]: any;
 }
 
 export interface Identity {
@@ -81,6 +83,7 @@ export interface Feature {
     productArea: string;
     createdBy: string;
     engineeringOwner: string;
+    pmOwner: string;
     targetDate: string;
 }
 

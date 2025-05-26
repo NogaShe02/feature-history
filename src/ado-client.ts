@@ -141,11 +141,9 @@ export class ADOClient {
             `[${order.field}] ${order.descending ? 'DESC' : 'ASC'}`
         ).join(', ') || '[System.Id] ASC';
 
-        // Construct WIQL query
+        // Construct WIQL query - using * to get all fields
         return `
-            SELECT [System.Id], [System.Title], [System.State], [System.BoardColumn],
-                   [System.AreaPath], [System.CreatedBy], [System.ChangedDate],
-                   [Microsoft.VSTS.Common.ActivatedBy], [Microsoft.VSTS.Scheduling.TargetDate]
+            SELECT *
             FROM WorkItems
             WHERE ${conditions.join(' AND ')}
             ORDER BY ${orderBy}

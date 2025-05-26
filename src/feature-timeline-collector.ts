@@ -21,6 +21,7 @@ interface Feature {
     productArea: string;
     createdBy: string;
     engineeringOwner: string;
+    pmOwner: string;
     targetDate: string;
 }
 
@@ -94,6 +95,10 @@ export class FeatureTimelineCollector {
             // Process transitions
             const transitions = this.processTransitions(revisions);
 
+            // Get the latest owner information from the most recent revision
+            const latestRevision = revisions[revisions.length - 1] || workItem;
+            const ownerFields = this.extractOwnerFields(latestRevision.fields);
+
             // Create feature object
             const feature: Feature = {
                 id: workItem.id,
@@ -103,7 +108,8 @@ export class FeatureTimelineCollector {
                 currentColumn: workItem.fields['System.BoardColumn'],
                 productArea: workItem.fields['System.AreaPath'],
                 createdBy: workItem.fields['System.CreatedBy'].displayName,
-                engineeringOwner: workItem.fields['Microsoft.VSTS.Common.ActivatedBy']?.displayName || '',
+                engineeringOwner: ownerFields.engineeringOwner,
+                pmOwner: ownerFields.pmOwner,
                 targetDate: workItem.fields['Microsoft.VSTS.Scheduling.TargetDate'] || '',
             };
 
@@ -166,6 +172,28 @@ export class FeatureTimelineCollector {
        
        return Math.round(diffDays * 100) / 100; // Round to 2 decimal places
    }
+
+    /**
+     * Extract owner fields from work item fields
+     */
+    private extractOwnerFields(fields: any): { engineeringOwner: string; pmOwner: string } {
+        const getFieldValue = (fieldName: string): string => {
+            const field = fields[fieldName];
+            if (!field) return '';
+            
+            if (typeof field === 'object' && field.displayName) {
+                return field.displayName;
+            } else if (typeof field === 'string') {
+                return field;
+            }
+            return '';
+        };
+
+        return {
+            engineeringOwner: getFieldValue('Custom.Engineering_Owner'),
+            pmOwner: getFieldValue('Custom.PM_Owner')
+        };
+    }
 
     /**
      * Save the collected data to feature-timelines.json

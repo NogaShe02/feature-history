@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Timeline Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: auto repeat(5, 1fr);
+            gap: 1px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+        }
+        .row-header {
+            padding: 10px;
+            font-weight: bold;
+            text-align: left;
+            background-color: #f8f8f8;
+        }
+        .cell {
+            padding: 10px;
+            text-align: center;
+            background-color: white;
+            position: relative;
+        }
+        .feature-count {
+            cursor: pointer;
+            padding: 5px 10px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 3px;
+        }
+        .dropdown {
+            display: none;
+            position: absolute;
+            background-color: white;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            padding: 10px;
+            z-index: 1000;
+            text-align: left;
+            min-width: 250px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .feature-item {
+            margin: 5px 0;
+            padding: 5px;
+            border-bottom: 1px solid #eee;
+        }
+        .stage-private { color: #6b46c1; }
+        .stage-public { color: #2b6cb0; }
+        .stage-ga { color: #2f855a; }
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="row-header"></div>
+        <div class="cell">Jan</div>
+        <div class="cell">Feb</div>
+        <div class="cell">Mar</div>
+        <div class="cell">Apr</div>
+        <div class="cell">May</div>
+    <div class="row-header stage-private">Private Preview</div>
+    <div class="cell" id="private-jan">
+        <span class="feature-count" onclick="toggleDropdown('private-jan-list')">1</span>
+        <div class="dropdown" id="private-jan-list">
+            <div class="feature-item">Active user of resources with recommendations (PM: Maayan Naaman Rand)</div>
+        </div>
+    </div>
+    <div class="cell" id="private-feb">
+        <span class="feature-count" onclick="toggleDropdown('private-feb-list')">2</span>
+        <div class="dropdown" id="private-feb-list">
+            <div class="feature-item">Runtime vulnerability assessment for container images (PM: Maya Herskovic)</div>
+            <div class="feature-item">Threat Protection for AI Apps in Azure (PM: Shiran Horev)</div>
+        </div>
+    </div>
+    <div class="cell" id="private-mar"></div>
+    <div class="cell" id="private-apr">
+        <span class="feature-count" onclick="toggleDropdown('private-apr-list')">1</span>
+        <div class="dropdown" id="private-apr-list">
+            <div class="feature-item">DevOps: Comprehensive DevOps inventory (PM: Lara Goldstein)</div>
+        </div>
+    </div>
+    <div class="cell" id="private-may">
+        <span class="feature-count" onclick="toggleDropdown('private-may-list')">1</span>
+        <div class="dropdown" id="private-may-list">
+            <div class="feature-item">D4AI - Purview Onboarding for Azure AI (PM: Liran Levy)</div>
+        </div>
+    </div>
+
+    <div class="row-header stage-public">Public Preview</div>
+    <div class="cell" id="public-jan">
+        <span class="feature-count" onclick="toggleDropdown('public-jan-list')">3</span>
+        <div class="dropdown" id="public-jan-list">
+            <div class="feature-item">MDE resource Health (PM: Noga Shemer)</div>
+            <div class="feature-item">DevOps: Defender for Cloud CLI platform (PM: Charles Oxyer)</div>
+            <div class="feature-item">DevOps: C2C End-to-End Secrets Mapping (PM: Charles Oxyer)</div>
+        </div>
+    </div>
+    <div class="cell" id="public-feb">
+        <span class="feature-count" onclick="toggleDropdown('public-feb-list')">1</span>
+        <div class="dropdown" id="public-feb-list">
+            <div class="feature-item">Threat Protection for AI Apps in Azure (PM: Shiran Horev)</div>
+        </div>
+    </div>
+    <div class="cell" id="public-mar">
+        <span class="feature-count" onclick="toggleDropdown('public-mar-list')">2</span>
+        <div class="dropdown" id="public-mar-list">
+            <div class="feature-item">VA in external registries - Jfrog Artifactory (PM: Beatriss Kovernaig)</div>
+            <div class="feature-item">MDC Cost Calculator (PM: Yotam Atad)</div>
+        </div>
+    </div>
+    <div class="cell" id="public-apr"></div>
+    <div class="cell" id="public-may">
+        <span class="feature-count" onclick="toggleDropdown('public-may-list')">1</span>
+        <div class="dropdown" id="public-may-list">
+            <div class="feature-item">AI-SPM in GCP (PM: Asaf Nakash)</div>
+        </div>
+    </div>
+
+    <div class="row-header stage-ga">GA</div>
+    <div class="cell" id="ga-jan"></div>
+    <div class="cell" id="ga-feb"></div>
+    <div class="cell" id="ga-mar">
+        <span class="feature-count" onclick="toggleDropdown('ga-mar-list')">3</span>
+        <div class="dropdown" id="ga-mar-list">
+            <div class="feature-item">Storage: On-demand malware scanning (PM: Eitan Shteinberg)</div>
+            <div class="feature-item">Large files support in DF-Storage malware scanning (PM: Eitan Shteinberg)</div>
+            <div class="feature-item">Agentless Azure CMK (PM: Omer Chechik)</div>
+        </div>
+    </div>
+    <div class="cell" id="ga-apr">
+        <span class="feature-count" onclick="toggleDropdown('ga-apr-list')">1</span>
+        <div class="dropdown" id="ga-apr-list">
+            <div class="feature-item">Extend data security dashboard (PM: Maayan Naaman Rand)</div>
+        </div>
+    </div>
+    <div class="cell" id="ga-may">
+        <span class="feature-count" onclick="toggleDropdown('ga-may-list')">3</span>
+        <div class="dropdown" id="ga-may-list">
+            <div class="feature-item">MDC Cost Calculator (PM: Yotam Atad)</div>
+            <div class="feature-item">Copilot in MDC (PM: Asaf Nakash)</div>
+            <div class="feature-item">Defender for SQL vNext (PM: Tal Berdah)</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    function toggleDropdown(id) {
+        const dropdowns = document.getElementsByClassName('dropdown');
+        Array.from(dropdowns).forEach(dropdown => {
+            if (dropdown.id !== id) {
+                dropdown.style.display = 'none';
+            }
+        });
+
+        const dropdown = document.getElementById(id);
+        dropdown.style.display = dropdown.style.display === 'block' ? 'none' : 'block';
+    }
+
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', function(event) {
+        if (!event.target.classList.contains('feature-count')) {
+            const dropdowns = document.getElementsByClassName('dropdown');
+            Array.from(dropdowns).forEach(dropdown => {
+                dropdown.style.display = 'none';
+            });
+        }
+    });
+</script>
+</body>
+</html>

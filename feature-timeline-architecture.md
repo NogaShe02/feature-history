@@ -33,6 +33,7 @@ The following JSON structure is used in feature-timelines.json:
       "productArea": string,
       "createdBy": string,
       "engineeringOwner": string,
+      "pmOwner": string,
       "targetDate": string (ISO date),
       "totalDuration": number,
       "startDate": string (ISO date),
