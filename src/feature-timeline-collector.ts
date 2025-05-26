@@ -1,38 +1,7 @@
 import * as fs from 'fs/promises';
 import * as path from 'path';
 import { ADOClient } from './ado-client';
-import { WorkItem, WorkItemRevision } from './types';
-
-interface Transition {
-    timestamp: string;
-    fromState: string | null;
-    toState: string;
-    fromColumn: string | null;
-    toColumn: string;
-    duration: number;
-}
-
-interface Feature {
-    id: number;
-    title: string;
-    transitions: Transition[];
-    currentState: string;
-    currentColumn: string;
-    productArea: string;
-    createdBy: string;
-    engineeringOwner: string;
-    pmOwner: string;
-    targetDate: string;
-}
-
-interface TimelineData {
-    features: Feature[];
-    metadata: {
-        lastUpdated: string;
-        projectName: string;
-        totalFeatures: number;
-    };
-}
+import { WorkItem, WorkItemRevision, Feature, TimelineData, RoadmapFeature, RoadmapData, Transition } from './types';
 
 export class FeatureTimelineCollector {
     private readonly projectName = "CESEC-Shiproom";
@@ -196,9 +165,104 @@ export class FeatureTimelineCollector {
     }
 
     /**
-     * Save the collected data to feature-timelines.json
+     * Map feature transitions to roadmap timeline
+     */
+    private mapFeatureToRoadmap(feature: Feature): RoadmapFeature {
+        const stageTimeline: any = {};
+        
+        // Find first transition to each stage
+        feature.transitions.forEach(transition => {
+            const stage = this.detectStageFromColumn(transition.toColumn);
+            if (stage && !stageTimeline[stage]) {
+                stageTimeline[stage] = this.formatToMonthYear(transition.timestamp);
+            }
+        });
+        
+        return {
+            id: feature.id,
+            title: feature.title,
+            pmOwner: feature.pmOwner,
+            engineeringOwner: feature.engineeringOwner,
+            productArea: feature.productArea,
+            stageTimeline
+        };
+    }
+
+    /**
+     * Detect stage from column name
+     */
+    private detectStageFromColumn(columnName: string | null): string | null {
+        if (!columnName) return null;
+        const lower = columnName.toLowerCase();
+        if (lower.includes('private')) return 'privatePreview';
+        if (lower.includes('public')) return 'publicPreview';
+        if (lower.includes('ga') || lower.includes('general availability')) return 'ga';
+        return null;
+    }
+
+    /**
+     * Format timestamp to YYYY-MM
+     */
+    private formatToMonthYear(timestamp: string): string {
+        const date = new Date(timestamp);
+        const year = date.getFullYear();
+        const month = String(date.getMonth() + 1).padStart(2, '0');
+        return `${year}-${month}`;
+    }
+
+    /**
+     * Generate pre-processed roadmap grid
+     */
+    private generateRoadmapGrid(features: RoadmapFeature[]): { [key: string]: RoadmapFeature[] } {
+        const grid: { [key: string]: RoadmapFeature[] } = {};
+        
+        const monthNames = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+        const stages = ['private', 'public', 'ga'];
+        
+        features.forEach(feature => {
+            Object.entries(feature.stageTimeline).forEach(([stageKey, monthYear]) => {
+                if (!monthYear) return;
+                
+                const [year, month] = monthYear.split('-');
+                const monthName = monthNames[parseInt(month) - 1];
+                const stageName = stageKey.replace('Preview', '').toLowerCase(); // privatePreview -> private
+                
+                const cellKey = `${stageName}-${monthName}`;
+                
+                if (!grid[cellKey]) {
+                    grid[cellKey] = [];
+                }
+                grid[cellKey].push(feature);
+            });
+        });
+        
+        return grid;
+    }
+
+    /**
+     * Generate roadmap summary data
+     */
+    private generateRoadmapSummary(): RoadmapData {
+        const roadmapFeatures = this.features.map(f => this.mapFeatureToRoadmap(f));
+        const roadmapGrid = this.generateRoadmapGrid(roadmapFeatures);
+        
+        return {
+            features: roadmapFeatures,
+            roadmapGrid,
+            metadata: {
+                lastUpdated: new Date().toISOString(),
+                totalFeatures: roadmapFeatures.length,
+                timelineMonths: ['jan', 'feb', 'mar', 'apr', 'may'],
+                stages: ['private', 'public', 'ga']
+            }
+        };
+    }
+
+    /**
+     * Save the collected data to feature-timelines.json and feature-roadmap-summary.json
      */
     private async saveTimelineData(): Promise<void> {
+        // Save original detailed file
         const timelineData: TimelineData = {
             features: this.features,
             metadata: {
@@ -213,6 +277,16 @@ export class FeatureTimelineCollector {
                 path.join(process.cwd(), 'feature-timelines.json'),
                 JSON.stringify(timelineData, null, 2)
             );
+
+            // Save new roadmap summary
+            const roadmapData = this.generateRoadmapSummary();
+            await fs.writeFile(
+                path.join(process.cwd(), 'feature-roadmap-summary.json'),
+                JSON.stringify(roadmapData, null, 2)
+            );
+
+            console.log(`Generated roadmap summary: ${roadmapData.features.length} features`);
+            console.log(`Grid cells populated: ${Object.keys(roadmapData.roadmapGrid).length}`);
         } catch (error) {
             console.error('Error saving timeline data:', error);
             throw error;

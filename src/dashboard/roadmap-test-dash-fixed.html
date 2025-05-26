@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmap Test Dashboard - Simple Table</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5em;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 15px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            display: block;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 50px;
+            font-size: 1.2em;
+            color: #666;
+        }
+        
+        .error {
+            background-color: #fee;
+            color: #d32f2f;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+            border-left: 4px solid #d32f2f;
+        }
+        
+        .roadmap-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .roadmap-table th {
+            padding: 15px;
+            font-weight: bold;
+            text-align: center;
+            background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+            color: white;
+            font-size: 1.1em;
+        }
+        
+        .roadmap-table th:first-child {
+            background-color: #374151;
+        }
+        
+        .roadmap-table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #e5e7eb;
+            background-color: white;
+            position: relative;
+            min-height: 80px;
+            vertical-align: middle;
+        }
+        
+        .roadmap-table td:first-child {
+            background-color: #374151;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        .roadmap-table td:hover {
+            background-color: #f8f9fa;
+        }
+        
+        .feature-count {
+            cursor: pointer;
+            padding: 10px 15px;
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            color: white;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            border: none;
+            font-size: 1em;
+        }
+        
+        .feature-count:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .feature-count.stage-private {
+            background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+        }
+        
+        .feature-count.stage-public {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+        }
+        
+        .feature-count.stage-ga {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        }
+        
+        .dropdown {
+            display: none;
+            position: fixed;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            padding: 20px;
+            z-index: 1000;
+            text-align: left;
+            min-width: 350px;
+            max-width: 500px;
+            max-height: 80vh;
+            border: 1px solid #e5e7eb;
+            overflow-y: auto;
+            overflow-x: hidden;
+        }
+        
+        .dropdown h4 {
+            margin: 0 0 15px 0;
+            color: #374151;
+            font-size: 1.1em;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+        }
+        
+        .feature-item {
+            margin: 10px 0;
+            padding: 12px;
+            border-radius: 8px;
+            background-color: #f9fafb;
+            border-left: 4px solid #3b82f6;
+            transition: all 0.2s ease;
+        }
+        
+        .feature-item:hover {
+            background-color: #f3f4f6;
+            transform: translateX(5px);
+        }
+        
+        .feature-title {
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+        
+        .feature-details {
+            font-size: 0.9em;
+            color: #6b7280;
+        }
+        
+        .feature-id {
+            display: inline-block;
+            background-color: #3b82f6;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            margin-right: 8px;
+            font-weight: 500;
+        }
+        
+        .stage-private .feature-item { border-left-color: #8b5cf6; }
+        .stage-public .feature-item { border-left-color: #3b82f6; }
+        .stage-ga .feature-item { border-left-color: #10b981; }
+        
+        .empty-cell {
+            color: #9ca3af;
+            font-style: italic;
+            opacity: 0.6;
+        }
+        
+        .controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .refresh-btn {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .last-updated {
+            text-align: center;
+            color: #6b7280;
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Feature Roadmap Dashboard</h1>
+        <p>Testing New Optimized Data Structure - Last 6 Months View</p>
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number" id="total-features">-</span>
+                <span>Total Features</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="grid-cells">-</span>
+                <span>Timeline Cells</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="data-source">JSON</span>
+                <span>Data Source</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="refresh-btn" onclick="loadRoadmapData()">🔄 Refresh Data</button>
+    </div>
+
+    <div id="loading" class="loading">
+        Loading roadmap data from feature-roadmap-summary.json...
+    </div>
+
+    <div id="error" class="error" style="display: none;">
+        <strong>Error loading data:</strong> <span id="error-message"></span>
+        <br><br>
+        <em>Make sure the feature-roadmap-summary.json file exists and the collector has been run.</em>
+    </div>
+
+    <table id="roadmap-table" class="roadmap-table" style="display: none;">
+    </table>
+
+    <div class="last-updated">
+        <span id="last-updated">Data not loaded</span>
+    </div>
+
+    <script>
+        let roadmapData = null;
+        let currentlyOpenDropdown = null;
+
+        async function loadRoadmapData() {
+            const loading = document.getElementById('loading');
+            const error = document.getElementById('error');
+            const table = document.getElementById('roadmap-table');
+            
+            loading.style.display = 'block';
+            error.style.display = 'none';
+            table.style.display = 'none';
+
+            try {
+                const response = await fetch('../../feature-roadmap-summary.json');
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                roadmapData = await response.json();
+                console.log('Loaded roadmap data:', roadmapData);
+                
+                displayRoadmap();
+                updateStats();
+                
+                loading.style.display = 'none';
+                table.style.display = 'table';
+                
+            } catch (err) {
+                console.error('Error loading roadmap data:', err);
+                document.getElementById('error-message').textContent = err.message;
+                loading.style.display = 'none';
+                error.style.display = 'block';
+            }
+        }
+
+        function updateStats() {
+            if (!roadmapData || !roadmapData.metadata) return;
+            
+            document.getElementById('total-features').textContent = roadmapData.metadata.totalFeatures || 0;
+            document.getElementById('grid-cells').textContent = Object.keys(roadmapData.roadmapGrid || {}).length;
+            
+            const lastUpdated = roadmapData.metadata.lastUpdated;
+            if (lastUpdated) {
+                const date = new Date(lastUpdated);
+                document.getElementById('last-updated').textContent = 
+                    `Last updated: ${date.toLocaleString()}`;
+            }
+        }
+
+        function displayRoadmap() {
+            if (!roadmapData || !roadmapData.roadmapGrid) return;
+
+            const table = document.getElementById('roadmap-table');
+            table.innerHTML = '';
+
+            // Extract unique months and stages from grid keys
+            const months = new Set();
+            const stages = new Set();
+            
+            Object.keys(roadmapData.roadmapGrid).forEach(key => {
+                const [stage, month] = key.split('-');
+                stages.add(stage);
+                months.add(month);
+            });
+
+            const monthOrder = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+            const stageOrder = ['private', 'public', 'ga'];
+            
+            // Filter to show only the last 6 months
+            const currentDate = new Date();
+            const currentMonth = currentDate.getMonth(); // 0-based (0 = January, 11 = December)
+            const currentYear = currentDate.getFullYear();
+            
+            // Calculate the last 6 months
+            const last6Months = [];
+            for (let i = 5; i >= 0; i--) {
+                const targetDate = new Date(currentYear, currentMonth - i, 1);
+                const monthName = monthOrder[targetDate.getMonth()];
+                last6Months.push(monthName);
+            }
+            
+            // Filter months to only include the last 6 months that exist in the data
+            const sortedMonths = Array.from(months)
+                .filter(month => last6Months.includes(month))
+                .sort((a, b) => monthOrder.indexOf(a) - monthOrder.indexOf(b));
+            
+            const sortedStages = Array.from(stages).sort((a, b) =>
+                stageOrder.indexOf(a) - stageOrder.indexOf(b)
+            );
+
+            // Create header row
+            const headerRow = document.createElement('tr');
+            
+            // Empty cell for top-left corner
+            const emptyHeader = document.createElement('th');
+            emptyHeader.innerHTML = '&nbsp;';
+            headerRow.appendChild(emptyHeader);
+
+            // Month headers
+            sortedMonths.forEach(month => {
+                const monthHeader = document.createElement('th');
+                monthHeader.textContent = month.charAt(0).toUpperCase() + month.slice(1);
+                headerRow.appendChild(monthHeader);
+            });
+            
+            table.appendChild(headerRow);
+
+            // Create data rows
+            sortedStages.forEach(stage => {
+                const row = document.createElement('tr');
+                
+                // Stage header cell
+                const stageHeader = document.createElement('td');
+                stageHeader.textContent = getStageDisplayName(stage);
+                row.appendChild(stageHeader);
+
+                // Month cells
+                sortedMonths.forEach(month => {
+                    const cellKey = `${stage}-${month}`;
+                    const cellData = roadmapData.roadmapGrid[cellKey] || [];
+                    
+                    const cell = document.createElement('td');
+                    cell.id = cellKey;
+                    
+                    if (cellData.length > 0) {
+                        const featureCount = document.createElement('button');
+                        featureCount.className = `feature-count stage-${stage}`;
+                        featureCount.textContent = cellData.length;
+                        featureCount.onclick = () => toggleDropdown(cellKey, cellData, stage);
+                        
+                        const dropdown = createDropdown(cellKey, cellData, stage);
+                        
+                        cell.appendChild(featureCount);
+                        cell.appendChild(dropdown);
+                    } else {
+                        const emptyIndicator = document.createElement('span');
+                        emptyIndicator.className = 'empty-cell';
+                        emptyIndicator.textContent = '—';
+                        cell.appendChild(emptyIndicator);
+                    }
+                    
+                    row.appendChild(cell);
+                });
+                
+                table.appendChild(row);
+            });
+        }
+
+        function getStageDisplayName(stage) {
+            const stageNames = {
+                'private': 'Private Preview',
+                'public': 'Public Preview',
+                'ga': 'General Availability'
+            };
+            return stageNames[stage] || stage;
+        }
+
+        function createDropdown(cellKey, features, stage) {
+            const dropdown = document.createElement('div');
+            dropdown.className = `dropdown stage-${stage}`;
+            dropdown.id = `${cellKey}-dropdown`;
+            
+            const header = document.createElement('h4');
+            header.textContent = `${features.length} Feature${features.length !== 1 ? 's' : ''}`;
+            dropdown.appendChild(header);
+            
+            features.forEach(feature => {
+                const featureItem = document.createElement('div');
+                featureItem.className = 'feature-item';
+                
+                const title = document.createElement('div');
+                title.className = 'feature-title';
+                title.innerHTML = `<span class="feature-id">#${feature.id}</span>${feature.title}`;
+                
+                const details = document.createElement('div');
+                details.className = 'feature-details';
+                details.innerHTML = `
+                    <strong>PM:</strong> ${feature.pmOwner || 'Not assigned'}<br>
+                    <strong>Engineering:</strong> ${feature.engineeringOwner || 'Not assigned'}
+                `;
+                
+                featureItem.appendChild(title);
+                featureItem.appendChild(details);
+                dropdown.appendChild(featureItem);
+            });
+            
+            return dropdown;
+        }
+
+        function toggleDropdown(cellKey, features, stage) {
+            // Close any currently open dropdown
+            if (currentlyOpenDropdown && currentlyOpenDropdown !== cellKey) {
+                const openDropdown = document.getElementById(`${currentlyOpenDropdown}-dropdown`);
+                if (openDropdown) {
+                    openDropdown.style.display = 'none';
+                }
+            }
+            
+            const dropdown = document.getElementById(`${cellKey}-dropdown`);
+            const isVisible = dropdown.style.display === 'block';
+            
+            if (isVisible) {
+                dropdown.style.display = 'none';
+                currentlyOpenDropdown = null;
+            } else {
+                // Position the dropdown dynamically
+                positionDropdown(cellKey, dropdown);
+                dropdown.style.display = 'block';
+                currentlyOpenDropdown = cellKey;
+            }
+        }
+
+        function positionDropdown(cellKey, dropdown) {
+            const cell = document.getElementById(cellKey);
+            const cellRect = cell.getBoundingClientRect();
+            const viewportHeight = window.innerHeight;
+            const viewportWidth = window.innerWidth;
+            
+            // Reset any previous positioning and sizing
+            dropdown.style.top = '';
+            dropdown.style.left = '';
+            dropdown.style.bottom = '';
+            dropdown.style.right = '';
+            dropdown.style.maxHeight = '';
+            
+            // Show temporarily to measure dimensions
+            dropdown.style.visibility = 'hidden';
+            dropdown.style.display = 'block';
+            const dropdownRect = dropdown.getBoundingClientRect();
+            dropdown.style.visibility = '';
+            dropdown.style.display = 'none';
+            
+            const dropdownHeight = dropdownRect.height;
+            const dropdownWidth = dropdownRect.width;
+            
+            // Calculate space above and below the cell
+            const spaceBelow = viewportHeight - cellRect.bottom - 20; // 20px buffer
+            const spaceAbove = cellRect.top - 20; // 20px buffer
+            const maxAllowedHeight = Math.min(viewportHeight * 0.8, dropdownHeight); // 80% of viewport or natural height
+            
+            let finalTop;
+            let finalMaxHeight = maxAllowedHeight;
+            
+            // Determine vertical position and constrain height if needed
+            if (spaceBelow >= maxAllowedHeight) {
+                // Position below the cell with full height
+                finalTop = cellRect.bottom + 10;
+            } else if (spaceAbove >= maxAllowedHeight) {
+                // Position above the cell with full height
+                finalTop = cellRect.top - maxAllowedHeight - 10;
+            } else if (spaceBelow > spaceAbove) {
+                // More space below - position below and constrain height
+                finalTop = cellRect.bottom + 10;
+                finalMaxHeight = Math.max(200, spaceBelow); // Minimum 200px height
+            } else {
+                // More space above - position above and constrain height
+                finalMaxHeight = Math.max(200, spaceAbove); // Minimum 200px height
+                finalTop = cellRect.top - finalMaxHeight - 10;
+            }
+            
+            // Ensure the tooltip doesn't go off-screen vertically
+            if (finalTop < 10) {
+                finalTop = 10;
+                finalMaxHeight = Math.min(finalMaxHeight, viewportHeight - 20);
+            } else if (finalTop + finalMaxHeight > viewportHeight - 10) {
+                finalTop = Math.max(10, viewportHeight - finalMaxHeight - 10);
+            }
+            
+            dropdown.style.top = finalTop + 'px';
+            dropdown.style.maxHeight = finalMaxHeight + 'px';
+            
+            // Determine horizontal position (center on cell, but keep within viewport)
+            const cellCenterX = cellRect.left + (cellRect.width / 2);
+            let leftPosition = cellCenterX - (dropdownWidth / 2);
+            
+            // Ensure dropdown stays within viewport horizontally
+            if (leftPosition < 10) {
+                leftPosition = 10;
+            } else if (leftPosition + dropdownWidth > viewportWidth - 10) {
+                leftPosition = viewportWidth - dropdownWidth - 10;
+            }
+            
+            dropdown.style.left = leftPosition + 'px';
+        }
+
+        // Close dropdowns when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!event.target.classList.contains('feature-count')) {
+                closeAllDropdowns();
+            }
+        });
+
+        // Close dropdowns when scrolling
+        document.addEventListener('scroll', function(event) {
+            closeAllDropdowns();
+        });
+
+        // Close dropdowns when window is resized
+        window.addEventListener('resize', function(event) {
+            closeAllDropdowns();
+        });
+
+        function closeAllDropdowns() {
+            const dropdowns = document.getElementsByClassName('dropdown');
+            Array.from(dropdowns).forEach(dropdown => {
+                dropdown.style.display = 'none';
+            });
+            currentlyOpenDropdown = null;
+        }
+
+        // Load data on page load
+        window.addEventListener('DOMContentLoaded', loadRoadmapData);
+    </script>
+</body>
+</html>

@@ -97,3 +97,28 @@ export interface TimelineData {
     features: Feature[];
     metadata: TimelineMetadata;
 }
+
+// Roadmap Data Types
+export interface RoadmapFeature {
+    id: number;
+    title: string;
+    pmOwner: string;
+    engineeringOwner: string;
+    productArea: string;
+    stageTimeline: {
+        privatePreview?: string;
+        publicPreview?: string;
+        ga?: string;
+    };
+}
+
+export interface RoadmapData {
+    features: RoadmapFeature[];
+    roadmapGrid: { [stageMonth: string]: RoadmapFeature[] };
+    metadata: {
+        lastUpdated: string;
+        totalFeatures: number;
+        timelineMonths: string[];
+        stages: string[];
+    };
+}
