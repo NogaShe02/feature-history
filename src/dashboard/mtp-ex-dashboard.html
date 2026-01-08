@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTP Ex Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 0.95em;
+        }
+
+        .filters-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .filters-title {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .filter-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .filter-group label {
+            font-size: 0.85em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .filter-group select,
+        .filter-group input {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-family: inherit;
+        }
+
+        .filter-group select:focus,
+        .filter-group input:focus {
+            outline: none;
+            border-color: #2a5298;
+            box-shadow: 0 0 0 3px rgba(42, 82, 152, 0.1);
+        }
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+            padding: 10px;
+            background: white;
+            border-radius: 6px;
+            border: 1px solid #ddd;
+            max-height: 120px;
+            overflow-y: auto;
+        }
+
+        .tag-checkbox {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.85em;
+        }
+
+        .tag-checkbox input {
+            cursor: pointer;
+        }
+
+        .tag-checkbox label {
+            cursor: pointer;
+            margin: 0;
+            font-weight: normal;
+        }
+
+        .filter-buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+            flex-wrap: wrap;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            font-size: 0.95em;
+        }
+
+        button:hover {
+            background: #1e3c72;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .secondary-btn {
+            background: #6c757d;
+        }
+
+        .secondary-btn:hover {
+            background: #5a6268;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .stat {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .stat-label {
+            font-size: 0.8em;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #2a5298;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+
+        .results-table thead {
+            background: #f8f9fa;
+            border-bottom: 2px solid #e0e0e0;
+            position: sticky;
+            top: 0;
+        }
+
+        .results-table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.85em;
+        }
+
+        .results-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .results-table tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+        .feature-id {
+            font-weight: 600;
+            color: #2a5298;
+        }
+
+        .feature-title {
+            color: #2a5298;
+            font-weight: 600;
+            text-decoration: none;
+            word-break: break-word;
+        }
+
+        .feature-title:hover {
+            text-decoration: underline;
+        }
+
+        .state-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75em;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .state-new {
+            background: #e7f3ff;
+            color: #0066cc;
+        }
+
+        .state-active {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .state-resolved {
+            background: #cfe2ff;
+            color: #084298;
+        }
+
+        .state-closed {
+            background: #e2e3e5;
+            color: #383d41;
+        }
+
+        .risk-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.75em;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .risk-high {
+            background: #f8d7da;
+            color: #721c24;
+        }
+
+        .risk-medium {
+            background: #fff3cd;
+            color: #856404;
+        }
+
+        .risk-low {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .risk-notset {
+            background: #e2e3e5;
+            color: #383d41;
+        }
+
+        .tags-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .tag {
+            background: #e9ecef;
+            color: #495057;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.75em;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px;
+            border: 1px solid #f5c6cb;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #2a5298;
+            font-weight: 600;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .date-cell {
+            font-size: 0.8em;
+            color: #666;
+            white-space: nowrap;
+        }
+
+        .subarea-cell {
+            font-size: 0.85em;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .filter-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .results-table {
+                font-size: 0.75em;
+            }
+
+            .results-table th,
+            .results-table td {
+                padding: 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛡️ MTP Ex Dashboard</h1>
+            <p>Microsoft Threat Protection Extended Area Features</p>
+        </div>
+
+        <div class="filters-section">
+            <div class="filters-title">Filters</div>
+            
+            <div class="filter-grid">
+                <div class="filter-group">
+                    <label for="subArea">Sub-Area</label>
+                    <select id="subArea">
+                        <option value="">All Sub-Areas</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="state">State</label>
+                    <select id="state">
+                        <option value="">All States</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="riskAssessment">Risk Assessment</label>
+                    <select id="riskAssessment">
+                        <option value="">All Risk Levels</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="searchTitle">Search Title</label>
+                    <input type="text" id="searchTitle" placeholder="Search...">
+                </div>
+            </div>
+
+            <div class="filter-group" style="margin-bottom: 15px;">
+                <label>Tags</label>
+                <div class="tags-container" id="tagsContainer">
+                    <span style="color: #999; padding: 5px;">Loading tags...</span>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button onclick="applyFilters()">🔎 Apply Filters</button>
+                <button class="secondary-btn" onclick="resetFilters()">↻ Reset</button>
+                <button class="secondary-btn" onclick="exportData()">📥 Export</button>
+            </div>
+        </div>
+
+        <div class="stats" id="stats" style="display: none;">
+            <div class="stat">
+                <div class="stat-label">Total Features</div>
+                <div class="stat-value" id="totalCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Displaying</div>
+                <div class="stat-value" id="displayCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Active</div>
+                <div class="stat-value" id="activeCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">High Risk</div>
+                <div class="stat-value" id="highRiskCount">0</div>
+            </div>
+        </div>
+
+        <div class="content" id="content">
+            <div class="loading">⏳ Loading dashboard data...</div>
+        </div>
+    </div>
+
+    <script>
+        let allData = null;
+        let filteredData = null;
+
+        async function loadDashboardData() {
+            try {
+                const response = await fetch('mtp-ex-dashboard.json');
+                if (!response.ok) {
+                    document.getElementById('content').innerHTML = `
+                        <div class="no-results">
+                            📭 Dashboard data not found.<br><br>
+                            Please run: <code style="background: #f0f0f0; padding: 5px 10px; border-radius: 4px;">npm run query</code>
+                        </div>
+                    `;
+                    return;
+                }
+
+                allData = await response.json();
+                filteredData = [...allData.features];
+
+                // Populate filter options
+                populateFilters();
+                applyFilters();
+                
+            } catch (error) {
+                console.error('Error loading data:', error);
+                document.getElementById('content').innerHTML = `<div class="error">❌ Error loading dashboard: ${error.message}</div>`;
+            }
+        }
+
+        function populateFilters() {
+            if (!allData) return;
+
+            // Sub-areas
+            const subAreaSelect = document.getElementById('subArea');
+            allData.filterOptions.subAreas.forEach(area => {
+                const option = document.createElement('option');
+                option.value = area;
+                option.textContent = area;
+                subAreaSelect.appendChild(option);
+            });
+
+            // States
+            const stateSelect = document.getElementById('state');
+            allData.filterOptions.states.forEach(state => {
+                const option = document.createElement('option');
+                option.value = state;
+                option.textContent = state;
+                stateSelect.appendChild(option);
+            });
+
+            // Risk Assessments
+            const riskSelect = document.getElementById('riskAssessment');
+            allData.filterOptions.riskAssessments.forEach(risk => {
+                const option = document.createElement('option');
+                option.value = risk;
+                option.textContent = risk;
+                riskSelect.appendChild(option);
+            });
+
+            // Tags
+            const tagsContainer = document.getElementById('tagsContainer');
+            tagsContainer.innerHTML = '';
+            allData.filterOptions.tags.forEach(tag => {
+                const label = document.createElement('label');
+                label.className = 'tag-checkbox';
+                label.innerHTML = `
+                    <input type="checkbox" value="${tag}" data-tag="${tag}">
+                    <span>${tag}</span>
+                `;
+                tagsContainer.appendChild(label);
+            });
+        }
+
+        function applyFilters() {
+            if (!allData) return;
+
+            const subArea = document.getElementById('subArea').value;
+            const state = document.getElementById('state').value;
+            const risk = document.getElementById('riskAssessment').value;
+            const searchTitle = document.getElementById('searchTitle').value.toLowerCase();
+            
+            const selectedTags = Array.from(document.querySelectorAll('input[data-tag]:checked'))
+                .map(el => el.value);
+
+            filteredData = allData.features.filter(feature => {
+                // Sub-area filter
+                if (subArea) {
+                    const lastNode = feature.areaPath.split('\\').pop();
+                    if (lastNode !== subArea) return false;
+                }
+
+                // State filter
+                if (state && feature.state !== state) return false;
+
+                // Risk filter
+                if (risk && feature.riskAssessment !== risk) return false;
+
+                // Title search
+                if (searchTitle && !feature.title.toLowerCase().includes(searchTitle)) return false;
+
+                // Tags filter
+                if (selectedTags.length > 0) {
+                    const featureTags = feature.tags || [];
+                    const hasSelectedTag = selectedTags.some(tag => featureTags.includes(tag));
+                    if (!hasSelectedTag) return false;
+                }
+
+                return true;
+            });
+
+            displayResults();
+        }
+
+        function displayResults() {
+            const statsDiv = document.getElementById('stats');
+            const content = document.getElementById('content');
+
+            if (!filteredData || filteredData.length === 0) {
+                content.innerHTML = '<div class="no-results">📭 No features match your filters</div>';
+                statsDiv.style.display = 'none';
+                return;
+            }
+
+            // Update stats
+            const states = {};
+            const risks = {};
+            filteredData.forEach(f => {
+                states[f.state] = (states[f.state] || 0) + 1;
+                risks[f.riskAssessment] = (risks[f.riskAssessment] || 0) + 1;
+            });
+
+            document.getElementById('totalCount').textContent = allData.features.length;
+            document.getElementById('displayCount').textContent = filteredData.length;
+            document.getElementById('activeCount').textContent = states['Active'] || 0;
+            document.getElementById('highRiskCount').textContent = risks['High'] || 0;
+            statsDiv.style.display = 'grid';
+
+            // Build table
+            let html = `
+                <h2>Features (${filteredData.length} of ${allData.features.length})</h2>
+                <div style="overflow-x: auto;">
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th style="width: 60px;">ID</th>
+                            <th>Title</th>
+                            <th style="width: 80px;">State</th>
+                            <th style="width: 100px;">Sub-Area</th>
+                            <th style="width: 100px;">Risk</th>
+                            <th style="width: 120px;">Tags</th>
+                            <th style="width: 150px;">Assigned To</th>
+                            <th style="width: 80px;">Changed</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            filteredData.forEach(feature => {
+                const stateClass = `state-${feature.state.toLowerCase().replace(/\s/g, '-')}`;
+                const riskClass = `risk-${feature.riskAssessment.toLowerCase().replace(/\s/g, '-')}`;
+                const changedDate = new Date(feature.changedDate).toLocaleDateString();
+                const lastNode = feature.areaPath.split('\\').pop();
+                const tagsHtml = (feature.tags || []).map(t => `<span class="tag">${t}</span>`).join('');
+                
+                html += `
+                    <tr>
+                        <td><span class="feature-id">${feature.id}</span></td>
+                        <td><a href="${feature.url}" target="_blank" class="feature-title">${feature.title}</a></td>
+                        <td><span class="state-badge ${stateClass}">${feature.state}</span></td>
+                        <td class="subarea-cell">${lastNode}</td>
+                        <td><span class="risk-badge ${riskClass}">${feature.riskAssessment}</span></td>
+                        <td><div class="tags-list">${tagsHtml || '<span style="color: #999; font-size: 0.8em;">—</span>'}</div></td>
+                        <td>${feature.assignedTo}</td>
+                        <td class="date-cell">${changedDate}</td>
+                    </tr>
+                `;
+            });
+
+            html += `
+                    </tbody>
+                </table>
+                </div>
+            `;
+
+            content.innerHTML = html;
+        }
+
+        function resetFilters() {
+            document.getElementById('subArea').value = '';
+            document.getElementById('state').value = '';
+            document.getElementById('riskAssessment').value = '';
+            document.getElementById('searchTitle').value = '';
+            document.querySelectorAll('input[data-tag]').forEach(el => el.checked = false);
+            applyFilters();
+        }
+
+        function exportData() {
+            if (!filteredData) return;
+            const dataStr = JSON.stringify(filteredData, null, 2);
+            const dataBlob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `mtp-ex-export-${new Date().toISOString().split('T')[0]}.json`;
+            link.click();
+        }
+
+        // Load on page load
+        window.addEventListener('load', loadDashboardData);
+    </script>
+</body>
+</html>

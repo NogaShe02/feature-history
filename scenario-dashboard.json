@@ -1,0 +1,347 @@
+{
+  "timestamp": "2026-01-08T10:15:03.834Z",
+  "title": "Scenario Dashboard - MTP Ex",
+  "workItemType": "Scenario",
+  "areaPaths": [
+    "os\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+    "os\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex"
+  ],
+  "totalCount": 21,
+  "features": [
+    {
+      "id": 60660444,
+      "title": "Triage agent",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Noga Shemer",
+      "createdDate": "2026-01-04T14:04:57.897Z",
+      "changedDate": "2026-01-06T11:48:30.853Z",
+      "tags": [],
+      "riskAssessment": "Not On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660444"
+    },
+    {
+      "id": 60660866,
+      "title": "Identity scoping for XDR tuning rules",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Noga Shemer",
+      "createdDate": "2026-01-04T18:13:06.04Z",
+      "changedDate": "2026-01-06T11:32:09.797Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660866"
+    },
+    {
+      "id": 60660885,
+      "title": "Agents Mgmt in Defender",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Israel Aloni",
+      "createdDate": "2026-01-04T18:27:50.507Z",
+      "changedDate": "2026-01-06T11:33:22.03Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660885"
+    },
+    {
+      "id": 60660887,
+      "title": "TI Discovery Agent",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Israel Aloni",
+      "createdDate": "2026-01-04T18:28:33.34Z",
+      "changedDate": "2026-01-06T11:32:34.277Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660887"
+    },
+    {
+      "id": 60660888,
+      "title": "Cloud end-to-end in Defender: CNAPP experiences in Defender portal",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Israel Aloni",
+      "createdDate": "2026-01-04T18:29:38.973Z",
+      "changedDate": "2026-01-06T11:33:43.847Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660888"
+    },
+    {
+      "id": 60660889,
+      "title": "Enhancements in Container Security - Multi-cloud serverless posture management",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Israel Aloni",
+      "createdDate": "2026-01-04T18:30:11.087Z",
+      "changedDate": "2026-01-06T11:32:14.06Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660889"
+    },
+    {
+      "id": 60660895,
+      "title": "MDTI SKU converge- Phase 2",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Noga Shemer",
+      "createdDate": "2026-01-04T18:33:05.477Z",
+      "changedDate": "2026-01-06T11:32:29.793Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660895"
+    },
+    {
+      "id": 60660896,
+      "title": "All-in-One TI Overview - Personalized for your org and detected Threats.",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Noga Shemer",
+      "createdDate": "2026-01-04T18:33:41.273Z",
+      "changedDate": "2026-01-06T11:33:39.113Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660896"
+    },
+    {
+      "id": 60674394,
+      "title": "GDAP for Sentinel",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Noga Shemer",
+      "createdDate": "2026-01-06T08:56:46.357Z",
+      "changedDate": "2026-01-06T11:34:31.047Z",
+      "tags": [],
+      "riskAssessment": "Not Set",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60674394"
+    },
+    {
+      "id": 60660446,
+      "title": "Enhancements in Container Security - Binary drift prevention",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Yoav Tal",
+      "createdDate": "2026-01-04T14:07:04.743Z",
+      "changedDate": "2026-01-06T11:34:14.103Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660446"
+    },
+    {
+      "id": 60660857,
+      "title": "From Incident to 'Cyber Case'",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Yoav Tal",
+      "createdDate": "2026-01-04T18:10:51.27Z",
+      "changedDate": "2026-01-06T11:47:28.687Z",
+      "tags": [],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660857"
+    },
+    {
+      "id": 60660872,
+      "title": "SOC workflow augmentation",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Amit Mayer",
+      "createdDate": "2026-01-04T18:14:49.197Z",
+      "changedDate": "2026-01-06T11:33:28.603Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "Not On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660872"
+    },
+    {
+      "id": 60660876,
+      "title": "Risk-aware multi-cloud CIEM",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Amit Mayer",
+      "createdDate": "2026-01-04T18:16:11.76Z",
+      "changedDate": "2026-01-06T11:49:07.687Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660876"
+    },
+    {
+      "id": 60660877,
+      "title": "Risk-based cloud secure score",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Adina Hagege (She Her)",
+      "createdDate": "2026-01-04T18:17:02.06Z",
+      "changedDate": "2026-01-06T11:33:05.8Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660877"
+    },
+    {
+      "id": 60660883,
+      "title": "Incident queue insights",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Adina Hagege (She Her)",
+      "createdDate": "2026-01-04T18:24:32.71Z",
+      "changedDate": "2026-01-06T11:32:05.86Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660883"
+    },
+    {
+      "id": 60660891,
+      "title": "Code-to-cloud visibility across the software development lifecycle (SDLC)",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Amit Mayer",
+      "createdDate": "2026-01-04T18:31:32.62Z",
+      "changedDate": "2026-01-06T11:49:26.44Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660891"
+    },
+    {
+      "id": 60660893,
+      "title": "SOP customization for Guided Response",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Amit Mayer",
+      "createdDate": "2026-01-04T18:32:06.63Z",
+      "changedDate": "2026-01-06T11:48:14.157Z",
+      "tags": [],
+      "riskAssessment": "Not On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660893"
+    },
+    {
+      "id": 60660897,
+      "title": "Mature hunting for SEIM",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Yoav Tal",
+      "createdDate": "2026-01-04T18:34:32.98Z",
+      "changedDate": "2026-01-06T11:33:15.49Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "At Risk",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660897"
+    },
+    {
+      "id": 60660898,
+      "title": "Binary Analyzer",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Yoav Tal",
+      "createdDate": "2026-01-04T18:35:03.843Z",
+      "changedDate": "2026-01-06T11:33:34.11Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660898"
+    },
+    {
+      "id": 60660900,
+      "title": "Custom Data Collection",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Adina Hagege (She Her)",
+      "createdDate": "2026-01-04T18:36:05.75Z",
+      "changedDate": "2026-01-06T11:32:26.12Z",
+      "tags": [
+        "Focus in Tracker"
+      ],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660900"
+    },
+    {
+      "id": 60660901,
+      "title": "Detect, Analyze, and Block AI systems at runtime on Windows (Project RAVEN)",
+      "state": "Proposed",
+      "workItemType": "Scenario",
+      "areaPath": "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "iterationPath": "OS",
+      "assignedTo": "Adina Hagege (She Her)",
+      "createdDate": "2026-01-04T18:36:44.453Z",
+      "changedDate": "2026-01-06T11:34:25.923Z",
+      "tags": [],
+      "riskAssessment": "On Track",
+      "url": "https://dev.azure.com/microsoft/8d47e068-03c8-4cdc-aa9b-fc6929290322/_apis/wit/workItems/60660901"
+    }
+  ],
+  "filterOptions": {
+    "areaPaths": [
+      "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP MDC Ex",
+      "OS\\Microsoft Security\\Microsoft Threat Protection (MTP)\\MTP Ex\\MTP OneSoc Ex"
+    ],
+    "tags": [
+      "Focus in Tracker"
+    ],
+    "risks": [
+      "At Risk",
+      "Not On Track",
+      "Not Set",
+      "On Track"
+    ],
+    "states": [
+      "Proposed"
+    ],
+    "priorities": []
+  }
+}

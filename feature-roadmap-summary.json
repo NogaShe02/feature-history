@@ -1,14 +1,15 @@
 {
   "features": [
     {
-      "id": 3751,
-      "title": "Advanced Hunting for Control Plane (ARM & k8s)",
-      "pmOwner": "Eran Shitrit",
-      "engineeringOwner": "Yossi Haber",
+      "id": 4016,
+      "title": "Agentless EDR discovery on Servers",
+      "pmOwner": "Gal Fenigshtein",
+      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2023-11",
-        "publicPreview": "2024-05"
+        "publicPreview": "2023-12",
+        "ga": "2024-07"
       }
     },
     {
@@ -35,6 +36,17 @@
       }
     },
     {
+      "id": 3751,
+      "title": "Advanced Hunting for Control Plane (ARM & k8s)",
+      "pmOwner": "Eran Shitrit",
+      "engineeringOwner": "Yossi Haber",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2023-11",
+        "publicPreview": "2024-05"
+      }
+    },
+    {
       "id": 3759,
       "title": "Agentless Containers Posture in DCSPM and DfC - AWS and GCP",
       "pmOwner": "Maya Herskovic",
@@ -46,15 +58,14 @@
       }
     },
     {
-      "id": 4016,
-      "title": "Agentless EDR discovery on Servers",
-      "pmOwner": "Gal Fenigshtein",
-      "engineeringOwner": "Dana Peled",
+      "id": 4167,
+      "title": "Malware Scanning for Azure Storage",
+      "pmOwner": "Eitan Bremler",
+      "engineeringOwner": "Yoav Frandzel",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2023-11",
-        "publicPreview": "2023-12",
-        "ga": "2024-07"
+        "ga": "2023-11",
+        "publicPreview": "2024-10"
       }
     },
     {
@@ -79,14 +90,14 @@
       }
     },
     {
-      "id": 4167,
-      "title": "Malware Scanning for Azure Storage",
-      "pmOwner": "Eitan Bremler",
-      "engineeringOwner": "Yoav Frandzel",
+      "id": 4555,
+      "title": "Agentless Containers Posture in DCSPM and DfC",
+      "pmOwner": "Maya Herskovic",
+      "engineeringOwner": "Assaf Israel",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "ga": "2023-11",
-        "publicPreview": "2024-10"
+        "privatePreview": "2023-12",
+        "publicPreview": "2024-01"
       }
     },
     {
@@ -101,14 +112,14 @@
       }
     },
     {
-      "id": 4555,
-      "title": "Agentless Containers Posture in DCSPM and DfC",
-      "pmOwner": "Maya Herskovic",
-      "engineeringOwner": "Assaf Israel",
+      "id": 4793,
+      "title": "One Queue ",
+      "pmOwner": "Yael Genut",
+      "engineeringOwner": "Arik Noyman",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2023-12",
-        "publicPreview": "2024-01"
+        "publicPreview": "2024-01",
+        "ga": "2024-03"
       }
     },
     {
@@ -120,17 +131,6 @@
       "stageTimeline": {
         "privatePreview": "2023-12",
         "publicPreview": "2024-04"
-      }
-    },
-    {
-      "id": 4793,
-      "title": "One Queue ",
-      "pmOwner": "Yael Genut",
-      "engineeringOwner": "Arik Noyman",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2024-01",
-        "ga": "2024-03"
       }
     },
     {
@@ -168,6 +168,17 @@
       }
     },
     {
+      "id": 4836,
+      "title": "Remediation capabilities for AWS & GCP",
+      "pmOwner": "Tal Rosler",
+      "engineeringOwner": "Aviram Adiri",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-01",
+        "publicPreview": "2024-03"
+      }
+    },
+    {
       "id": 4822,
       "title": "Risk-based Secure Score",
       "pmOwner": "Yael Genut",
@@ -199,17 +210,6 @@
       }
     },
     {
-      "id": 4836,
-      "title": "Remediation capabilities for AWS & GCP",
-      "pmOwner": "Tal Rosler",
-      "engineeringOwner": "Aviram Adiri",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-01",
-        "publicPreview": "2024-03"
-      }
-    },
-    {
       "id": 4885,
       "title": "EPM integration (Identity recommendations)",
       "pmOwner": "Tal Rosler",
@@ -231,6 +231,17 @@
       }
     },
     {
+      "id": 4886,
+      "title": "ServiceNow integration",
+      "pmOwner": "Tal Rosler",
+      "engineeringOwner": "Ronny Keshet",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2024-01",
+        "ga": "2024-03"
+      }
+    },
+    {
       "id": 4960,
       "title": "Support path hacker for dynamic definition of containers' attack paths ",
       "pmOwner": "Tomer Spivak",
@@ -244,23 +255,12 @@
     {
       "id": 4962,
       "title": "Support risk hunting and attack path analysis for Kubernetes based on Kubernetes authorization data (role based access control)",
-      "pmOwner": "Tomer Spivak",
+      "pmOwner": "Maya Herskovic",
       "engineeringOwner": "Moran Polack",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-04",
         "publicPreview": "2024-07"
-      }
-    },
-    {
-      "id": 4886,
-      "title": "ServiceNow integration",
-      "pmOwner": "Tal Rosler",
-      "engineeringOwner": "Ronny Keshet",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2024-01",
-        "ga": "2024-03"
       }
     },
     {
@@ -276,26 +276,6 @@
       }
     },
     {
-      "id": 4965,
-      "title": "Code to cloud containers assessments experience",
-      "pmOwner": "Inbal Beitler",
-      "engineeringOwner": "Moran Polack",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
-      "id": 5031,
-      "title": "New agent - Arm64 support",
-      "pmOwner": "Eyal Gur",
-      "engineeringOwner": "Tomer Hamtzani",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-01",
-        "publicPreview": "2024-01",
-        "ga": "2024-02"
-      }
-    },
-    {
       "id": 4975,
       "title": "Kubernetes host protection- Vulnerability Assessment",
       "pmOwner": "Gal Fenigshtein",
@@ -304,15 +284,13 @@
       "stageTimeline": {}
     },
     {
-      "id": 5008,
-      "title": "Kubernetes hosts protection- VA detection",
-      "pmOwner": "Gal Fenigshtein",
-      "engineeringOwner": "Amit Aviram",
+      "id": 4965,
+      "title": "Code to cloud containers assessments experience",
+      "pmOwner": "Inbal Beitler",
+      "engineeringOwner": "Moran Polack",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-01",
-        "publicPreview": "2024-08",
-        "ga": "2025-03"
+        "privatePreview": "2025-06"
       }
     },
     {
@@ -328,12 +306,38 @@
       }
     },
     {
-      "id": 5052,
-      "title": "Agentless CIS benchmarks for Kubernetes  ",
-      "pmOwner": "Maya Herskovic",
-      "engineeringOwner": "Shimi Ezra",
+      "id": 5008,
+      "title": "Kubernetes hosts protection- VA detection",
+      "pmOwner": "Gal Fenigshtein",
+      "engineeringOwner": "Ola Lavi",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
+      "stageTimeline": {
+        "privatePreview": "2024-01",
+        "publicPreview": "2024-08",
+        "ga": "2025-03"
+      }
+    },
+    {
+      "id": 5031,
+      "title": "New agent - Arm64 support",
+      "pmOwner": "Eyal Gur",
+      "engineeringOwner": "Tomer Hamtzani",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-01",
+        "publicPreview": "2024-01",
+        "ga": "2024-02"
+      }
+    },
+    {
+      "id": 5057,
+      "title": "Runtime vulnerability assessment for container images - Registry agnostic and agentless ",
+      "pmOwner": "Inbal Beitler",
+      "engineeringOwner": "Shilo Ayalon",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2025-02"
+      }
     },
     {
       "id": 5051,
@@ -348,14 +352,12 @@
       }
     },
     {
-      "id": 5056,
-      "title": "Defender for Containers available in Government, China and Air Gapped Clouds",
+      "id": 5052,
+      "title": "Agentless CIS benchmarks for Kubernetes  ",
       "pmOwner": "Maya Herskovic",
-      "engineeringOwner": "Tomer Hamtzani",
+      "engineeringOwner": "Shimi Ezra",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "ga": "2024-01"
-      }
+      "stageTimeline": {}
     },
     {
       "id": 5062,
@@ -369,13 +371,13 @@
       }
     },
     {
-      "id": 5057,
-      "title": "Runtime vulnerability assessment for container images - Registry agnostic and agentless ",
-      "pmOwner": "Inbal Beitler",
-      "engineeringOwner": "Shilo Ayalon",
+      "id": 5056,
+      "title": "Defender for Containers available in Government, China and Air Gapped Clouds",
+      "pmOwner": "Maya Herskovic",
+      "engineeringOwner": "Tomer Hamtzani",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "publicPreview": "2025-02"
+        "ga": "2024-01"
       }
     },
     {
@@ -399,13 +401,15 @@
       "stageTimeline": {}
     },
     {
-      "id": 5096,
-      "title": "Support Alert Update",
-      "pmOwner": "Eran Shitrit",
-      "engineeringOwner": "Tomer Weinberger",
+      "id": 5098,
+      "title": "File Integrity Monitoring on Servers",
+      "pmOwner": "Aviv Mor",
+      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-07"
+        "privatePreview": "2024-01",
+        "publicPreview": "2024-08",
+        "ga": "2024-09"
       }
     },
     {
@@ -419,15 +423,13 @@
       }
     },
     {
-      "id": 5098,
-      "title": "File Integrity Monitoring on Servers",
-      "pmOwner": "Gal Fenigshtein",
-      "engineeringOwner": "Erel Hansav",
+      "id": 5096,
+      "title": "Support Alert Update",
+      "pmOwner": "Eran Shitrit",
+      "engineeringOwner": "Tomer Weinberger",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-01",
-        "publicPreview": "2024-08",
-        "ga": "2024-09"
+        "privatePreview": "2024-07"
       }
     },
     {
@@ -439,18 +441,10 @@
       "stageTimeline": {}
     },
     {
-      "id": 5104,
-      "title": "VMSS Coverage for Servers - MDE",
-      "pmOwner": "Adi Shua Zucker",
-      "engineeringOwner": "Erel Hansav",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
       "id": 5100,
       "title": "VMSS Uniform - VA",
       "pmOwner": "Adi Shua Zucker",
-      "engineeringOwner": "Amit Aviram",
+      "engineeringOwner": "Ola Lavi",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
@@ -466,18 +460,18 @@
       }
     },
     {
-      "id": 5101,
-      "title": "Secret Scanning - Advanced validation",
-      "pmOwner": "Shahar Bahat",
-      "engineeringOwner": "Dana Peled",
+      "id": 5104,
+      "title": "VMSS Coverage for Servers - MDE",
+      "pmOwner": "Adi Shua Zucker",
+      "engineeringOwner": "Erel Hansav",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
     {
-      "id": 5108,
-      "title": "Next-Gen MDC: Security Explorer",
-      "pmOwner": "Or Rapoport",
-      "engineeringOwner": "Amit Adani",
+      "id": 5101,
+      "title": "Secret Scanning - Advanced validation",
+      "pmOwner": "Shahar Bahat",
+      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
@@ -492,14 +486,6 @@
       }
     },
     {
-      "id": 5105,
-      "title": "Agentless Memory Analysis for Servers (Project Freta)",
-      "pmOwner": "Aviv Mor",
-      "engineeringOwner": "Ola Lavi",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
       "id": 5107,
       "title": "Next-Gen MDC: Inventory​",
       "pmOwner": "Or Rapoport",
@@ -508,8 +494,24 @@
       "stageTimeline": {}
     },
     {
+      "id": 5105,
+      "title": "Agentless Memory Analysis for Servers (Project Freta)",
+      "pmOwner": "Aviv Mor",
+      "engineeringOwner": "Ola Lavi",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 5108,
+      "title": "Next-Gen MDC: Security Explorer",
+      "pmOwner": "Or Rapoport",
+      "engineeringOwner": "Amit Adani",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
       "id": 5106,
-      "title": "Public preview of Threat detection based on DNS signals ",
+      "title": "Threat detection based on DNS signals",
       "pmOwner": "Eyal Gur",
       "engineeringOwner": "Jonathan Gazit",
       "productArea": "CESEC-Shiproom",
@@ -521,11 +523,31 @@
     {
       "id": 5130,
       "title": "Next-Gen MDC: Risk-based Recommendations",
-      "pmOwner": "Yael Genut",
+      "pmOwner": "Karin Tenne",
       "engineeringOwner": "Arik Noyman",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-04"
+      }
+    },
+    {
+      "id": 5129,
+      "title": "Next-Gen MDC: Attack Paths",
+      "pmOwner": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-04"
+      }
+    },
+    {
+      "id": 5893,
+      "title": "D4APIs: API Discovery & Secure Posture in K8s clusters",
+      "pmOwner": "Haris Sohail",
+      "engineeringOwner": "Adit Dalvi",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-07"
       }
     },
     {
@@ -553,23 +575,25 @@
       }
     },
     {
-      "id": 5129,
-      "title": "Next-Gen MDC: Attack Paths",
-      "pmOwner": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
+      "id": 6023,
+      "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Richard Tucker",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-04"
+        "privatePreview": "2024-02",
+        "publicPreview": "2024-05",
+        "ga": "2024-07"
       }
     },
     {
-      "id": 5893,
-      "title": "D4APIs: API Discovery & Secure Posture in K8s clusters",
-      "pmOwner": "Haris Sohail",
-      "engineeringOwner": "Adit Dalvi",
+      "id": 6048,
+      "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
+      "pmOwner": "Eitan Shteinberg",
+      "engineeringOwner": "Moshe Israel",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-07"
+        "privatePreview": "2024-03"
       }
     },
     {
@@ -594,18 +618,6 @@
       }
     },
     {
-      "id": 6023,
-      "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
-      "pmOwner": "Lara Goldstein",
-      "engineeringOwner": "Richard Tucker",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-02",
-        "publicPreview": "2024-05",
-        "ga": "2024-07"
-      }
-    },
-    {
       "id": 6018,
       "title": "DevOps: Defender for Cloud CLI platform (scan container images w/ Trivy or MDVM) in any CI/CD pipeline - GA Quality by June 30, 2025",
       "pmOwner": "James Brotsos",
@@ -614,16 +626,6 @@
       "stageTimeline": {
         "privatePreview": "2024-04",
         "publicPreview": "2024-07"
-      }
-    },
-    {
-      "id": 6048,
-      "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
-      "pmOwner": "Eitan Shteinberg",
-      "engineeringOwner": "Moshe Israel",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-03"
       }
     },
     {
@@ -649,16 +651,6 @@
       }
     },
     {
-      "id": 6108,
-      "title": "D4APIs: API Discovery & Secure Posture in Azure App Services",
-      "pmOwner": "Haris Sohail",
-      "engineeringOwner": "Matthew Turner",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-04"
-      }
-    },
-    {
       "id": 6067,
       "title": "DevOps:Remove GHAS license pre-requisite for IaC and Container vulnerability Scanning (via auth push) - PP FY24Q4, GA @ Oct 14th",
       "pmOwner": "Lara Goldstein",
@@ -668,6 +660,16 @@
         "privatePreview": "2024-02",
         "publicPreview": "2024-07",
         "ga": "2024-10"
+      }
+    },
+    {
+      "id": 6108,
+      "title": "D4APIs: API Discovery & Secure Posture in Azure App Services",
+      "pmOwner": "Haris Sohail",
+      "engineeringOwner": "Matthew Turner",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-04"
       }
     },
     {
@@ -689,28 +691,6 @@
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-04"
-      }
-    },
-    {
-      "id": 6191,
-      "title": "D4APIs: Support for multi-regional Azure API Management gateways",
-      "pmOwner": "Haris Sohail",
-      "engineeringOwner": "Vivek Chanadickal Saseendran",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-07",
-        "publicPreview": "2024-08",
-        "ga": "2024-11"
-      }
-    },
-    {
-      "id": 6172,
-      "title": "D4APIs: Safe automated onboarding for API Management APIs [PP]",
-      "pmOwner": "Haris Sohail",
-      "engineeringOwner": "Ian Westrope",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-03"
       }
     },
     {
@@ -737,13 +717,35 @@
       }
     },
     {
-      "id": 6239,
-      "title": "D4APIs: Expand support of API testing to additional vendors (partner ecosystem)",
+      "id": 6191,
+      "title": "D4APIs: Support for multi-regional Azure API Management gateways",
       "pmOwner": "Haris Sohail",
-      "engineeringOwner": "Angkana Rattanasouk",
+      "engineeringOwner": "Vivek Chanadickal Saseendran",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-02"
+        "privatePreview": "2024-07",
+        "publicPreview": "2024-08",
+        "ga": "2024-11"
+      }
+    },
+    {
+      "id": 6172,
+      "title": "D4APIs: Safe automated onboarding for API Management APIs [PP]",
+      "pmOwner": "Haris Sohail",
+      "engineeringOwner": "Ian Westrope",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-03"
+      }
+    },
+    {
+      "id": 6263,
+      "title": "D4APIs: Build plan to address post GA feedback on high pricing for D4APIs CWP SKUs",
+      "pmOwner": "Preetham Anand Naik",
+      "engineeringOwner": "Ramin Halviatti",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "ga": "2024-02"
       }
     },
     {
@@ -755,13 +757,13 @@
       "stageTimeline": {}
     },
     {
-      "id": 6263,
-      "title": "D4APIs: Build plan to address post GA feedback on high pricing for D4APIs CWP SKUs",
-      "pmOwner": "Preetham Anand Naik",
-      "engineeringOwner": "Ramin Halviatti",
+      "id": 6239,
+      "title": "D4APIs: Expand support of API testing to additional vendors (partner ecosystem)",
+      "pmOwner": "Haris Sohail",
+      "engineeringOwner": "Angkana Rattanasouk",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "ga": "2024-02"
+        "privatePreview": "2024-02"
       }
     },
     {
@@ -786,6 +788,24 @@
       }
     },
     {
+      "id": 6660,
+      "title": "Storage region expansion- sensitivity scan in Azure ",
+      "pmOwner": "Maayan Naaman Rand",
+      "engineeringOwner": "Shai Blum",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "ga": "2024-03"
+      }
+    },
+    {
+      "id": 6647,
+      "title": "DevOps: Enforce as of March 7, only DCSPM customers get premium DevOps value.",
+      "pmOwner": "Charles Oxyer",
+      "engineeringOwner": "Oleg Isakov",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
       "id": 6453,
       "title": "Custom recommendations",
       "pmOwner": "Yael Genut",
@@ -805,24 +825,6 @@
         "privatePreview": "2024-03",
         "publicPreview": "2024-11"
       }
-    },
-    {
-      "id": 6660,
-      "title": "Storage region expansion- sensitivity scan in Azure ",
-      "pmOwner": "Maayan Naaman Rand",
-      "engineeringOwner": "Shai Blum",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "ga": "2024-03"
-      }
-    },
-    {
-      "id": 6647,
-      "title": "DevOps: Enforce as of March 7, only DCSPM customers get premium DevOps value.",
-      "pmOwner": "Charles Oxyer",
-      "engineeringOwner": "Oleg Isakov",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
     },
     {
       "id": 6659,
@@ -901,6 +903,24 @@
       "stageTimeline": {}
     },
     {
+      "id": 6855,
+      "title": "DevOps: DevOps resources are now in Microsoft Cloud Security Benchmark (MCSB).",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Arik Noyman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 7080,
+      "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
+      "pmOwner": "Charles Oxyer",
+      "engineeringOwner": "Arik Noyman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2024-04"
+      }
+    },
+    {
       "id": 7082,
       "title": "DevOps: Next Gen MDC Sub-Assessment to Assessments. As a Security Admin, I have a contextualized risk-based view (1Q) for all DevOps recommendations and findings",
       "pmOwner": "Lara Goldstein",
@@ -920,43 +940,6 @@
         "privatePreview": "2024-07",
         "publicPreview": "2024-07",
         "ga": "2024-12"
-      }
-    },
-    {
-      "id": 7080,
-      "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
-      "pmOwner": "Charles Oxyer",
-      "engineeringOwner": "Arik Noyman",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2024-04"
-      }
-    },
-    {
-      "id": 6855,
-      "title": "DevOps: DevOps resources are now in Microsoft Cloud Security Benchmark (MCSB).",
-      "pmOwner": "Lara Goldstein",
-      "engineeringOwner": "Arik Noyman",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
-      "id": 7280,
-      "title": "DevOps: GA for all APEX requirements",
-      "pmOwner": "John Tri Tran",
-      "engineeringOwner": "Oleg Isakov",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
-      "id": 7279,
-      "title": "DevOps: Migration to common MDC platforms (AKS, Keel, etc) ",
-      "pmOwner": "Lara Goldstein",
-      "engineeringOwner": "Dmitry Ivanov",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-07",
-        "publicPreview": "2024-07"
       }
     },
     {
@@ -990,15 +973,23 @@
       "stageTimeline": {}
     },
     {
-      "id": 8039,
-      "title": "D4APIs: API Security Posture packaged within DCSPM as native offering ",
-      "pmOwner": "Preetham Anand Naik",
-      "engineeringOwner": "Zonghao Liu",
+      "id": 7279,
+      "title": "DevOps: Migration to common MDC platforms (AKS, Keel, etc) ",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Dmitry Ivanov",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-07",
-        "publicPreview": "2024-11"
+        "publicPreview": "2024-07"
       }
+    },
+    {
+      "id": 7280,
+      "title": "DevOps: GA for all APEX requirements",
+      "pmOwner": "John Tri Tran",
+      "engineeringOwner": "Oleg Isakov",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
     },
     {
       "id": 7614,
@@ -1011,8 +1002,19 @@
       }
     },
     {
+      "id": 8039,
+      "title": "D4APIs: API Security Posture packaged within DCSPM as native offering ",
+      "pmOwner": "Preetham Anand Naik",
+      "engineeringOwner": "Zonghao Liu",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-07",
+        "publicPreview": "2024-11"
+      }
+    },
+    {
       "id": 7763,
-      "title": "DevOps: Agentless code scanning | GA @ TBD",
+      "title": "DevOps: Agentless code scanning | PP update",
       "pmOwner": "Eitan Shteinberg",
       "engineeringOwner": "Richard Tucker",
       "productArea": "CESEC-Shiproom",
@@ -1056,17 +1058,6 @@
       }
     },
     {
-      "id": 8382,
-      "title": "Active user of resources with recommendations ",
-      "pmOwner": "Maayan Naaman Rand",
-      "engineeringOwner": "Haim Bendanan",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2024-09",
-        "publicPreview": "2025-01"
-      }
-    },
-    {
       "id": 8135,
       "title": "New regulatory compliance standards (EY integration)",
       "pmOwner": "Melvyn Mildiner",
@@ -1088,6 +1079,17 @@
       }
     },
     {
+      "id": 8382,
+      "title": "Active user of resources with recommendations ",
+      "pmOwner": "Maayan Naaman Rand",
+      "engineeringOwner": "Haim Bendanan",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-09",
+        "publicPreview": "2025-01"
+      }
+    },
+    {
       "id": 8431,
       "title": "Containers: AKS Resource Owner View",
       "pmOwner": "Inbal Beitler",
@@ -1095,7 +1097,8 @@
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-08",
-        "publicPreview": "2024-11"
+        "publicPreview": "2024-11",
+        "ga": "2025-07"
       }
     },
     {
@@ -1133,8 +1136,8 @@
     {
       "id": 8760,
       "title": "Security guardrails- Gate Kubernetes deployments (admission control)",
-      "pmOwner": "Beatriss Kovernaig",
-      "engineeringOwner": "Miri Cohen",
+      "pmOwner": "Haris Sohail",
+      "engineeringOwner": "Dolev Tsuberi",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2024-09",
@@ -1150,16 +1153,6 @@
       "stageTimeline": {}
     },
     {
-      "id": 9622,
-      "title": "Excluding Databricks from DFS billing",
-      "pmOwner": "Aviv Mor",
-      "engineeringOwner": "Daniel Dahan",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2024-11"
-      }
-    },
-    {
       "id": 9157,
       "title": "MapV2 Migration",
       "pmOwner": "Arik Noyman",
@@ -1167,6 +1160,16 @@
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "publicPreview": "2024-09"
+      }
+    },
+    {
+      "id": 9622,
+      "title": "Excluding Databricks from DFS billing",
+      "pmOwner": "Aviv Mor",
+      "engineeringOwner": "Daniel Dahan",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2024-11"
       }
     },
     {
@@ -1181,17 +1184,6 @@
       }
     },
     {
-      "id": 9684,
-      "title": "VA in external registries - Jfrog Artifactory (SaaS)",
-      "pmOwner": "Beatriss Kovernaig",
-      "engineeringOwner": "Shilo Ayalon",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2024-10",
-        "privatePreview": "2024-11"
-      }
-    },
-    {
       "id": 8963,
       "title": "Advanced Hunting - Process Information",
       "pmOwner": "Eran Shitrit",
@@ -1203,24 +1195,26 @@
       }
     },
     {
-      "id": 9772,
-      "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
-      "pmOwner": "Melvyn Mildiner",
+      "id": 9684,
+      "title": "VA in external registries - Jfrog Artifactory (SaaS)",
+      "pmOwner": "Beatriss Kovernaig",
       "engineeringOwner": "Shilo Ayalon",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "publicPreview": "2024-10"
+        "publicPreview": "2024-10",
+        "privatePreview": "2024-11"
       }
     },
     {
-      "id": 10090,
-      "title": "Kubernetes host protection- Malware detection",
-      "pmOwner": "Gal Fenigshtein",
-      "engineeringOwner": "Dana Peled",
+      "id": 10787,
+      "title": "DF-Storage malware scanning - on-upload blob filtering",
+      "pmOwner": "Eitan Bremler",
+      "engineeringOwner": "Yoav Frandzel",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "publicPreview": "2024-11",
-        "ga": "2025-03"
+        "privatePreview": "2024-11",
+        "publicPreview": "2025-01",
+        "ga": "2025-05"
       }
     },
     {
@@ -1247,24 +1241,24 @@
       }
     },
     {
-      "id": 10787,
-      "title": "DF-Storage malware scanning - on-upload blob filtering",
-      "pmOwner": "Eitan Bremler",
-      "engineeringOwner": "Yoav Frandzel",
+      "id": 10090,
+      "title": "Kubernetes host protection- Malware detection",
+      "pmOwner": "Gal Fenigshtein",
+      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-11",
-        "publicPreview": "2025-01"
+        "publicPreview": "2024-11",
+        "ga": "2025-03"
       }
     },
     {
-      "id": 11004,
-      "title": "Next-Gen MDC: Cloud Initiative",
-      "pmOwner": "Noa Rifinski",
-      "engineeringOwner": "Arik Noyman",
+      "id": 9772,
+      "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
+      "pmOwner": "Melvyn Mildiner",
+      "engineeringOwner": "Shilo Ayalon",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
-        "privatePreview": "2024-11"
+        "publicPreview": "2024-10"
       }
     },
     {
@@ -1278,6 +1272,14 @@
       }
     },
     {
+      "id": 11767,
+      "title": "New inventory experience",
+      "pmOwner": "Tomer Spivak",
+      "engineeringOwner": "Moran Polack",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
       "id": 11640,
       "title": "Next-Gen MDC: Overview Dashboard",
       "pmOwner": "Lior Arviv",
@@ -1286,14 +1288,6 @@
       "stageTimeline": {
         "privatePreview": "2025-03"
       }
-    },
-    {
-      "id": 11767,
-      "title": "New inventory experience",
-      "pmOwner": "Tomer Spivak",
-      "engineeringOwner": "Moran Polack",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
     },
     {
       "id": 11109,
@@ -1307,26 +1301,20 @@
       }
     },
     {
+      "id": 11004,
+      "title": "Next-Gen MDC: Cloud Initiative",
+      "pmOwner": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2024-11"
+      }
+    },
+    {
       "id": 11787,
       "title": "New VA/recommendations experience SCC/MDC",
       "pmOwner": "Tomer Spivak",
       "engineeringOwner": "Moran Polack",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
-      "id": 11797,
-      "title": "Unified vulnerability experience in SCC",
-      "pmOwner": "Shahar Bahat",
-      "engineeringOwner": "Amit Aviram",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
-    },
-    {
-      "id": 11798,
-      "title": "Secrets recommendations without sub assessments",
-      "pmOwner": "Shahar Bahat",
-      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
@@ -1347,32 +1335,20 @@
       "stageTimeline": {}
     },
     {
-      "id": 11801,
-      "title": "Serverless MVP",
+      "id": 11797,
+      "title": "Unified vulnerability experience in SCC",
       "pmOwner": "Shahar Bahat",
-      "engineeringOwner": "Yossi Haber",
+      "engineeringOwner": "Amit Aviram",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
     {
-      "id": 11802,
-      "title": "DevOps: Agentless secret scanning in ADO and GitHub | pP",
-      "pmOwner": "Eitan Shteinberg",
-      "engineeringOwner": "Amgad Alaa",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2025-03"
-      }
-    },
-    {
-      "id": 11800,
-      "title": "BYOL deprecation - first phase",
+      "id": 11798,
+      "title": "Secrets recommendations without sub assessments",
       "pmOwner": "Shahar Bahat",
-      "engineeringOwner": "Amit Aviram",
+      "engineeringOwner": "Dana Peled",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2025-01"
-      }
+      "stageTimeline": {}
     },
     {
       "id": 11811,
@@ -1391,20 +1367,34 @@
       "stageTimeline": {}
     },
     {
-      "id": 12035,
-      "title": "[Private] Integration with Disrupt - Sensitive Interface Isolation  ",
-      "pmOwner": "Daniel Davraev",
-      "engineeringOwner": "Yossi Haber",
+      "id": 11800,
+      "title": "BYOL deprecation - first phase",
+      "pmOwner": "Shahar Bahat",
+      "engineeringOwner": "Amit Aviram",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
+      "stageTimeline": {
+        "publicPreview": "2025-01"
+      }
     },
     {
-      "id": 12030,
-      "title": "[Private] Secrets Scanning - Container image across the SDLC",
-      "pmOwner": "Daniel Davraev",
-      "engineeringOwner": "Shilo Ayalon",
+      "id": 11801,
+      "title": "Serverless MVP",
+      "pmOwner": "Shahar Bahat",
+      "engineeringOwner": "Yossi Haber",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
+      "stageTimeline": {
+        "privatePreview": "2025-05"
+      }
+    },
+    {
+      "id": 11802,
+      "title": "DevOps: Agentless secret scanning in ADO and GitHub | pP",
+      "pmOwner": "Eitan Shteinberg",
+      "engineeringOwner": "Amgad Alaa",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-03"
+      }
     },
     {
       "id": 11973,
@@ -1417,12 +1407,22 @@
       }
     },
     {
-      "id": 12040,
-      "title": "[Private] Public API For Response Actions ",
+      "id": 12030,
+      "title": "[Private] Secrets Scanning - Container image across the SDLC",
+      "pmOwner": "Daniel Davraev",
+      "engineeringOwner": "Shilo Ayalon",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 12035,
+      "title": "[Private] Sensitive Interface Isolation Response Action",
       "pmOwner": "Daniel Davraev",
       "engineeringOwner": "Yossi Haber",
       "productArea": "CESEC-Shiproom",
-      "stageTimeline": {}
+      "stageTimeline": {
+        "privatePreview": "2025-07"
+      }
     },
     {
       "id": 12187,
@@ -1436,12 +1436,33 @@
       }
     },
     {
-      "id": 12382,
-      "title": "D4APIs: Scanning for API secrets in Defender for Cloud",
-      "pmOwner": "Preetham Anand Naik",
-      "engineeringOwner": "Adit Dalvi",
+      "id": 12040,
+      "title": "[Private] Public API For Response Actions ",
+      "pmOwner": "Daniel Davraev",
+      "engineeringOwner": "Yossi Haber",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
+    },
+    {
+      "id": 12188,
+      "title": "DevOps: Comprehensive DevOps inventory in Defender portal",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Miri Kreitenberger",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-02",
+        "publicPreview": "2025-04"
+      }
+    },
+    {
+      "id": 12635,
+      "title": "AI-SPM in GCP",
+      "pmOwner": "Asaf Nakash",
+      "engineeringOwner": "Itai Rosenblatt",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2025-04"
+      }
     },
     {
       "id": 12337,
@@ -1465,31 +1486,10 @@
       }
     },
     {
-      "id": 12635,
-      "title": "AI-SPM in GCP",
-      "pmOwner": "Asaf Nakash",
-      "engineeringOwner": "Itai Rosenblatt",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "publicPreview": "2025-04"
-      }
-    },
-    {
-      "id": 12188,
-      "title": "DevOps: Comprehensive DevOps inventory in Defender portal",
-      "pmOwner": "Lara Goldstein",
-      "engineeringOwner": "Miri Kreitenberger",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2025-02",
-        "publicPreview": "2025-04"
-      }
-    },
-    {
-      "id": 12875,
-      "title": "CIEM: EPM code migration for existing MDC value",
-      "pmOwner": "Lara Goldstein",
-      "engineeringOwner": "Miri Kreitenberger",
+      "id": 12382,
+      "title": "D4APIs: Scanning for API secrets in Defender for Cloud",
+      "pmOwner": "Preetham Anand Naik",
+      "engineeringOwner": "Adit Dalvi",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
     },
@@ -1500,6 +1500,16 @@
       "engineeringOwner": "Amit Aviram",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
+    },
+    {
+      "id": 13525,
+      "title": "Exclude empty cloud storages from billing",
+      "pmOwner": "Lior Tsalovich",
+      "engineeringOwner": "Daniel Dahan",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-05"
+      }
     },
     {
       "id": 13193,
@@ -1513,24 +1523,34 @@
       }
     },
     {
-      "id": 13525,
-      "title": "Exclude  empty cloud  storage  from billing",
-      "pmOwner": "Lior Tsalovich",
-      "engineeringOwner": "Daniel Dahan",
-      "productArea": "CESEC-Shiproom",
-      "stageTimeline": {
-        "privatePreview": "2025-05"
-      }
-    },
-    {
       "id": 13061,
       "title": "Storage aggregated logs in Advanced hunting",
-      "pmOwner": "Eran Shitrit",
+      "pmOwner": "Lior Tsalovich",
       "engineeringOwner": "Haim Bendanan",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2025-03",
         "publicPreview": "2025-05"
+      }
+    },
+    {
+      "id": 12875,
+      "title": "CIEM: EPM code migration for existing MDC value",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Miri Kreitenberger",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
+      }
+    },
+    {
+      "id": 13881,
+      "title": "Software inventory (SBOM) for Container images",
+      "pmOwner": "Beatriss Kovernaig",
+      "engineeringOwner": "Shilo Ayalon",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
       }
     },
     {
@@ -1544,6 +1564,17 @@
       }
     },
     {
+      "id": 13819,
+      "title": "Support MDC Behaviors in Advanced Hunting",
+      "pmOwner": "Eran Shitrit",
+      "engineeringOwner": "Maayan Kremer",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-05",
+        "publicPreview": "2025-06"
+      }
+    },
+    {
       "id": 13593,
       "title": "D4AI - Purview Onboarding for Azure AI",
       "pmOwner": "Liran Levy",
@@ -1551,29 +1582,158 @@
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {
         "privatePreview": "2025-05",
-        "publicPreview": "2025-05"
+        "publicPreview": "2025-05",
+        "ga": "2025-07"
       }
     },
     {
       "id": 13550,
       "title": "Databricks VA on custom libraries",
-      "pmOwner": "Adi Shua Zucker",
+      "pmOwner": "Hadas Topor Cohen",
       "engineeringOwner": "Eran Gonen",
       "productArea": "CESEC-Shiproom",
       "stageTimeline": {}
+    },
+    {
+      "id": 13931,
+      "title": "Defender for Storage malware scanning - support file shares",
+      "pmOwner": "Eitan Bremler",
+      "engineeringOwner": "Yoav Frandzel",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
+      }
+    },
+    {
+      "id": 14085,
+      "title": "DevOps: Code to cloud mapping for IaC template to cloud resource leveraging build logs and LLMs",
+      "pmOwner": "Lara Goldstein",
+      "engineeringOwner": "Tomer Hoter",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
+      }
+    },
+    {
+      "id": 13892,
+      "title": "Defender for Storage antimalware automated response",
+      "pmOwner": "Eitan Bremler",
+      "engineeringOwner": "Yoav Frandzel",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06",
+        "publicPreview": "2025-07"
+      }
+    },
+    {
+      "id": 14135,
+      "title": "Devops: Defender for Cloud CLI platform with MDVM",
+      "pmOwner": "James Brotsos",
+      "engineeringOwner": "Richard Tucker",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
+      }
+    },
+    {
+      "id": 14157,
+      "title": "Secure AI Agents",
+      "pmOwner": "Asaf Nakash",
+      "engineeringOwner": "Lital Lechtman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-06"
+      }
+    },
+    {
+      "id": 14220,
+      "title": "4 new regulatory standards",
+      "pmOwner": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "publicPreview": "2025-07"
+      }
+    },
+    {
+      "id": 14246,
+      "title": "Next-Gen MDC: Unified Cloud Configuration Management Platform",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14249,
+      "title": "Scoping in MSEM (Supporting MDI scoping)",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Bar Brownshtein",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14248,
+      "title": "Next-Gen MDC: Improved VMs scoping across Device Groups & Cloud Scopes",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14247,
+      "title": "Next-Gen MDC: Security Policies: CSPM policies",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Aviram Adiri",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14251,
+      "title": "Next-Gen MDC: Conditions in cloud scopes CRUD",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14252,
+      "title": "Regulatory Compliance for M1 (Supporting for UDS)",
+      "pmOwner": "Ariel Saghiv",
+      "engineeringOwner": "Ronny Keshet",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14250,
+      "title": "Scoping in MSEM (Supporting MDI scoping) - Critical Assets Protection",
+      "pmOwner": "Keren Carmeli",
+      "engineeringOwner": "Bar Brownshtein",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {}
+    },
+    {
+      "id": 14424,
+      "title": "GHAS and Defender Native Integration",
+      "pmOwner": "Beatriss Kovernaig",
+      "engineeringOwner": "Roy Hadash",
+      "productArea": "CESEC-Shiproom",
+      "stageTimeline": {
+        "privatePreview": "2025-07"
+      }
     }
   ],
   "roadmapGrid": {
     "private-nov": [
       {
-        "id": 3751,
-        "title": "Advanced Hunting for Control Plane (ARM & k8s)",
-        "pmOwner": "Eran Shitrit",
-        "engineeringOwner": "Yossi Haber",
+        "id": 4016,
+        "title": "Agentless EDR discovery on Servers",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Dana Peled",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2023-11",
-          "publicPreview": "2024-05"
+          "publicPreview": "2023-12",
+          "ga": "2024-07"
         }
       },
       {
@@ -1600,6 +1760,17 @@
         }
       },
       {
+        "id": 3751,
+        "title": "Advanced Hunting for Control Plane (ARM & k8s)",
+        "pmOwner": "Eran Shitrit",
+        "engineeringOwner": "Yossi Haber",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2024-05"
+        }
+      },
+      {
         "id": 3759,
         "title": "Agentless Containers Posture in DCSPM and DfC - AWS and GCP",
         "pmOwner": "Maya Herskovic",
@@ -1608,18 +1779,6 @@
         "stageTimeline": {
           "privatePreview": "2023-11",
           "publicPreview": "2023-12"
-        }
-      },
-      {
-        "id": 4016,
-        "title": "Agentless EDR discovery on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Dana Peled",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-12",
-          "ga": "2024-07"
         }
       },
       {
@@ -1663,17 +1822,312 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-11",
-          "publicPreview": "2025-01"
+          "publicPreview": "2025-01",
+          "ga": "2025-05"
         }
       },
       {
         "id": 11004,
         "title": "Next-Gen MDC: Cloud Initiative",
-        "pmOwner": "Noa Rifinski",
+        "pmOwner": "Tal Rosler",
         "engineeringOwner": "Arik Noyman",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-11"
+        }
+      }
+    ],
+    "public-dec": [
+      {
+        "id": 4016,
+        "title": "Agentless EDR discovery on Servers",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-12",
+          "ga": "2024-07"
+        }
+      },
+      {
+        "id": 3993,
+        "title": "Agentless Malware detection on Servers",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-12"
+        }
+      },
+      {
+        "id": 3759,
+        "title": "Agentless Containers Posture in DCSPM and DfC - AWS and GCP",
+        "pmOwner": "Maya Herskovic",
+        "engineeringOwner": "Moria Ilan Navi",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-12"
+        }
+      },
+      {
+        "id": 4758,
+        "title": "XDR Integration",
+        "pmOwner": "Eran Shitrit",
+        "engineeringOwner": "Tomer Weinberger",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2023-12",
+          "ga": "2024-01"
+        }
+      }
+    ],
+    "ga-jul": [
+      {
+        "id": 4016,
+        "title": "Agentless EDR discovery on Servers",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-12",
+          "ga": "2024-07"
+        }
+      },
+      {
+        "id": 6023,
+        "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
+        "pmOwner": "Lara Goldstein",
+        "engineeringOwner": "Richard Tucker",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-02",
+          "publicPreview": "2024-05",
+          "ga": "2024-07"
+        }
+      },
+      {
+        "id": 8431,
+        "title": "Containers: AKS Resource Owner View",
+        "pmOwner": "Inbal Beitler",
+        "engineeringOwner": "Moran Polack",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-08",
+          "publicPreview": "2024-11",
+          "ga": "2025-07"
+        }
+      },
+      {
+        "id": 13593,
+        "title": "D4AI - Purview Onboarding for Azure AI",
+        "pmOwner": "Liran Levy",
+        "engineeringOwner": "Lital Lechtman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-05",
+          "publicPreview": "2025-05",
+          "ga": "2025-07"
+        }
+      }
+    ],
+    "public-nov": [
+      {
+        "id": 3863,
+        "title": "DCSPM for GCP [Billing]",
+        "pmOwner": "Tal Rosler",
+        "engineeringOwner": "Arik Noyman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-11",
+          "ga": "2023-11"
+        }
+      },
+      {
+        "id": 4105,
+        "title": "Defender for Azure  PostgreSQL flexible SKU",
+        "pmOwner": "Ido Keshet",
+        "engineeringOwner": "Tomer Rotstein",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2023-11"
+        }
+      },
+      {
+        "id": 6283,
+        "title": "D4APIs: Mapping APIs to backend compute to power broader application contextualization and aid attack path analysis",
+        "pmOwner": "Preetham Anand Naik",
+        "engineeringOwner": "Cheng Liu",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-11"
+        }
+      },
+      {
+        "id": 6340,
+        "title": "Setup experience in Azure Portal",
+        "pmOwner": "Lior Arviv",
+        "engineeringOwner": "Arik Noyman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-03",
+          "publicPreview": "2024-11"
+        }
+      },
+      {
+        "id": 8039,
+        "title": "D4APIs: API Security Posture packaged within DCSPM as native offering ",
+        "pmOwner": "Preetham Anand Naik",
+        "engineeringOwner": "Zonghao Liu",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-11"
+        }
+      },
+      {
+        "id": 7764,
+        "title": "DevOps: Partnership with Endor Labs reachability analysis - GA @ RSA",
+        "pmOwner": "Lara Goldstein",
+        "engineeringOwner": "Sindhu Nagesh",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-09",
+          "publicPreview": "2024-11"
+        }
+      },
+      {
+        "id": 8071,
+        "title": "D4APIs: [Ignite] Data Classification of API URLs and evidence to support investigation and triage",
+        "pmOwner": "Preetham Anand Naik",
+        "engineeringOwner": "Jin Son",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-11",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 8431,
+        "title": "Containers: AKS Resource Owner View",
+        "pmOwner": "Inbal Beitler",
+        "engineeringOwner": "Moran Polack",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-08",
+          "publicPreview": "2024-11",
+          "ga": "2025-07"
+        }
+      },
+      {
+        "id": 9622,
+        "title": "Excluding Databricks from DFS billing",
+        "pmOwner": "Aviv Mor",
+        "engineeringOwner": "Daniel Dahan",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-11"
+        }
+      },
+      {
+        "id": 10286,
+        "title": "Large files support in DF-Storage malware scanning",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-11",
+          "ga": "2025-02"
+        }
+      },
+      {
+        "id": 10090,
+        "title": "Kubernetes host protection- Malware detection",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-11",
+          "ga": "2025-03"
+        }
+      }
+    ],
+    "ga-nov": [
+      {
+        "id": 3863,
+        "title": "DCSPM for GCP [Billing]",
+        "pmOwner": "Tal Rosler",
+        "engineeringOwner": "Arik Noyman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-11",
+          "publicPreview": "2023-11",
+          "ga": "2023-11"
+        }
+      },
+      {
+        "id": 4167,
+        "title": "Malware Scanning for Azure Storage",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "ga": "2023-11",
+          "publicPreview": "2024-10"
+        }
+      },
+      {
+        "id": 6186,
+        "title": "D4APIs: Support for Azure API Management API Revisions",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Nasim Khanahmadliravi",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-08",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 6191,
+        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Vivek Chanadickal Saseendran",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-08",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 8071,
+        "title": "D4APIs: [Ignite] Data Classification of API URLs and evidence to support investigation and triage",
+        "pmOwner": "Preetham Anand Naik",
+        "engineeringOwner": "Jin Son",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-11",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 9880,
+        "title": "Cloud data available in Advanced Hunting GA",
+        "pmOwner": "Or Rapoport",
+        "engineeringOwner": "Amit Adani",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-10",
+          "publicPreview": "2024-10",
+          "ga": "2024-11"
         }
       }
     ],
@@ -1772,7 +2226,7 @@
       {
         "id": 13061,
         "title": "Storage aggregated logs in Advanced hunting",
-        "pmOwner": "Eran Shitrit",
+        "pmOwner": "Lior Tsalovich",
         "engineeringOwner": "Haim Bendanan",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
@@ -1798,193 +2252,12 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2025-05",
-          "publicPreview": "2025-05"
+          "publicPreview": "2025-05",
+          "ga": "2025-07"
         }
       }
     ],
-    "public-dec": [
-      {
-        "id": 3993,
-        "title": "Agentless Malware detection on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Dana Peled",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-12"
-        }
-      },
-      {
-        "id": 3759,
-        "title": "Agentless Containers Posture in DCSPM and DfC - AWS and GCP",
-        "pmOwner": "Maya Herskovic",
-        "engineeringOwner": "Moria Ilan Navi",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-12"
-        }
-      },
-      {
-        "id": 4016,
-        "title": "Agentless EDR discovery on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Dana Peled",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-12",
-          "ga": "2024-07"
-        }
-      },
-      {
-        "id": 4758,
-        "title": "XDR Integration",
-        "pmOwner": "Eran Shitrit",
-        "engineeringOwner": "Tomer Weinberger",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2023-12",
-          "ga": "2024-01"
-        }
-      }
-    ],
-    "public-nov": [
-      {
-        "id": 3863,
-        "title": "DCSPM for GCP [Billing]",
-        "pmOwner": "Tal Rosler",
-        "engineeringOwner": "Arik Noyman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-11",
-          "ga": "2023-11"
-        }
-      },
-      {
-        "id": 4105,
-        "title": "Defender for Azure  PostgreSQL flexible SKU",
-        "pmOwner": "Ido Keshet",
-        "engineeringOwner": "Tomer Rotstein",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2023-11"
-        }
-      },
-      {
-        "id": 6283,
-        "title": "D4APIs: Mapping APIs to backend compute to power broader application contextualization and aid attack path analysis",
-        "pmOwner": "Preetham Anand Naik",
-        "engineeringOwner": "Cheng Liu",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 6340,
-        "title": "Setup experience in Azure Portal",
-        "pmOwner": "Lior Arviv",
-        "engineeringOwner": "Arik Noyman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-03",
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 8039,
-        "title": "D4APIs: API Security Posture packaged within DCSPM as native offering ",
-        "pmOwner": "Preetham Anand Naik",
-        "engineeringOwner": "Zonghao Liu",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 7764,
-        "title": "DevOps: Partnership with Endor Labs reachability analysis - GA @ RSA",
-        "pmOwner": "Lara Goldstein",
-        "engineeringOwner": "Sindhu Nagesh",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-09",
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 8071,
-        "title": "D4APIs: [Ignite] Data Classification of API URLs and evidence to support investigation and triage",
-        "pmOwner": "Preetham Anand Naik",
-        "engineeringOwner": "Jin Son",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-11",
-          "ga": "2024-11"
-        }
-      },
-      {
-        "id": 8431,
-        "title": "Containers: AKS Resource Owner View",
-        "pmOwner": "Inbal Beitler",
-        "engineeringOwner": "Moran Polack",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-08",
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 9622,
-        "title": "Excluding Databricks from DFS billing",
-        "pmOwner": "Aviv Mor",
-        "engineeringOwner": "Daniel Dahan",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-11"
-        }
-      },
-      {
-        "id": 10090,
-        "title": "Kubernetes host protection- Malware detection",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Dana Peled",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-11",
-          "ga": "2025-03"
-        }
-      },
-      {
-        "id": 10286,
-        "title": "Large files support in DF-Storage malware scanning",
-        "pmOwner": "Eitan Bremler",
-        "engineeringOwner": "Yoav Frandzel",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-11",
-          "ga": "2025-02"
-        }
-      }
-    ],
-    "ga-nov": [
-      {
-        "id": 3863,
-        "title": "DCSPM for GCP [Billing]",
-        "pmOwner": "Tal Rosler",
-        "engineeringOwner": "Arik Noyman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-11",
-          "ga": "2023-11"
-        }
-      },
+    "public-oct": [
       {
         "id": 4167,
         "title": "Malware Scanning for Azure Storage",
@@ -1997,39 +2270,58 @@
         }
       },
       {
-        "id": 6191,
-        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
-        "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Vivek Chanadickal Saseendran",
+        "id": 8135,
+        "title": "New regulatory compliance standards (EY integration)",
+        "pmOwner": "Melvyn Mildiner",
+        "engineeringOwner": "Arik Noyman",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-07",
-          "publicPreview": "2024-08",
-          "ga": "2024-11"
+          "publicPreview": "2024-10"
         }
       },
       {
-        "id": 6186,
-        "title": "D4APIs: Support for Azure API Management API Revisions",
-        "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Nasim Khanahmadliravi",
+        "id": 8528,
+        "title": "[GA] K8s Response - network isolation for Pod & Workload and terminate Pod",
+        "pmOwner": "Daniel Davraev",
+        "engineeringOwner": "Yossi Haber",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-08",
-          "ga": "2024-11"
+          "privatePreview": "2024-08",
+          "publicPreview": "2024-10"
         }
       },
       {
-        "id": 8071,
-        "title": "D4APIs: [Ignite] Data Classification of API URLs and evidence to support investigation and triage",
-        "pmOwner": "Preetham Anand Naik",
-        "engineeringOwner": "Jin Son",
+        "id": 8760,
+        "title": "Security guardrails- Gate Kubernetes deployments (admission control)",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Dolev Tsuberi",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-11",
-          "ga": "2024-11"
+          "privatePreview": "2024-09",
+          "publicPreview": "2024-10"
+        }
+      },
+      {
+        "id": 8963,
+        "title": "Advanced Hunting - Process Information",
+        "pmOwner": "Eran Shitrit",
+        "engineeringOwner": "Tomer Weinberger",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-09",
+          "publicPreview": "2024-10"
+        }
+      },
+      {
+        "id": 9684,
+        "title": "VA in external registries - Jfrog Artifactory (SaaS)",
+        "pmOwner": "Beatriss Kovernaig",
+        "engineeringOwner": "Shilo Ayalon",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-10",
+          "privatePreview": "2024-11"
         }
       },
       {
@@ -2043,31 +2335,15 @@
           "publicPreview": "2024-10",
           "ga": "2024-11"
         }
-      }
-    ],
-    "ga-jul": [
-      {
-        "id": 4016,
-        "title": "Agentless EDR discovery on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Dana Peled",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-11",
-          "publicPreview": "2023-12",
-          "ga": "2024-07"
-        }
       },
       {
-        "id": 6023,
-        "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
-        "pmOwner": "Lara Goldstein",
-        "engineeringOwner": "Richard Tucker",
+        "id": 9772,
+        "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
+        "pmOwner": "Melvyn Mildiner",
+        "engineeringOwner": "Shilo Ayalon",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
-          "privatePreview": "2024-02",
-          "publicPreview": "2024-05",
-          "ga": "2024-07"
+          "publicPreview": "2024-10"
         }
       }
     ],
@@ -2109,7 +2385,7 @@
       {
         "id": 4962,
         "title": "Support risk hunting and attack path analysis for Kubernetes based on Kubernetes authorization data (role based access control)",
-        "pmOwner": "Tomer Spivak",
+        "pmOwner": "Maya Herskovic",
         "engineeringOwner": "Moran Polack",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
@@ -2142,7 +2418,7 @@
       },
       {
         "id": 5106,
-        "title": "Public preview of Threat detection based on DNS signals ",
+        "title": "Threat detection based on DNS signals",
         "pmOwner": "Eyal Gur",
         "engineeringOwner": "Jonathan Gazit",
         "productArea": "CESEC-Shiproom",
@@ -2220,95 +2496,26 @@
           "privatePreview": "2024-07",
           "publicPreview": "2024-07"
         }
-      }
-    ],
-    "public-oct": [
+      },
       {
-        "id": 4167,
-        "title": "Malware Scanning for Azure Storage",
+        "id": 13892,
+        "title": "Defender for Storage antimalware automated response",
         "pmOwner": "Eitan Bremler",
         "engineeringOwner": "Yoav Frandzel",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
-          "ga": "2023-11",
-          "publicPreview": "2024-10"
+          "privatePreview": "2025-06",
+          "publicPreview": "2025-07"
         }
       },
       {
-        "id": 8135,
-        "title": "New regulatory compliance standards (EY integration)",
-        "pmOwner": "Melvyn Mildiner",
+        "id": 14220,
+        "title": "4 new regulatory standards",
+        "pmOwner": "Tal Rosler",
         "engineeringOwner": "Arik Noyman",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-10"
-        }
-      },
-      {
-        "id": 8528,
-        "title": "[GA] K8s Response - network isolation for Pod & Workload and terminate Pod",
-        "pmOwner": "Daniel Davraev",
-        "engineeringOwner": "Yossi Haber",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-08",
-          "publicPreview": "2024-10"
-        }
-      },
-      {
-        "id": 8760,
-        "title": "Security guardrails- Gate Kubernetes deployments (admission control)",
-        "pmOwner": "Beatriss Kovernaig",
-        "engineeringOwner": "Miri Cohen",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-09",
-          "publicPreview": "2024-10"
-        }
-      },
-      {
-        "id": 9684,
-        "title": "VA in external registries - Jfrog Artifactory (SaaS)",
-        "pmOwner": "Beatriss Kovernaig",
-        "engineeringOwner": "Shilo Ayalon",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-10",
-          "privatePreview": "2024-11"
-        }
-      },
-      {
-        "id": 8963,
-        "title": "Advanced Hunting - Process Information",
-        "pmOwner": "Eran Shitrit",
-        "engineeringOwner": "Tomer Weinberger",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-09",
-          "publicPreview": "2024-10"
-        }
-      },
-      {
-        "id": 9772,
-        "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
-        "pmOwner": "Melvyn Mildiner",
-        "engineeringOwner": "Shilo Ayalon",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-10"
-        }
-      },
-      {
-        "id": 9880,
-        "title": "Cloud data available in Advanced Hunting GA",
-        "pmOwner": "Or Rapoport",
-        "engineeringOwner": "Amit Adani",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-10",
-          "publicPreview": "2024-10",
-          "ga": "2024-11"
+          "publicPreview": "2025-07"
         }
       }
     ],
@@ -2456,7 +2663,8 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-11",
-          "publicPreview": "2025-01"
+          "publicPreview": "2025-01",
+          "ga": "2025-05"
         }
       },
       {
@@ -2467,72 +2675,6 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "publicPreview": "2025-01"
-        }
-      }
-    ],
-    "public-apr": [
-      {
-        "id": 4602,
-        "title": "Cloud deployment secrets",
-        "pmOwner": "Aviv Mor",
-        "engineeringOwner": "Matan Shabtay",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2023-12",
-          "publicPreview": "2024-04"
-        }
-      },
-      {
-        "id": 7080,
-        "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
-        "pmOwner": "Charles Oxyer",
-        "engineeringOwner": "Arik Noyman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-04"
-        }
-      },
-      {
-        "id": 12361,
-        "title": "DF Storage: Index tags enhancements ",
-        "pmOwner": "Eitan Bremler",
-        "engineeringOwner": "Yoav Frandzel",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2025-03",
-          "publicPreview": "2025-04"
-        }
-      },
-      {
-        "id": 12635,
-        "title": "AI-SPM in GCP",
-        "pmOwner": "Asaf Nakash",
-        "engineeringOwner": "Itai Rosenblatt",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2025-04"
-        }
-      },
-      {
-        "id": 12188,
-        "title": "DevOps: Comprehensive DevOps inventory in Defender portal",
-        "pmOwner": "Lara Goldstein",
-        "engineeringOwner": "Miri Kreitenberger",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2025-02",
-          "publicPreview": "2025-04"
-        }
-      },
-      {
-        "id": 13193,
-        "title": "Defender for SQL vNext",
-        "pmOwner": "Tal Berdah",
-        "engineeringOwner": "Tomer Levav",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2025-04",
-          "ga": "2025-05"
         }
       }
     ],
@@ -2575,7 +2717,7 @@
         "id": 5008,
         "title": "Kubernetes hosts protection- VA detection",
         "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Amit Aviram",
+        "engineeringOwner": "Ola Lavi",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01",
@@ -2627,12 +2769,89 @@
         }
       }
     ],
+    "public-apr": [
+      {
+        "id": 4602,
+        "title": "Cloud deployment secrets",
+        "pmOwner": "Aviv Mor",
+        "engineeringOwner": "Matan Shabtay",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2023-12",
+          "publicPreview": "2024-04"
+        }
+      },
+      {
+        "id": 7080,
+        "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
+        "pmOwner": "Charles Oxyer",
+        "engineeringOwner": "Arik Noyman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-04"
+        }
+      },
+      {
+        "id": 12188,
+        "title": "DevOps: Comprehensive DevOps inventory in Defender portal",
+        "pmOwner": "Lara Goldstein",
+        "engineeringOwner": "Miri Kreitenberger",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-02",
+          "publicPreview": "2025-04"
+        }
+      },
+      {
+        "id": 12635,
+        "title": "AI-SPM in GCP",
+        "pmOwner": "Asaf Nakash",
+        "engineeringOwner": "Itai Rosenblatt",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2025-04"
+        }
+      },
+      {
+        "id": 12361,
+        "title": "DF Storage: Index tags enhancements ",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-03",
+          "publicPreview": "2025-04"
+        }
+      },
+      {
+        "id": 13193,
+        "title": "Defender for SQL vNext",
+        "pmOwner": "Tal Berdah",
+        "engineeringOwner": "Tomer Levav",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2025-04",
+          "ga": "2025-05"
+        }
+      }
+    ],
     "private-jan": [
       {
         "id": 4783,
         "title": "Business Criticality",
         "pmOwner": "Tal Rosler",
         "engineeringOwner": "Arik Noyman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-01",
+          "publicPreview": "2024-03"
+        }
+      },
+      {
+        "id": 4836,
+        "title": "Remediation capabilities for AWS & GCP",
+        "pmOwner": "Tal Rosler",
+        "engineeringOwner": "Aviram Adiri",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01",
@@ -2661,17 +2880,6 @@
         }
       },
       {
-        "id": 4836,
-        "title": "Remediation capabilities for AWS & GCP",
-        "pmOwner": "Tal Rosler",
-        "engineeringOwner": "Aviram Adiri",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-01",
-          "publicPreview": "2024-03"
-        }
-      },
-      {
         "id": 4915,
         "title": "EPM Integration - Entitlements",
         "pmOwner": "Tal Rosler",
@@ -2679,6 +2887,18 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01"
+        }
+      },
+      {
+        "id": 5008,
+        "title": "Kubernetes hosts protection- VA detection",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Ola Lavi",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-01",
+          "publicPreview": "2024-08",
+          "ga": "2025-03"
         }
       },
       {
@@ -2691,18 +2911,6 @@
           "privatePreview": "2024-01",
           "publicPreview": "2024-01",
           "ga": "2024-02"
-        }
-      },
-      {
-        "id": 5008,
-        "title": "Kubernetes hosts protection- VA detection",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Amit Aviram",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-01",
-          "publicPreview": "2024-08",
-          "ga": "2025-03"
         }
       },
       {
@@ -2729,6 +2937,18 @@
         }
       },
       {
+        "id": 5098,
+        "title": "File Integrity Monitoring on Servers",
+        "pmOwner": "Aviv Mor",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-01",
+          "publicPreview": "2024-08",
+          "ga": "2024-09"
+        }
+      },
+      {
         "id": 5089,
         "title": "Advanced Hunting for k8s - Merged to ARM",
         "pmOwner": "Eran Shitrit",
@@ -2736,18 +2956,6 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01"
-        }
-      },
-      {
-        "id": 5098,
-        "title": "File Integrity Monitoring on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Erel Hansav",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-01",
-          "publicPreview": "2024-08",
-          "ga": "2024-09"
         }
       },
       {
@@ -2785,10 +2993,10 @@
         }
       },
       {
-        "id": 4865,
-        "title": "Enhanced regulatory compliance standards coverage (AWS/GCP)",
-        "pmOwner": "Melvyn Mildiner",
-        "engineeringOwner": "Arik Noyman",
+        "id": 4836,
+        "title": "Remediation capabilities for AWS & GCP",
+        "pmOwner": "Tal Rosler",
+        "engineeringOwner": "Aviram Adiri",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01",
@@ -2796,10 +3004,10 @@
         }
       },
       {
-        "id": 4836,
-        "title": "Remediation capabilities for AWS & GCP",
-        "pmOwner": "Tal Rosler",
-        "engineeringOwner": "Aviram Adiri",
+        "id": 4865,
+        "title": "Enhanced regulatory compliance standards coverage (AWS/GCP)",
+        "pmOwner": "Melvyn Mildiner",
+        "engineeringOwner": "Arik Noyman",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01",
@@ -2965,16 +3173,6 @@
         }
       },
       {
-        "id": 12337,
-        "title": "Internet Exposure Analysis - Trusted IPs",
-        "pmOwner": "Preetham Anand Naik",
-        "engineeringOwner": "Miri Kreitenberger",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2025-02"
-        }
-      },
-      {
         "id": 12188,
         "title": "DevOps: Comprehensive DevOps inventory in Defender portal",
         "pmOwner": "Lara Goldstein",
@@ -2983,6 +3181,16 @@
         "stageTimeline": {
           "privatePreview": "2025-02",
           "publicPreview": "2025-04"
+        }
+      },
+      {
+        "id": 12337,
+        "title": "Internet Exposure Analysis - Trusted IPs",
+        "pmOwner": "Preetham Anand Naik",
+        "engineeringOwner": "Miri Kreitenberger",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-02"
         }
       }
     ],
@@ -3014,8 +3222,8 @@
       {
         "id": 5098,
         "title": "File Integrity Monitoring on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Erel Hansav",
+        "pmOwner": "Aviv Mor",
+        "engineeringOwner": "Dana Peled",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-01",
@@ -3096,7 +3304,7 @@
       {
         "id": 4962,
         "title": "Support risk hunting and attack path analysis for Kubernetes based on Kubernetes authorization data (role based access control)",
-        "pmOwner": "Tomer Spivak",
+        "pmOwner": "Maya Herskovic",
         "engineeringOwner": "Moran Polack",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
@@ -3119,7 +3327,7 @@
       {
         "id": 5130,
         "title": "Next-Gen MDC: Risk-based Recommendations",
-        "pmOwner": "Yael Genut",
+        "pmOwner": "Karin Tenne",
         "engineeringOwner": "Arik Noyman",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
@@ -3226,6 +3434,18 @@
         }
       },
       {
+        "id": 10787,
+        "title": "DF-Storage malware scanning - on-upload blob filtering",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-11",
+          "publicPreview": "2025-01",
+          "ga": "2025-05"
+        }
+      },
+      {
         "id": 13193,
         "title": "Defender for SQL vNext",
         "pmOwner": "Tal Berdah",
@@ -3263,6 +3483,16 @@
         }
       },
       {
+        "id": 6048,
+        "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
+        "pmOwner": "Eitan Shteinberg",
+        "engineeringOwner": "Moshe Israel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-03"
+        }
+      },
+      {
         "id": 6038,
         "title": "DevOps: As a security admin, I can gate deployments within pipelines based on security scan results",
         "pmOwner": "James Brotsos",
@@ -3281,16 +3511,6 @@
         "stageTimeline": {
           "privatePreview": "2024-03",
           "publicPreview": "2024-06"
-        }
-      },
-      {
-        "id": 6048,
-        "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
-        "pmOwner": "Eitan Shteinberg",
-        "engineeringOwner": "Moshe Israel",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-03"
         }
       },
       {
@@ -3428,12 +3648,177 @@
       {
         "id": 13061,
         "title": "Storage aggregated logs in Advanced hunting",
-        "pmOwner": "Eran Shitrit",
+        "pmOwner": "Lior Tsalovich",
         "engineeringOwner": "Haim Bendanan",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2025-03",
           "publicPreview": "2025-05"
+        }
+      }
+    ],
+    "private-jun": [
+      {
+        "id": 4965,
+        "title": "Code to cloud containers assessments experience",
+        "pmOwner": "Inbal Beitler",
+        "engineeringOwner": "Moran Polack",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 12875,
+        "title": "CIEM: EPM code migration for existing MDC value",
+        "pmOwner": "Lara Goldstein",
+        "engineeringOwner": "Miri Kreitenberger",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 13881,
+        "title": "Software inventory (SBOM) for Container images",
+        "pmOwner": "Beatriss Kovernaig",
+        "engineeringOwner": "Shilo Ayalon",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 13931,
+        "title": "Defender for Storage malware scanning - support file shares",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 14085,
+        "title": "DevOps: Code to cloud mapping for IaC template to cloud resource leveraging build logs and LLMs",
+        "pmOwner": "Lara Goldstein",
+        "engineeringOwner": "Tomer Hoter",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 13892,
+        "title": "Defender for Storage antimalware automated response",
+        "pmOwner": "Eitan Bremler",
+        "engineeringOwner": "Yoav Frandzel",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06",
+          "publicPreview": "2025-07"
+        }
+      },
+      {
+        "id": 14135,
+        "title": "Devops: Defender for Cloud CLI platform with MDVM",
+        "pmOwner": "James Brotsos",
+        "engineeringOwner": "Richard Tucker",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      },
+      {
+        "id": 14157,
+        "title": "Secure AI Agents",
+        "pmOwner": "Asaf Nakash",
+        "engineeringOwner": "Lital Lechtman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-06"
+        }
+      }
+    ],
+    "public-aug": [
+      {
+        "id": 5008,
+        "title": "Kubernetes hosts protection- VA detection",
+        "pmOwner": "Gal Fenigshtein",
+        "engineeringOwner": "Ola Lavi",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-01",
+          "publicPreview": "2024-08",
+          "ga": "2025-03"
+        }
+      },
+      {
+        "id": 5098,
+        "title": "File Integrity Monitoring on Servers",
+        "pmOwner": "Aviv Mor",
+        "engineeringOwner": "Dana Peled",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-01",
+          "publicPreview": "2024-08",
+          "ga": "2024-09"
+        }
+      },
+      {
+        "id": 6186,
+        "title": "D4APIs: Support for Azure API Management API Revisions",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Nasim Khanahmadliravi",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-08",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 6191,
+        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Vivek Chanadickal Saseendran",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-07",
+          "publicPreview": "2024-08",
+          "ga": "2024-11"
+        }
+      },
+      {
+        "id": 8426,
+        "title": "[Private] Anti Malware Protection in runtime",
+        "pmOwner": "Eyal Gur",
+        "engineeringOwner": "Idan Gutman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-08",
+          "privatePreview": "2025-04"
+        }
+      },
+      {
+        "id": 8457,
+        "title": "VA recommendations alignment in Ibiza portal and MDC API",
+        "pmOwner": "Tomer Spivak",
+        "engineeringOwner": "Moran Polack",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-08"
+        }
+      },
+      {
+        "id": 8583,
+        "title": "VM Baselines powered by Guest Configuration",
+        "pmOwner": "Shahar Bahat",
+        "engineeringOwner": "Bar Eitan",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-08",
+          "ga": "2024-08"
         }
       }
     ],
@@ -3492,126 +3877,6 @@
         "stageTimeline": {
           "publicPreview": "2024-11",
           "ga": "2025-02"
-        }
-      }
-    ],
-    "public-aug": [
-      {
-        "id": 5008,
-        "title": "Kubernetes hosts protection- VA detection",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Amit Aviram",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-01",
-          "publicPreview": "2024-08",
-          "ga": "2025-03"
-        }
-      },
-      {
-        "id": 5098,
-        "title": "File Integrity Monitoring on Servers",
-        "pmOwner": "Gal Fenigshtein",
-        "engineeringOwner": "Erel Hansav",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-01",
-          "publicPreview": "2024-08",
-          "ga": "2024-09"
-        }
-      },
-      {
-        "id": 6191,
-        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
-        "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Vivek Chanadickal Saseendran",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-08",
-          "ga": "2024-11"
-        }
-      },
-      {
-        "id": 6186,
-        "title": "D4APIs: Support for Azure API Management API Revisions",
-        "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Nasim Khanahmadliravi",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-07",
-          "publicPreview": "2024-08",
-          "ga": "2024-11"
-        }
-      },
-      {
-        "id": 8426,
-        "title": "[Private] Anti Malware Protection in runtime",
-        "pmOwner": "Eyal Gur",
-        "engineeringOwner": "Idan Gutman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-08",
-          "privatePreview": "2025-04"
-        }
-      },
-      {
-        "id": 8457,
-        "title": "VA recommendations alignment in Ibiza portal and MDC API",
-        "pmOwner": "Tomer Spivak",
-        "engineeringOwner": "Moran Polack",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-08"
-        }
-      },
-      {
-        "id": 8583,
-        "title": "VM Baselines powered by Guest Configuration",
-        "pmOwner": "Shahar Bahat",
-        "engineeringOwner": "Bar Eitan",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-08",
-          "ga": "2024-08"
-        }
-      }
-    ],
-    "ga-apr": [
-      {
-        "id": 5051,
-        "title": "Multi-Cloud threat detection - GA",
-        "pmOwner": "Eyal Gur",
-        "engineeringOwner": "Tomer Hamtzani",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-01",
-          "privatePreview": "2024-02",
-          "ga": "2024-04"
-        }
-      },
-      {
-        "id": 5295,
-        "title": "Defender for MySQL Flexible Servers",
-        "pmOwner": "Catalin Esanu",
-        "engineeringOwner": "Ofir Haviv",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "publicPreview": "2024-02",
-          "privatePreview": "2024-03",
-          "ga": "2024-04"
-        }
-      },
-      {
-        "id": 6732,
-        "title": "Threat Protection for AI Apps in Azure",
-        "pmOwner": "Liran Levy",
-        "engineeringOwner": "Lital Lechtman",
-        "productArea": "CESEC-Shiproom",
-        "stageTimeline": {
-          "privatePreview": "2024-03",
-          "publicPreview": "2024-07",
-          "ga": "2025-04"
         }
       }
     ],
@@ -3684,6 +3949,44 @@
         }
       }
     ],
+    "ga-apr": [
+      {
+        "id": 5051,
+        "title": "Multi-Cloud threat detection - GA",
+        "pmOwner": "Eyal Gur",
+        "engineeringOwner": "Tomer Hamtzani",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-01",
+          "privatePreview": "2024-02",
+          "ga": "2024-04"
+        }
+      },
+      {
+        "id": 5295,
+        "title": "Defender for MySQL Flexible Servers",
+        "pmOwner": "Catalin Esanu",
+        "engineeringOwner": "Ofir Haviv",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "publicPreview": "2024-02",
+          "privatePreview": "2024-03",
+          "ga": "2024-04"
+        }
+      },
+      {
+        "id": 6732,
+        "title": "Threat Protection for AI Apps in Azure",
+        "pmOwner": "Liran Levy",
+        "engineeringOwner": "Lital Lechtman",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2024-03",
+          "publicPreview": "2024-07",
+          "ga": "2025-04"
+        }
+      }
+    ],
     "private-jul": [
       {
         "id": 5096,
@@ -3697,7 +4000,7 @@
       },
       {
         "id": 5106,
-        "title": "Public preview of Threat detection based on DNS signals ",
+        "title": "Threat detection based on DNS signals",
         "pmOwner": "Eyal Gur",
         "engineeringOwner": "Jonathan Gazit",
         "productArea": "CESEC-Shiproom",
@@ -3717,10 +4020,10 @@
         }
       },
       {
-        "id": 6191,
-        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
+        "id": 6186,
+        "title": "D4APIs: Support for Azure API Management API Revisions",
         "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Vivek Chanadickal Saseendran",
+        "engineeringOwner": "Nasim Khanahmadliravi",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-07",
@@ -3729,10 +4032,10 @@
         }
       },
       {
-        "id": 6186,
-        "title": "D4APIs: Support for Azure API Management API Revisions",
+        "id": 6191,
+        "title": "D4APIs: Support for multi-regional Azure API Management gateways",
         "pmOwner": "Haris Sohail",
-        "engineeringOwner": "Nasim Khanahmadliravi",
+        "engineeringOwner": "Vivek Chanadickal Saseendran",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-07",
@@ -3817,6 +4120,26 @@
           "privatePreview": "2024-07",
           "publicPreview": "2024-10"
         }
+      },
+      {
+        "id": 12035,
+        "title": "[Private] Sensitive Interface Isolation Response Action",
+        "pmOwner": "Daniel Davraev",
+        "engineeringOwner": "Yossi Haber",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-07"
+        }
+      },
+      {
+        "id": 14424,
+        "title": "GHAS and Defender Native Integration",
+        "pmOwner": "Beatriss Kovernaig",
+        "engineeringOwner": "Roy Hadash",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-07"
+        }
       }
     ],
     "public-jun": [
@@ -3852,6 +4175,17 @@
           "privatePreview": "2024-04",
           "publicPreview": "2024-06",
           "ga": "2024-09"
+        }
+      },
+      {
+        "id": 13819,
+        "title": "Support MDC Behaviors in Advanced Hunting",
+        "pmOwner": "Eran Shitrit",
+        "engineeringOwner": "Maayan Kremer",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-05",
+          "publicPreview": "2025-06"
         }
       }
     ],
@@ -3907,13 +4241,34 @@
         }
       },
       {
+        "id": 11801,
+        "title": "Serverless MVP",
+        "pmOwner": "Shahar Bahat",
+        "engineeringOwner": "Yossi Haber",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-05"
+        }
+      },
+      {
         "id": 13525,
-        "title": "Exclude  empty cloud  storage  from billing",
+        "title": "Exclude empty cloud storages from billing",
         "pmOwner": "Lior Tsalovich",
         "engineeringOwner": "Daniel Dahan",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2025-05"
+        }
+      },
+      {
+        "id": 13819,
+        "title": "Support MDC Behaviors in Advanced Hunting",
+        "pmOwner": "Eran Shitrit",
+        "engineeringOwner": "Maayan Kremer",
+        "productArea": "CESEC-Shiproom",
+        "stageTimeline": {
+          "privatePreview": "2025-05",
+          "publicPreview": "2025-06"
         }
       },
       {
@@ -3924,14 +4279,15 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2025-05",
-          "publicPreview": "2025-05"
+          "publicPreview": "2025-05",
+          "ga": "2025-07"
         }
       }
     ],
     "private-aug": [
       {
         "id": 7763,
-        "title": "DevOps: Agentless code scanning | GA @ TBD",
+        "title": "DevOps: Agentless code scanning | PP update",
         "pmOwner": "Eitan Shteinberg",
         "engineeringOwner": "Richard Tucker",
         "productArea": "CESEC-Shiproom",
@@ -3948,7 +4304,8 @@
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-08",
-          "publicPreview": "2024-11"
+          "publicPreview": "2024-11",
+          "ga": "2025-07"
         }
       },
       {
@@ -3966,7 +4323,7 @@
     "public-sep": [
       {
         "id": 7763,
-        "title": "DevOps: Agentless code scanning | GA @ TBD",
+        "title": "DevOps: Agentless code scanning | PP update",
         "pmOwner": "Eitan Shteinberg",
         "engineeringOwner": "Richard Tucker",
         "productArea": "CESEC-Shiproom",
@@ -4012,8 +4369,8 @@
       {
         "id": 8760,
         "title": "Security guardrails- Gate Kubernetes deployments (admission control)",
-        "pmOwner": "Beatriss Kovernaig",
-        "engineeringOwner": "Miri Cohen",
+        "pmOwner": "Haris Sohail",
+        "engineeringOwner": "Dolev Tsuberi",
         "productArea": "CESEC-Shiproom",
         "stageTimeline": {
           "privatePreview": "2024-09",
@@ -4072,8 +4429,8 @@
     ]
   },
   "metadata": {
-    "lastUpdated": "2025-05-26T14:04:37.311Z",
-    "totalFeatures": 153,
+    "lastUpdated": "2025-07-28T08:35:50.691Z",
+    "totalFeatures": 169,
     "timelineMonths": [
       "jan",
       "feb",

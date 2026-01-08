@@ -4,12 +4,17 @@ import { ADOClient } from './ado-client';
 import { WorkItem, WorkItemRevision, Feature, TimelineData, RoadmapFeature, RoadmapData, Transition } from './types';
 
 export class FeatureTimelineCollector {
-    private readonly projectName = "CESEC-Shiproom";
+    private readonly projectName: string;
     private features: Feature[] = [];
     private adoClient: ADOClient;
 
     constructor() {
         this.adoClient = new ADOClient();
+        const projectName = process.env.ADO_PROJECT;
+        if (!projectName) {
+            throw new Error('ADO_PROJECT environment variable is required');
+        }
+        this.projectName = projectName;
     }
 
     /**

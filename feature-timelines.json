@@ -1,11 +1,11 @@
 {
   "features": [
     {
-      "id": 3751,
-      "title": "Advanced Hunting for Control Plane (ARM & k8s)",
+      "id": 4016,
+      "title": "Agentless EDR discovery on Servers",
       "transitions": [
         {
-          "timestamp": "2023-11-12T09:06:02.307Z",
+          "timestamp": "2023-11-15T14:37:22.097Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -13,63 +13,79 @@
           "duration": 0
         },
         {
-          "timestamp": "2023-11-12T09:06:27.337Z",
+          "timestamp": "2023-11-15T14:37:27.75Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
+          "toColumn": "private to Public",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-12-13T09:55:51.507Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public",
           "toColumn": "Execution to private",
           "duration": 0
         },
         {
-          "timestamp": "2023-11-13T11:55:15.557Z",
+          "timestamp": "2023-12-13T12:28:33.967Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private",
           "toColumn": "private to Public",
-          "duration": 1.09
-        },
-        {
-          "timestamp": "2023-11-14T08:57:53.893Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "private to Public",
-          "toColumn": "Post-Planning",
           "duration": 0
         },
         {
-          "timestamp": "2023-11-14T08:58:10.057Z",
-          "fromState": "New",
+          "timestamp": "2023-12-13T12:28:35.2Z",
+          "fromState": "Active",
           "toState": "Active",
-          "fromColumn": "Post-Planning",
+          "fromColumn": "private to Public",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-12-13T12:28:41.18Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
           "toColumn": "Execution to private",
           "duration": 0
         },
         {
-          "timestamp": "2024-01-10T10:27:54.683Z",
+          "timestamp": "2023-12-25T14:19:55.033Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private",
-          "toColumn": "Ring 1: Execution to private",
-          "duration": 0.07
+          "toColumn": "private to Public",
+          "duration": 5.23
         },
         {
-          "timestamp": "2024-01-10T10:28:17.663Z",
+          "timestamp": "2024-01-10T10:28:23.51Z",
           "fromState": "Active",
           "toState": "Active",
-          "fromColumn": "Ring 1: Execution to private",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0
+          "fromColumn": "private to Public",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 7.58
         },
         {
-          "timestamp": "2024-01-17T10:44:22.44Z",
+          "timestamp": "2024-01-14T13:12:11.007Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0.06
+        },
+        {
+          "timestamp": "2024-01-14T13:34:54.16Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private - Ring 1",
           "toColumn": "private to Public - Ring 2",
-          "duration": 0.06
+          "duration": 0.02
         },
         {
-          "timestamp": "2024-01-17T10:44:27.073Z",
+          "timestamp": "2024-01-14T13:39:34.02Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "private to Public - Ring 2",
@@ -77,37 +93,37 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-31T09:30:14.893Z",
+          "timestamp": "2024-01-17T09:51:54.277Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private - Ring 1",
           "toColumn": "private to Public - Ring 2",
-          "duration": 0.69
+          "duration": 2.84
         },
         {
-          "timestamp": "2024-05-20T14:45:39.593Z",
+          "timestamp": "2024-03-13T09:36:45.58Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "private to Public - Ring 2",
           "toColumn": "Public to GA",
-          "duration": 12.25
+          "duration": 22.79
         },
         {
-          "timestamp": "2024-10-29T13:00:45.9Z",
+          "timestamp": "2024-07-03T08:27:26.537Z",
           "fromState": "Active",
-          "toState": "Done",
+          "toState": "Active",
           "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 28.22
+          "toColumn": "Post-GA",
+          "duration": 0.85
         }
       ],
-      "currentState": "Done",
-      "currentColumn": "Done",
+      "currentState": "Active",
+      "currentColumn": "Post-GA",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Noga Shemer",
-      "engineeringOwner": "Yossi Haber",
-      "pmOwner": "Eran Shitrit",
-      "targetDate": "2024-11-06T00:00:00Z"
+      "engineeringOwner": "Dana Peled",
+      "pmOwner": "Gal Fenigshtein",
+      "targetDate": "2024-07-03T00:00:00Z"
     },
     {
       "id": 3993,
@@ -240,6 +256,115 @@
       "targetDate": "2024-02-04T00:00:00Z"
     },
     {
+      "id": 3751,
+      "title": "Advanced Hunting for Control Plane (ARM & k8s)",
+      "transitions": [
+        {
+          "timestamp": "2023-11-12T09:06:02.307Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-11-12T09:06:27.337Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-11-13T11:55:15.557Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private",
+          "toColumn": "private to Public",
+          "duration": 1.09
+        },
+        {
+          "timestamp": "2023-11-14T08:57:53.893Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "private to Public",
+          "toColumn": "Post-Planning",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-11-14T08:58:10.057Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Post-Planning",
+          "toColumn": "Execution to private",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-10T10:27:54.683Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private",
+          "toColumn": "Ring 1: Execution to private",
+          "duration": 0.07
+        },
+        {
+          "timestamp": "2024-01-10T10:28:17.663Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Ring 1: Execution to private",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-17T10:44:22.44Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0.06
+        },
+        {
+          "timestamp": "2024-01-17T10:44:27.073Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-31T09:30:14.893Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0.69
+        },
+        {
+          "timestamp": "2024-05-20T14:45:39.593Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 12.25
+        },
+        {
+          "timestamp": "2024-10-29T13:00:45.9Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 28.22
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Noga Shemer",
+      "engineeringOwner": "Yossi Haber",
+      "pmOwner": "Eran Shitrit",
+      "targetDate": "2024-11-06T00:00:00Z"
+    },
+    {
       "id": 3759,
       "title": "Agentless Containers Posture in DCSPM and DfC - AWS and GCP",
       "transitions": [
@@ -333,11 +458,11 @@
       "targetDate": "2024-04-09T00:00:00Z"
     },
     {
-      "id": 4016,
-      "title": "Agentless EDR discovery on Servers",
+      "id": 4167,
+      "title": "Malware Scanning for Azure Storage",
       "transitions": [
         {
-          "timestamp": "2023-11-15T14:37:22.097Z",
+          "timestamp": "2023-11-21T09:50:27.16Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -345,117 +470,69 @@
           "duration": 0
         },
         {
-          "timestamp": "2023-11-15T14:37:27.75Z",
+          "timestamp": "2023-11-21T09:50:54.977Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "private to Public",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-12-13T09:55:51.507Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public",
-          "toColumn": "Execution to private",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-12-13T12:28:33.967Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private",
-          "toColumn": "private to Public",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-12-13T12:28:35.2Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-12-13T12:28:41.18Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Execution to private",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-12-25T14:19:55.033Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private",
-          "toColumn": "private to Public",
-          "duration": 5.23
-        },
-        {
-          "timestamp": "2024-01-10T10:28:23.51Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 7.58
-        },
-        {
-          "timestamp": "2024-01-14T13:12:11.007Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0.06
-        },
-        {
-          "timestamp": "2024-01-14T13:34:54.16Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-01-14T13:39:34.02Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-17T09:51:54.277Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 2.84
-        },
-        {
-          "timestamp": "2024-03-13T09:36:45.58Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 22.79
-        },
-        {
-          "timestamp": "2024-07-03T08:27:26.537Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
           "toColumn": "Post-GA",
-          "duration": 0.85
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-11-21T09:54:15.033Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 0
+        },
+        {
+          "timestamp": "2023-11-21T09:54:19.47Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-09T20:58:30.843Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 22.29
+        },
+        {
+          "timestamp": "2024-01-09T20:58:33.2Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-10-06T17:32:39.963Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Post-GA",
+          "toColumn": "Public to GA",
+          "duration": 12.08
+        },
+        {
+          "timestamp": "2024-10-06T17:32:43.9Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Post-GA",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Noga Shemer",
-      "engineeringOwner": "Dana Peled",
-      "pmOwner": "Gal Fenigshtein",
-      "targetDate": "2024-07-03T00:00:00Z"
+      "createdBy": "Yoav Frandzel",
+      "engineeringOwner": "Yoav Frandzel",
+      "pmOwner": "Eitan Bremler",
+      "targetDate": "2024-12-31T01:00:00Z"
     },
     {
       "id": 4105,
@@ -596,11 +673,11 @@
       "targetDate": "2025-08-27T00:00:00Z"
     },
     {
-      "id": 4167,
-      "title": "Malware Scanning for Azure Storage",
+      "id": 4555,
+      "title": "Agentless Containers Posture in DCSPM and DfC",
       "transitions": [
         {
-          "timestamp": "2023-11-21T09:50:27.16Z",
+          "timestamp": "2023-12-16T18:21:02.187Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -608,69 +685,43 @@
           "duration": 0
         },
         {
-          "timestamp": "2023-11-21T09:50:54.977Z",
+          "timestamp": "2023-12-16T19:25:42.55Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "Post-GA",
+          "toColumn": "private to Public",
           "duration": 0
         },
         {
-          "timestamp": "2023-11-21T09:54:15.033Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 0
-        },
-        {
-          "timestamp": "2023-11-21T09:54:19.47Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Post-GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-09T20:58:30.843Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 22.29
-        },
-        {
-          "timestamp": "2024-01-09T20:58:33.2Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Post-GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-10-06T17:32:39.963Z",
+          "timestamp": "2024-01-10T10:28:23.51Z",
           "fromState": "Active",
           "toState": "Active",
-          "fromColumn": "Post-GA",
+          "fromColumn": "private to Public",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 1.99
+        },
+        {
+          "timestamp": "2024-01-24T09:14:48.343Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
           "toColumn": "Public to GA",
-          "duration": 12.08
+          "duration": 6.97
         },
         {
-          "timestamp": "2024-10-06T17:32:43.9Z",
+          "timestamp": "2024-02-04T20:54:19.007Z",
           "fromState": "Active",
-          "toState": "Done",
+          "toState": "Removed",
           "fromColumn": "Public to GA",
-          "toColumn": "Done",
           "duration": 0
         }
       ],
-      "currentState": "Done",
-      "currentColumn": "Done",
+      "currentState": "Removed",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Yoav Frandzel",
-      "engineeringOwner": "Yoav Frandzel",
-      "pmOwner": "Eitan Bremler",
-      "targetDate": "2024-12-31T01:00:00Z"
+      "createdBy": "Maya Herskovic",
+      "engineeringOwner": "Assaf Israel",
+      "pmOwner": "Maya Herskovic",
+      "targetDate": "2024-03-27T00:00:00Z"
     },
     {
       "id": 4143,
@@ -779,10 +830,16 @@
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
           "duration": 0.09
+        },
+        {
+          "timestamp": "2025-06-23T19:18:50.283Z",
+          "fromState": "Active",
+          "toState": "Removed",
+          "fromColumn": "Public to GA",
+          "duration": 0.15
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Public to GA",
+      "currentState": "Removed",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Noga Shemer",
       "engineeringOwner": "Erel Hansav",
@@ -790,11 +847,11 @@
       "targetDate": "2025-06-30T00:00:00Z"
     },
     {
-      "id": 4555,
-      "title": "Agentless Containers Posture in DCSPM and DfC",
+      "id": 4793,
+      "title": "One Queue ",
       "transitions": [
         {
-          "timestamp": "2023-12-16T18:21:02.187Z",
+          "timestamp": "2024-01-10T14:47:21.597Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -802,43 +859,37 @@
           "duration": 0
         },
         {
-          "timestamp": "2023-12-16T19:25:42.55Z",
+          "timestamp": "2024-01-10T14:47:25.823Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "private to Public",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-10T10:28:23.51Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 1.99
-        },
-        {
-          "timestamp": "2024-01-24T09:14:48.343Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
           "toColumn": "Public to GA",
-          "duration": 6.97
+          "duration": 0
         },
         {
-          "timestamp": "2024-02-04T20:54:19.007Z",
+          "timestamp": "2024-03-27T09:42:56.74Z",
           "fromState": "Active",
-          "toState": "Removed",
+          "toState": "Active",
           "fromColumn": "Public to GA",
-          "duration": 0
+          "toColumn": "Post-GA",
+          "duration": 0.72
+        },
+        {
+          "timestamp": "2024-05-27T16:46:23.837Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 58.29
         }
       ],
-      "currentState": "Removed",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Maya Herskovic",
-      "engineeringOwner": "Assaf Israel",
-      "pmOwner": "Maya Herskovic",
-      "targetDate": "2024-03-27T00:00:00Z"
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Yael Genut",
+      "targetDate": "2024-06-27T00:00:00Z"
     },
     {
       "id": 4602,
@@ -900,51 +951,6 @@
       "engineeringOwner": "Matan Shabtay",
       "pmOwner": "Aviv Mor",
       "targetDate": "2024-08-07T00:00:00Z"
-    },
-    {
-      "id": 4793,
-      "title": "One Queue ",
-      "transitions": [
-        {
-          "timestamp": "2024-01-10T14:47:21.597Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-10T14:47:25.823Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-27T09:42:56.74Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 0.72
-        },
-        {
-          "timestamp": "2024-05-27T16:46:23.837Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 58.29
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Yael Genut",
-      "targetDate": "2024-06-27T00:00:00Z"
     },
     {
       "id": 4783,
@@ -1138,7 +1144,7 @@
       "createdBy": "Eyal Gur",
       "engineeringOwner": "Tomer Hamtzani",
       "pmOwner": "Eyal Gur",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "targetDate": "2025-09-30T00:00:00Z"
     },
     {
       "id": 4758,
@@ -1200,6 +1206,59 @@
       "engineeringOwner": "Tomer Weinberger",
       "pmOwner": "Eran Shitrit",
       "targetDate": "2024-04-11T00:00:00Z"
+    },
+    {
+      "id": 4836,
+      "title": "Remediation capabilities for AWS & GCP",
+      "transitions": [
+        {
+          "timestamp": "2024-01-10T14:52:03.283Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-10T14:52:06.19Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-14T09:18:54.31Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0.88
+        },
+        {
+          "timestamp": "2024-03-06T09:30:21.643Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 2.05
+        },
+        {
+          "timestamp": "2024-07-10T08:13:31.687Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0.87
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Aviram Adiri",
+      "pmOwner": "Tal Rosler",
+      "targetDate": "2024-07-14T00:00:00Z"
     },
     {
       "id": 4822,
@@ -1380,60 +1439,7 @@
       "createdBy": "Tal Rosler",
       "engineeringOwner": "Miri Kreitenberger",
       "pmOwner": "Preetham Anand Naik",
-      "targetDate": "2025-05-15T00:00:00Z"
-    },
-    {
-      "id": 4836,
-      "title": "Remediation capabilities for AWS & GCP",
-      "transitions": [
-        {
-          "timestamp": "2024-01-10T14:52:03.283Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-10T14:52:06.19Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-14T09:18:54.31Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 0.88
-        },
-        {
-          "timestamp": "2024-03-06T09:30:21.643Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 2.05
-        },
-        {
-          "timestamp": "2024-07-10T08:13:31.687Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 0.87
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Aviram Adiri",
-      "pmOwner": "Tal Rosler",
-      "targetDate": "2024-07-14T00:00:00Z"
+      "targetDate": "2025-06-20T00:00:00Z"
     },
     {
       "id": 4885,
@@ -1522,6 +1528,51 @@
       "engineeringOwner": "Miri Kreitenberger",
       "pmOwner": "Tal Rosler",
       "targetDate": "2024-07-03T00:00:00Z"
+    },
+    {
+      "id": 4886,
+      "title": "ServiceNow integration",
+      "transitions": [
+        {
+          "timestamp": "2024-01-10T14:59:34.873Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-10T14:59:47.183Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-06T09:37:59.33Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-06T09:38:47.413Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 0
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Ronny Keshet",
+      "pmOwner": "Tal Rosler",
+      "targetDate": "2024-03-07T00:00:00Z"
     },
     {
       "id": 4960,
@@ -1626,53 +1677,8 @@
       "productArea": "CESEC-Shiproom",
       "createdBy": "Tomer Spivak",
       "engineeringOwner": "Moran Polack",
-      "pmOwner": "Tomer Spivak",
-      "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 4886,
-      "title": "ServiceNow integration",
-      "transitions": [
-        {
-          "timestamp": "2024-01-10T14:59:34.873Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-10T14:59:47.183Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-06T09:37:59.33Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-06T09:38:47.413Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 0
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Ronny Keshet",
-      "pmOwner": "Tal Rosler",
-      "targetDate": "2024-03-07T00:00:00Z"
+      "pmOwner": "Maya Herskovic",
+      "targetDate": "2025-08-06T00:00:00Z"
     },
     {
       "id": 4961,
@@ -1806,6 +1812,51 @@
       "targetDate": "2025-05-31T00:00:00Z"
     },
     {
+      "id": 4975,
+      "title": "Kubernetes host protection- Vulnerability Assessment",
+      "transitions": [
+        {
+          "timestamp": "2024-01-11T12:05:53.577Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-12T15:35:46.593Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Post-Planning - Ring 0",
+          "duration": 1.15
+        },
+        {
+          "timestamp": "2024-01-15T08:09:20.06Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Post-Planning - Ring 0",
+          "toColumn": "Execution Approval",
+          "duration": 0.75
+        },
+        {
+          "timestamp": "2024-01-16T08:10:09.15Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Execution Approval",
+          "toColumn": "Ready for Execution",
+          "duration": 1
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "Ready for Execution",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Gal Fenigshtein",
+      "engineeringOwner": "Ola Lavi",
+      "pmOwner": "Gal Fenigshtein",
+      "targetDate": "2024-08-01T00:00:00Z"
+    },
+    {
       "id": 4965,
       "title": "Code to cloud containers assessments experience",
       "transitions": [
@@ -1832,15 +1883,201 @@
           "fromColumn": "Ready for Execution",
           "toColumn": "New",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-06-10T09:27:56.713Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 28.81
         }
       ],
-      "currentState": "New",
-      "currentColumn": "New",
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Tomer Spivak",
       "engineeringOwner": "Moran Polack",
       "pmOwner": "Inbal Beitler",
-      "targetDate": "2025-06-15T00:00:00Z"
+      "targetDate": "2025-11-16T00:00:00Z"
+    },
+    {
+      "id": 4963,
+      "title": "Full discovery of container images in supported registries (ACR, ECR, GAR, GCR)",
+      "transitions": [
+        {
+          "timestamp": "2024-01-11T11:11:42.53Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-20T13:50:53.76Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-04-16T12:52:03.127Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-04-16T12:52:10.73Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Ready for Execution",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-05-08T08:30:50.143Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 20.87
+        },
+        {
+          "timestamp": "2024-05-08T08:31:31.977Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-09-18T08:11:58.19Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-09-19T07:39:22.66Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Post-GA",
+          "toColumn": "Public to GA",
+          "duration": 0.73
+        },
+        {
+          "timestamp": "2024-10-08T12:31:33.347Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tomer Spivak",
+      "engineeringOwner": "Shilo Ayalon",
+      "pmOwner": "Tomer Spivak",
+      "targetDate": "2024-10-06T00:00:00Z"
+    },
+    {
+      "id": 5008,
+      "title": "Kubernetes hosts protection- VA detection",
+      "transitions": [
+        {
+          "timestamp": "2024-01-11T12:14:40.27Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-12T15:35:44.857Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Post-Planning - Ring 0",
+          "duration": 1.14
+        },
+        {
+          "timestamp": "2024-01-14T14:57:28.76Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Post-Planning - Ring 0",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0.03
+        },
+        {
+          "timestamp": "2024-04-09T12:04:06.697Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 27.12
+        },
+        {
+          "timestamp": "2024-08-21T08:25:02.22Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-04T15:30:08.217Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Ready for Execution",
+          "duration": 25.01
+        },
+        {
+          "timestamp": "2024-11-04T15:30:16.827Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-04T15:30:19.057Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-19T12:33:24.643Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 13.22
+        },
+        {
+          "timestamp": "2025-03-26T09:10:14.407Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 6.78
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Post-GA",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Gal Fenigshtein",
+      "engineeringOwner": "Ola Lavi",
+      "pmOwner": "Gal Fenigshtein",
+      "targetDate": "2025-06-30T00:00:00Z"
     },
     {
       "id": 5031,
@@ -1968,11 +2205,11 @@
       "targetDate": "2024-05-01T00:00:00Z"
     },
     {
-      "id": 4975,
-      "title": "Kubernetes host protection- Vulnerability Assessment",
+      "id": 5057,
+      "title": "Runtime vulnerability assessment for container images - Registry agnostic and agentless ",
       "transitions": [
         {
-          "timestamp": "2024-01-11T12:05:53.577Z",
+          "timestamp": "2024-01-12T07:57:30.983Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -1980,12 +2217,12 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-12T15:35:46.593Z",
+          "timestamp": "2024-01-12T07:58:41.517Z",
           "fromState": "New",
           "toState": "New",
           "fromColumn": "New",
           "toColumn": "Post-Planning - Ring 0",
-          "duration": 1.15
+          "duration": 0
         },
         {
           "timestamp": "2024-01-15T08:09:20.06Z",
@@ -1993,7 +2230,7 @@
           "toState": "New",
           "fromColumn": "Post-Planning - Ring 0",
           "toColumn": "Execution Approval",
-          "duration": 0.75
+          "duration": 1.97
         },
         {
           "timestamp": "2024-01-16T08:10:09.15Z",
@@ -2002,244 +2239,31 @@
           "fromColumn": "Execution Approval",
           "toColumn": "Ready for Execution",
           "duration": 1
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "Ready for Execution",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Gal Fenigshtein",
-      "engineeringOwner": "Ola Lavi",
-      "pmOwner": "Gal Fenigshtein",
-      "targetDate": "2024-08-01T00:00:00Z"
-    },
-    {
-      "id": 5008,
-      "title": "Kubernetes hosts protection- VA detection",
-      "transitions": [
-        {
-          "timestamp": "2024-01-11T12:14:40.27Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
         },
         {
-          "timestamp": "2024-01-12T15:35:44.857Z",
+          "timestamp": "2024-02-04T20:38:15.387Z",
           "fromState": "New",
           "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Post-Planning - Ring 0",
-          "duration": 1.14
-        },
-        {
-          "timestamp": "2024-01-14T14:57:28.76Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Post-Planning - Ring 0",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0.03
-        },
-        {
-          "timestamp": "2024-04-09T12:04:06.697Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 27.12
-        },
-        {
-          "timestamp": "2024-08-21T08:25:02.22Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "to Public - Ring 2",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-04T15:30:08.217Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Ready for Execution",
-          "duration": 25.01
-        },
-        {
-          "timestamp": "2024-11-04T15:30:16.827Z",
-          "fromState": "New",
-          "toState": "Active",
           "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
+          "toColumn": "New",
+          "duration": 19.52
         },
         {
-          "timestamp": "2024-11-04T15:30:19.057Z",
-          "fromState": "Active",
+          "timestamp": "2025-02-19T09:12:46.27Z",
+          "fromState": "New",
           "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
+          "fromColumn": "New",
           "toColumn": "to Public - Ring 2",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-19T12:33:24.643Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 13.22
-        },
-        {
-          "timestamp": "2025-03-26T09:10:14.407Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 6.78
+          "duration": 14.82
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Post-GA",
+      "currentColumn": "to Public - Ring 2",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Gal Fenigshtein",
-      "engineeringOwner": "Amit Aviram",
-      "pmOwner": "Gal Fenigshtein",
-      "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 4963,
-      "title": "Full discovery of container images in supported registries (ACR, ECR, GAR, GCR)",
-      "transitions": [
-        {
-          "timestamp": "2024-01-11T11:11:42.53Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-20T13:50:53.76Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-16T12:52:03.127Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-16T12:52:10.73Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Ready for Execution",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-05-08T08:30:50.143Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 20.87
-        },
-        {
-          "timestamp": "2024-05-08T08:31:31.977Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-09-18T08:11:58.19Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-09-19T07:39:22.66Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Post-GA",
-          "toColumn": "Public to GA",
-          "duration": 0.73
-        },
-        {
-          "timestamp": "2024-10-08T12:31:33.347Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 0
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tomer Spivak",
+      "createdBy": "Maya Herskovic",
       "engineeringOwner": "Shilo Ayalon",
-      "pmOwner": "Tomer Spivak",
-      "targetDate": "2024-10-06T00:00:00Z"
-    },
-    {
-      "id": 5052,
-      "title": "Agentless CIS benchmarks for Kubernetes  ",
-      "transitions": [
-        {
-          "timestamp": "2024-01-11T13:31:43.34Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-12T15:36:27.363Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Post-Planning - Ring 0",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-01-12T15:36:35.647Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Post-Planning - Ring 0",
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-23T10:40:21.277Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 10.79
-        },
-        {
-          "timestamp": "2024-03-19T13:42:59.29Z",
-          "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "Ready for Execution",
-          "duration": 0
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Eyal Gur",
-      "engineeringOwner": "Shimi Ezra",
-      "pmOwner": "Maya Herskovic",
-      "targetDate": "2024-02-28T00:00:00Z"
+      "pmOwner": "Inbal Beitler",
+      "targetDate": "2025-07-31T00:00:00Z"
     },
     {
       "id": 5051,
@@ -2303,11 +2327,11 @@
       "targetDate": "2024-07-17T00:00:00Z"
     },
     {
-      "id": 5056,
-      "title": "Defender for Containers available in Government, China and Air Gapped Clouds",
+      "id": 5052,
+      "title": "Agentless CIS benchmarks for Kubernetes  ",
       "transitions": [
         {
-          "timestamp": "2024-01-12T07:17:36.933Z",
+          "timestamp": "2024-01-11T13:31:43.34Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -2315,29 +2339,43 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-12T07:17:59.103Z",
+          "timestamp": "2024-01-12T15:36:27.363Z",
           "fromState": "New",
-          "toState": "Active",
+          "toState": "New",
           "fromColumn": "New",
-          "toColumn": "Post-GA",
+          "toColumn": "Post-Planning - Ring 0",
+          "duration": 0.02
+        },
+        {
+          "timestamp": "2024-01-12T15:36:35.647Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Post-Planning - Ring 0",
+          "toColumn": "New",
           "duration": 0
         },
         {
-          "timestamp": "2024-03-12T11:27:47.383Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 5.59
+          "timestamp": "2024-01-23T10:40:21.277Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 10.79
+        },
+        {
+          "timestamp": "2024-03-19T13:42:59.29Z",
+          "fromState": "New",
+          "toState": "Removed",
+          "fromColumn": "Ready for Execution",
+          "duration": 0
         }
       ],
-      "currentState": "Done",
-      "currentColumn": "Done",
+      "currentState": "Removed",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Maya Herskovic",
-      "engineeringOwner": "Tomer Hamtzani",
+      "createdBy": "Eyal Gur",
+      "engineeringOwner": "Shimi Ezra",
       "pmOwner": "Maya Herskovic",
-      "targetDate": "2024-02-26T00:00:00Z"
+      "targetDate": "2024-02-28T00:00:00Z"
     },
     {
       "id": 5062,
@@ -2462,14 +2500,14 @@
       "createdBy": "Maya Herskovic",
       "engineeringOwner": "Shilo Ayalon",
       "pmOwner": "Beatriss Kovernaig",
-      "targetDate": "2025-06-29T23:00:00Z"
+      "targetDate": "2025-07-31T23:00:00Z"
     },
     {
-      "id": 5057,
-      "title": "Runtime vulnerability assessment for container images - Registry agnostic and agentless ",
+      "id": 5056,
+      "title": "Defender for Containers available in Government, China and Air Gapped Clouds",
       "transitions": [
         {
-          "timestamp": "2024-01-12T07:57:30.983Z",
+          "timestamp": "2024-01-12T07:17:36.933Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -2477,53 +2515,29 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-12T07:58:41.517Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Post-Planning - Ring 0",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-15T08:09:20.06Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Post-Planning - Ring 0",
-          "toColumn": "Execution Approval",
-          "duration": 1.97
-        },
-        {
-          "timestamp": "2024-01-16T08:10:09.15Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Execution Approval",
-          "toColumn": "Ready for Execution",
-          "duration": 1
-        },
-        {
-          "timestamp": "2024-02-04T20:38:15.387Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "New",
-          "duration": 19.52
-        },
-        {
-          "timestamp": "2025-02-19T09:12:46.27Z",
+          "timestamp": "2024-01-12T07:17:59.103Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "to Public - Ring 2",
-          "duration": 14.82
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-12T11:27:47.383Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 5.59
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "to Public - Ring 2",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Maya Herskovic",
-      "engineeringOwner": "Shilo Ayalon",
-      "pmOwner": "Inbal Beitler",
-      "targetDate": "2025-07-31T00:00:00Z"
+      "engineeringOwner": "Tomer Hamtzani",
+      "pmOwner": "Maya Herskovic",
+      "targetDate": "2024-02-26T00:00:00Z"
     },
     {
       "id": 5099,
@@ -2621,14 +2635,14 @@
       "createdBy": "Eran Shitrit",
       "engineeringOwner": "Yossi Haber",
       "pmOwner": "Eran Shitrit",
-      "targetDate": "2025-07-30T00:00:00Z"
+      "targetDate": "2025-08-13T00:00:00Z"
     },
     {
-      "id": 5096,
-      "title": "Support Alert Update",
+      "id": 5098,
+      "title": "File Integrity Monitoring on Servers",
       "transitions": [
         {
-          "timestamp": "2024-01-14T09:41:24.557Z",
+          "timestamp": "2024-01-14T13:42:15.277Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -2636,45 +2650,53 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-02-14T21:38:17.63Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 31.5
-        },
-        {
-          "timestamp": "2024-02-14T21:38:20.067Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-28T07:09:38.937Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-07-29T11:36:12.26Z",
+          "timestamp": "2024-01-14T13:43:10.063Z",
           "fromState": "New",
           "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
+          "fromColumn": "New",
+          "toColumn": "Execution to private - Ring 1",
           "duration": 0
+        },
+        {
+          "timestamp": "2024-04-09T12:04:06.697Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 85.93
+        },
+        {
+          "timestamp": "2024-08-20T12:50:02.497Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 3.76
+        },
+        {
+          "timestamp": "2024-09-08T08:02:43.193Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 17.99
+        },
+        {
+          "timestamp": "2024-09-17T11:28:21.693Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 6.23
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
+      "currentColumn": "Post-GA",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Eran Shitrit",
-      "engineeringOwner": "Tomer Weinberger",
-      "pmOwner": "Eran Shitrit",
-      "targetDate": "2025-06-18T00:00:00Z"
+      "createdBy": "Omer Chechik",
+      "engineeringOwner": "Dana Peled",
+      "pmOwner": "Aviv Mor",
+      "targetDate": "2025-08-31T00:00:00Z"
     },
     {
       "id": 5089,
@@ -2744,11 +2766,11 @@
       "targetDate": "2024-03-01T00:00:00Z"
     },
     {
-      "id": 5098,
-      "title": "File Integrity Monitoring on Servers",
+      "id": 5096,
+      "title": "Support Alert Update",
       "transitions": [
         {
-          "timestamp": "2024-01-14T13:42:15.277Z",
+          "timestamp": "2024-01-14T09:41:24.557Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -2756,53 +2778,45 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-14T13:43:10.063Z",
+          "timestamp": "2024-02-14T21:38:17.63Z",
           "fromState": "New",
-          "toState": "Active",
+          "toState": "New",
           "fromColumn": "New",
-          "toColumn": "Execution to private - Ring 1",
+          "toColumn": "Ready for Execution",
+          "duration": 31.5
+        },
+        {
+          "timestamp": "2024-02-14T21:38:20.067Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "New",
           "duration": 0
         },
         {
-          "timestamp": "2024-04-09T12:04:06.697Z",
-          "fromState": "Active",
+          "timestamp": "2024-02-28T07:09:38.937Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-07-29T11:36:12.26Z",
+          "fromState": "New",
           "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
+          "fromColumn": "Ready for Execution",
           "toColumn": "Execution to private / Ring 1",
-          "duration": 85.93
-        },
-        {
-          "timestamp": "2024-08-20T12:50:02.497Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "to Public - Ring 2",
-          "duration": 3.76
-        },
-        {
-          "timestamp": "2024-09-08T08:02:43.193Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 17.99
-        },
-        {
-          "timestamp": "2024-09-17T11:28:21.693Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 6.23
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Post-GA",
+      "currentColumn": "Execution to private / Ring 1",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Omer Chechik",
-      "engineeringOwner": "Erel Hansav",
-      "pmOwner": "Gal Fenigshtein",
-      "targetDate": "2025-08-31T00:00:00Z"
+      "createdBy": "Eran Shitrit",
+      "engineeringOwner": "Tomer Weinberger",
+      "pmOwner": "Eran Shitrit",
+      "targetDate": "2025-09-30T00:00:00Z"
     },
     {
       "id": 5103,
@@ -2832,35 +2846,6 @@
       "engineeringOwner": "Ola Lavi",
       "pmOwner": "Shahar Bahat",
       "targetDate": "2024-09-30T00:00:00Z"
-    },
-    {
-      "id": 5104,
-      "title": "VMSS Coverage for Servers - MDE",
-      "transitions": [
-        {
-          "timestamp": "2024-01-14T14:25:13.027Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-09-12T09:44:59.65Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 20.99
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "Ready for Execution",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Omer Chechik",
-      "engineeringOwner": "Erel Hansav",
-      "pmOwner": "Adi Shua Zucker",
-      "targetDate": "2025-09-30T00:00:00Z"
     },
     {
       "id": 5100,
@@ -2903,7 +2888,7 @@
       "currentColumn": "Ready for Execution",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Omer Chechik",
-      "engineeringOwner": "Amit Aviram",
+      "engineeringOwner": "Ola Lavi",
       "pmOwner": "Adi Shua Zucker",
       "targetDate": "2025-07-01T00:00:00Z"
     },
@@ -2953,6 +2938,35 @@
       "targetDate": "2025-03-26T00:00:00Z"
     },
     {
+      "id": 5104,
+      "title": "VMSS Coverage for Servers - MDE",
+      "transitions": [
+        {
+          "timestamp": "2024-01-14T14:25:13.027Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-09-12T09:44:59.65Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 20.99
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "Ready for Execution",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Omer Chechik",
+      "engineeringOwner": "Erel Hansav",
+      "pmOwner": "Adi Shua Zucker",
+      "targetDate": "2025-09-30T00:00:00Z"
+    },
+    {
       "id": 5101,
       "title": "Secret Scanning - Advanced validation",
       "transitions": [
@@ -2980,41 +2994,6 @@
       "engineeringOwner": "Dana Peled",
       "pmOwner": "Shahar Bahat",
       "targetDate": "2024-09-30T00:00:00Z"
-    },
-    {
-      "id": 5108,
-      "title": "Next-Gen MDC: Security Explorer",
-      "transitions": [
-        {
-          "timestamp": "2024-01-14T16:38:50.013Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-22T18:01:52.537Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 39.06
-        },
-        {
-          "timestamp": "2025-05-24T15:06:50.437Z",
-          "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "Ready for Execution",
-          "duration": 106.07
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Lior Arviv",
-      "engineeringOwner": "Amit Adani",
-      "pmOwner": "Or Rapoport",
-      "targetDate": "2024-07-01T00:00:00Z"
     },
     {
       "id": 5109,
@@ -3054,35 +3033,6 @@
       "targetDate": "2024-03-24T00:00:00Z"
     },
     {
-      "id": 5105,
-      "title": "Agentless Memory Analysis for Servers (Project Freta)",
-      "transitions": [
-        {
-          "timestamp": "2024-01-14T14:55:14.02Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-09-12T09:45:03.557Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 26.63
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "Ready for Execution",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Omer Chechik",
-      "engineeringOwner": "Ola Lavi",
-      "pmOwner": "Aviv Mor",
-      "targetDate": "2024-09-30T00:00:00Z"
-    },
-    {
       "id": 5107,
       "title": "Next-Gen MDC: Inventory​",
       "transitions": [
@@ -3112,8 +3062,72 @@
       "targetDate": "2024-07-01T00:00:00Z"
     },
     {
+      "id": 5105,
+      "title": "Agentless Memory Analysis for Servers (Project Freta)",
+      "transitions": [
+        {
+          "timestamp": "2024-01-14T14:55:14.02Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-09-12T09:45:03.557Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 26.63
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "Ready for Execution",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Omer Chechik",
+      "engineeringOwner": "Ola Lavi",
+      "pmOwner": "Aviv Mor",
+      "targetDate": "2024-09-30T00:00:00Z"
+    },
+    {
+      "id": 5108,
+      "title": "Next-Gen MDC: Security Explorer",
+      "transitions": [
+        {
+          "timestamp": "2024-01-14T16:38:50.013Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-22T18:01:52.537Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 39.06
+        },
+        {
+          "timestamp": "2025-05-24T15:06:50.437Z",
+          "fromState": "New",
+          "toState": "Removed",
+          "fromColumn": "Ready for Execution",
+          "duration": 106.07
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Lior Arviv",
+      "engineeringOwner": "Amit Adani",
+      "pmOwner": "Or Rapoport",
+      "targetDate": "2024-07-01T00:00:00Z"
+    },
+    {
       "id": 5106,
-      "title": "Public preview of Threat detection based on DNS signals ",
+      "title": "Threat detection based on DNS signals",
       "transitions": [
         {
           "timestamp": "2024-01-14T15:27:41.16Z",
@@ -3146,15 +3160,23 @@
           "fromColumn": "private to Public - Ring 2",
           "toColumn": "to Public - Ring 2",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-06-18T07:52:41.643Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "to Public - Ring 2",
+      "currentColumn": "Public to GA",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Eyal Gur",
       "engineeringOwner": "Jonathan Gazit",
       "pmOwner": "Eyal Gur",
-      "targetDate": "2025-06-11T00:00:00Z"
+      "targetDate": "2025-09-30T00:00:00Z"
     },
     {
       "id": 5130,
@@ -3206,8 +3228,128 @@
       "productArea": "CESEC-Shiproom",
       "createdBy": "Tal Rosler",
       "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Yael Genut",
-      "targetDate": "2025-07-31T00:00:00Z"
+      "pmOwner": "Karin Tenne",
+      "targetDate": "2025-09-01T00:00:00Z"
+    },
+    {
+      "id": 5129,
+      "title": "Next-Gen MDC: Attack Paths",
+      "transitions": [
+        {
+          "timestamp": "2024-01-14T17:35:36.293Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-14T17:36:45.26Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Post-Planning - Ring 0",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-01-15T08:09:20.06Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Post-Planning - Ring 0",
+          "toColumn": "Execution Approval",
+          "duration": 0.6
+        },
+        {
+          "timestamp": "2024-01-16T08:10:09.15Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Execution Approval",
+          "toColumn": "Ready for Execution",
+          "duration": 1
+        },
+        {
+          "timestamp": "2024-04-24T13:55:47.65Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 99.24
+        },
+        {
+          "timestamp": "2025-05-24T15:05:58.263Z",
+          "fromState": "Active",
+          "toState": "Removed",
+          "fromColumn": "Execution to private / Ring 1",
+          "duration": 5.12
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Tal Rosler",
+      "targetDate": "2025-07-20T00:00:00Z"
+    },
+    {
+      "id": 5893,
+      "title": "D4APIs: API Discovery & Secure Posture in K8s clusters",
+      "transitions": [
+        {
+          "timestamp": "2024-02-14T06:01:28.293Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "Backlog",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-27T22:35:19.027Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Backlog",
+          "toColumn": "New",
+          "duration": 6.29
+        },
+        {
+          "timestamp": "2024-02-27T23:14:28.547Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0.03
+        },
+        {
+          "timestamp": "2024-07-10T19:05:14.263Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.08
+        },
+        {
+          "timestamp": "2024-07-17T17:31:02.2Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Ready for Execution",
+          "duration": 6.93
+        },
+        {
+          "timestamp": "2024-08-12T17:03:56.927Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Ramin Halviatti",
+      "engineeringOwner": "Adit Dalvi",
+      "pmOwner": "Haris Sohail",
+      "targetDate": "2025-06-30T00:00:00Z"
     },
     {
       "id": 5678,
@@ -3380,11 +3522,11 @@
       "targetDate": "2024-09-11T00:00:00Z"
     },
     {
-      "id": 5129,
-      "title": "Next-Gen MDC: Attack Paths",
+      "id": 6023,
+      "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
       "transitions": [
         {
-          "timestamp": "2024-01-14T17:35:36.293Z",
+          "timestamp": "2024-02-21T16:35:20.547Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -3392,74 +3534,108 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-01-14T17:36:45.26Z",
+          "timestamp": "2024-02-21T17:05:46.707Z",
           "fromState": "New",
           "toState": "New",
           "fromColumn": "New",
-          "toColumn": "Post-Planning - Ring 0",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-01-15T08:09:20.06Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Post-Planning - Ring 0",
-          "toColumn": "Execution Approval",
-          "duration": 0.6
-        },
-        {
-          "timestamp": "2024-01-16T08:10:09.15Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Execution Approval",
           "toColumn": "Ready for Execution",
-          "duration": 1
+          "duration": 0.02
         },
         {
-          "timestamp": "2024-04-24T13:55:47.65Z",
+          "timestamp": "2024-02-21T17:34:10.407Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 99.24
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0.02
         },
         {
-          "timestamp": "2025-05-24T15:05:58.263Z",
+          "timestamp": "2024-04-01T18:32:57.793Z",
           "fromState": "Active",
-          "toState": "Removed",
-          "fromColumn": "Execution to private / Ring 1",
-          "duration": 5.12
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Tal Rosler",
-      "targetDate": "2025-07-20T00:00:00Z"
-    },
-    {
-      "id": 5893,
-      "title": "D4APIs: API Discovery & Secure Posture in K8s clusters",
-      "transitions": [
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 4.96
+        },
         {
-          "timestamp": "2024-02-14T06:01:28.293Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "Backlog",
+          "timestamp": "2024-04-01T18:33:02.03Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Execution to private - Ring 1",
           "duration": 0
         },
         {
-          "timestamp": "2024-02-27T22:35:19.027Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Backlog",
-          "toColumn": "New",
-          "duration": 6.29
+          "timestamp": "2024-04-01T19:03:24.017Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0.02
         },
         {
-          "timestamp": "2024-02-27T23:14:28.547Z",
+          "timestamp": "2024-05-29T21:24:08.293Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 0.88
+        },
+        {
+          "timestamp": "2024-07-10T14:20:54.983Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 12.73
+        },
+        {
+          "timestamp": "2024-09-09T17:19:31.177Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 13.84
+        },
+        {
+          "timestamp": "2024-09-10T11:12:53.85Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.75
+        },
+        {
+          "timestamp": "2024-09-10T15:33:26.58Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Done",
+          "duration": 0.04
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Charles Oxyer",
+      "engineeringOwner": "Richard Tucker",
+      "pmOwner": "Lara Goldstein",
+      "targetDate": "2024-08-28T00:00:00Z"
+    },
+    {
+      "id": 6048,
+      "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
+      "transitions": [
+        {
+          "timestamp": "2024-02-21T16:54:33.287Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-21T17:34:25.823Z",
           "fromState": "New",
           "toState": "New",
           "fromColumn": "New",
@@ -3467,37 +3643,45 @@
           "duration": 0.03
         },
         {
-          "timestamp": "2024-07-10T19:05:14.263Z",
+          "timestamp": "2024-03-06T23:15:05.397Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0.08
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0
         },
         {
-          "timestamp": "2024-07-17T17:31:02.2Z",
+          "timestamp": "2024-04-09T12:04:06.697Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.17
+        },
+        {
+          "timestamp": "2024-10-09T14:44:23.11Z",
           "fromState": "Active",
           "toState": "New",
           "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Ready for Execution",
-          "duration": 6.93
+          "toColumn": "New",
+          "duration": 0.76
         },
         {
-          "timestamp": "2024-08-12T17:03:56.927Z",
+          "timestamp": "2024-10-30T13:56:50.253Z",
           "fromState": "New",
           "toState": "Active",
-          "fromColumn": "Ready for Execution",
+          "fromColumn": "New",
           "toColumn": "Execution to private / Ring 1",
-          "duration": 0
+          "duration": 20.97
         }
       ],
       "currentState": "Active",
       "currentColumn": "Execution to private / Ring 1",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Ramin Halviatti",
-      "engineeringOwner": "Adit Dalvi",
-      "pmOwner": "Haris Sohail",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "createdBy": "Charles Oxyer",
+      "engineeringOwner": "Moshe Israel",
+      "pmOwner": "Eitan Shteinberg",
+      "targetDate": "2025-04-28T00:00:00Z"
     },
     {
       "id": 6038,
@@ -3694,107 +3878,6 @@
       "targetDate": "2025-04-14T00:00:00Z"
     },
     {
-      "id": 6023,
-      "title": "DevOps: IaC Recommendations Now Include Checkov Findings as Sub-Assessments",
-      "transitions": [
-        {
-          "timestamp": "2024-02-21T16:35:20.547Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-21T17:05:46.707Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-02-21T17:34:10.407Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-04-01T18:32:57.793Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 4.96
-        },
-        {
-          "timestamp": "2024-04-01T18:33:02.03Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-01T19:03:24.017Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-05-29T21:24:08.293Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 0.88
-        },
-        {
-          "timestamp": "2024-07-10T14:20:54.983Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "Post-GA",
-          "duration": 12.73
-        },
-        {
-          "timestamp": "2024-09-09T17:19:31.177Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 13.84
-        },
-        {
-          "timestamp": "2024-09-10T11:12:53.85Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0.75
-        },
-        {
-          "timestamp": "2024-09-10T15:33:26.58Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Done",
-          "duration": 0.04
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Charles Oxyer",
-      "engineeringOwner": "Richard Tucker",
-      "pmOwner": "Lara Goldstein",
-      "targetDate": "2024-08-28T00:00:00Z"
-    },
-    {
       "id": 6018,
       "title": "DevOps: Defender for Cloud CLI platform (scan container images w/ Trivy or MDVM) in any CI/CD pipeline - GA Quality by June 30, 2025",
       "transitions": [
@@ -3853,76 +3936,23 @@
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-06-25T20:27:47.933Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 85.19
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Public to GA",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Charles Oxyer",
       "engineeringOwner": "Tobi Oladimeji",
       "pmOwner": "James Brotsos",
       "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 6048,
-      "title": "DevOps: To accelerate remediation, display relevant code owner in MDC. MVP is to display most relevant person/active users at a repo resource level.",
-      "transitions": [
-        {
-          "timestamp": "2024-02-21T16:54:33.287Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-21T17:34:25.823Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0.03
-        },
-        {
-          "timestamp": "2024-03-06T23:15:05.397Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-09T12:04:06.697Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0.17
-        },
-        {
-          "timestamp": "2024-10-09T14:44:23.11Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "New",
-          "duration": 0.76
-        },
-        {
-          "timestamp": "2024-10-30T13:56:50.253Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 20.97
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Charles Oxyer",
-      "engineeringOwner": "Moshe Israel",
-      "pmOwner": "Eitan Shteinberg",
-      "targetDate": "2025-04-28T00:00:00Z"
     },
     {
       "id": 6083,
@@ -4039,43 +4069,6 @@
       "targetDate": "2024-12-31T00:00:00Z"
     },
     {
-      "id": 6108,
-      "title": "D4APIs: API Discovery & Secure Posture in Azure App Services",
-      "transitions": [
-        {
-          "timestamp": "2024-02-21T17:50:17.587Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-21T19:17:04.453Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0.06
-        },
-        {
-          "timestamp": "2024-04-17T16:15:07.87Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Ramin Halviatti",
-      "engineeringOwner": "Matthew Turner",
-      "pmOwner": "Haris Sohail",
-      "targetDate": "2025-06-15T00:00:00Z"
-    },
-    {
       "id": 6067,
       "title": "DevOps:Remove GHAS license pre-requisite for IaC and Container vulnerability Scanning (via auth push) - PP FY24Q4, GA @ Oct 14th",
       "transitions": [
@@ -4166,6 +4159,43 @@
       "engineeringOwner": "Richard Tucker",
       "pmOwner": "Lara Goldstein",
       "targetDate": "2025-07-30T00:00:00Z"
+    },
+    {
+      "id": 6108,
+      "title": "D4APIs: API Discovery & Secure Posture in Azure App Services",
+      "transitions": [
+        {
+          "timestamp": "2024-02-21T17:50:17.587Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-21T19:17:04.453Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0.06
+        },
+        {
+          "timestamp": "2024-04-17T16:15:07.87Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Ramin Halviatti",
+      "engineeringOwner": "Matthew Turner",
+      "pmOwner": "Haris Sohail",
+      "targetDate": "2025-06-25T00:00:00Z"
     },
     {
       "id": 6082,
@@ -4312,6 +4342,128 @@
       "targetDate": "2024-04-10T00:00:00Z"
     },
     {
+      "id": 6186,
+      "title": "D4APIs: Support for Azure API Management API Revisions",
+      "transitions": [
+        {
+          "timestamp": "2024-02-27T23:21:43.723Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-27T23:25:18.297Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-07-10T17:32:05.413Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 49.22
+        },
+        {
+          "timestamp": "2024-07-10T19:12:06.97Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-07-10T19:12:15.973Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-08-12T18:48:43.01Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Public to GA",
+          "duration": 0.07
+        },
+        {
+          "timestamp": "2024-11-12T18:52:29.31Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 0.04
+        },
+        {
+          "timestamp": "2024-11-12T18:57:24.167Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 0
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Haris Sohail",
+      "engineeringOwner": "Nasim Khanahmadliravi",
+      "pmOwner": "Haris Sohail",
+      "targetDate": "2024-11-06T00:00:00Z"
+    },
+    {
+      "id": 6227,
+      "title": "D4APIs: Support for API security testing with initial vendor (42Crunch)",
+      "transitions": [
+        {
+          "timestamp": "2024-02-27T23:38:09.033Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-27T23:38:31.98Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-02-28T18:55:46.41Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "private to Public - Ring 2",
+          "duration": 0.8
+        },
+        {
+          "timestamp": "2024-05-15T18:09:22.35Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "private to Public - Ring 2",
+          "toColumn": "Done",
+          "duration": 14.43
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Haris Sohail",
+      "engineeringOwner": "Angkana Rattanasouk",
+      "pmOwner": "Haris Sohail",
+      "targetDate": "2024-04-19T00:00:00Z"
+    },
+    {
       "id": 6191,
       "title": "D4APIs: Support for multi-regional Azure API Management gateways",
       "transitions": [
@@ -4440,11 +4592,11 @@
       "targetDate": "2025-06-30T00:00:00Z"
     },
     {
-      "id": 6186,
-      "title": "D4APIs: Support for Azure API Management API Revisions",
+      "id": 6263,
+      "title": "D4APIs: Build plan to address post GA feedback on high pricing for D4APIs CWP SKUs",
       "transitions": [
         {
-          "timestamp": "2024-02-27T23:21:43.723Z",
+          "timestamp": "2024-02-28T02:33:57.35Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -4452,76 +4604,36 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-02-27T23:25:18.297Z",
+          "timestamp": "2024-02-28T02:34:05.587Z",
           "fromState": "New",
-          "toState": "New",
+          "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-07-10T17:32:05.413Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 49.22
-        },
-        {
-          "timestamp": "2024-07-10T19:12:06.97Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-07-10T19:12:15.973Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-08-12T18:48:43.01Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Public to GA",
-          "duration": 0.07
-        },
-        {
-          "timestamp": "2024-11-12T18:52:29.31Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
           "toColumn": "Post-GA",
-          "duration": 0.04
+          "duration": 0
         },
         {
-          "timestamp": "2024-11-12T18:57:24.167Z",
+          "timestamp": "2024-03-20T11:04:12.647Z",
           "fromState": "Active",
           "toState": "Done",
           "fromColumn": "Post-GA",
           "toColumn": "Done",
-          "duration": 0
+          "duration": 20.72
         }
       ],
       "currentState": "Done",
       "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Haris Sohail",
-      "engineeringOwner": "Nasim Khanahmadliravi",
-      "pmOwner": "Haris Sohail",
-      "targetDate": "2024-11-06T00:00:00Z"
+      "createdBy": "Preetham Anand Naik",
+      "engineeringOwner": "Ramin Halviatti",
+      "pmOwner": "Preetham Anand Naik",
+      "targetDate": "2024-05-01T00:00:00Z"
     },
     {
-      "id": 6227,
-      "title": "D4APIs: Support for API security testing with initial vendor (42Crunch)",
+      "id": 6240,
+      "title": "D4APIs: Code2Cloud Mapping of APIs ",
       "transitions": [
         {
-          "timestamp": "2024-02-27T23:38:09.033Z",
+          "timestamp": "2024-02-27T23:44:28.8Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -4529,37 +4641,19 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-02-27T23:38:31.98Z",
+          "timestamp": "2024-07-17T15:52:54.813Z",
           "fromState": "New",
-          "toState": "Active",
+          "toState": "Removed",
           "fromColumn": "New",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-28T18:55:46.41Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Public to GA",
-          "toColumn": "private to Public - Ring 2",
-          "duration": 0.8
-        },
-        {
-          "timestamp": "2024-05-15T18:09:22.35Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "private to Public - Ring 2",
-          "toColumn": "Done",
-          "duration": 14.43
+          "duration": 92.25
         }
       ],
-      "currentState": "Done",
-      "currentColumn": "Done",
+      "currentState": "Removed",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Haris Sohail",
       "engineeringOwner": "Angkana Rattanasouk",
       "pmOwner": "Haris Sohail",
-      "targetDate": "2024-04-19T00:00:00Z"
+      "targetDate": "2024-06-30T00:00:00Z"
     },
     {
       "id": 6239,
@@ -4605,70 +4699,6 @@
       "engineeringOwner": "Angkana Rattanasouk",
       "pmOwner": "Haris Sohail",
       "targetDate": "2024-04-19T00:00:00Z"
-    },
-    {
-      "id": 6240,
-      "title": "D4APIs: Code2Cloud Mapping of APIs ",
-      "transitions": [
-        {
-          "timestamp": "2024-02-27T23:44:28.8Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-07-17T15:52:54.813Z",
-          "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "New",
-          "duration": 92.25
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Haris Sohail",
-      "engineeringOwner": "Angkana Rattanasouk",
-      "pmOwner": "Haris Sohail",
-      "targetDate": "2024-06-30T00:00:00Z"
-    },
-    {
-      "id": 6263,
-      "title": "D4APIs: Build plan to address post GA feedback on high pricing for D4APIs CWP SKUs",
-      "transitions": [
-        {
-          "timestamp": "2024-02-28T02:33:57.35Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-02-28T02:34:05.587Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Post-GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-20T11:04:12.647Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Post-GA",
-          "toColumn": "Done",
-          "duration": 20.72
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Preetham Anand Naik",
-      "engineeringOwner": "Ramin Halviatti",
-      "pmOwner": "Preetham Anand Naik",
-      "targetDate": "2024-05-01T00:00:00Z"
     },
     {
       "id": 6284,
@@ -4815,104 +4845,6 @@
       "targetDate": "2025-04-28T00:00:00Z"
     },
     {
-      "id": 6453,
-      "title": "Custom recommendations",
-      "transitions": [
-        {
-          "timestamp": "2024-03-06T09:42:33.827Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-06T09:42:39.747Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Public to GA",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Public to GA",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Yael Genut",
-      "targetDate": "2025-07-22T00:00:00Z"
-    },
-    {
-      "id": 6340,
-      "title": "Setup experience in Azure Portal",
-      "transitions": [
-        {
-          "timestamp": "2024-02-29T09:50:06.927Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-26T18:07:29.003Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0.07
-        },
-        {
-          "timestamp": "2024-03-27T09:55:49.21Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private - Ring 1",
-          "duration": 0.09
-        },
-        {
-          "timestamp": "2024-04-09T12:04:06.697Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private - Ring 1",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0.17
-        },
-        {
-          "timestamp": "2024-11-27T09:08:54.81Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "to Public - Ring 2",
-          "duration": 0.44
-        },
-        {
-          "timestamp": "2024-11-27T09:13:18.093Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-12-05T09:50:54.55Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 1.11
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Lior Arviv",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Lior Arviv",
-      "targetDate": "2024-12-08T00:00:00Z"
-    },
-    {
       "id": 6660,
       "title": "Storage region expansion- sensitivity scan in Azure ",
       "transitions": [
@@ -5019,6 +4951,112 @@
       "targetDate": "2024-03-06T00:00:00Z"
     },
     {
+      "id": 6453,
+      "title": "Custom recommendations",
+      "transitions": [
+        {
+          "timestamp": "2024-03-06T09:42:33.827Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-06T09:42:39.747Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-15T08:12:06.96Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Yael Genut",
+      "targetDate": "2025-07-22T00:00:00Z"
+    },
+    {
+      "id": 6340,
+      "title": "Setup experience in Azure Portal",
+      "transitions": [
+        {
+          "timestamp": "2024-02-29T09:50:06.927Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-26T18:07:29.003Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0.07
+        },
+        {
+          "timestamp": "2024-03-27T09:55:49.21Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private - Ring 1",
+          "duration": 0.09
+        },
+        {
+          "timestamp": "2024-04-09T12:04:06.697Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private - Ring 1",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.17
+        },
+        {
+          "timestamp": "2024-11-27T09:08:54.81Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0.44
+        },
+        {
+          "timestamp": "2024-11-27T09:13:18.093Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-12-05T09:50:54.55Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 1.11
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Lior Arviv",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Lior Arviv",
+      "targetDate": "2024-12-08T00:00:00Z"
+    },
+    {
       "id": 6659,
       "title": "Copilot in MDC - initial release for risk remediation in azure portal",
       "transitions": [
@@ -5061,10 +5099,18 @@
           "fromColumn": "Public to GA",
           "toColumn": "Post-GA",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-05-27T11:07:50.427Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Post-GA",
+          "toColumn": "Done",
+          "duration": 14.16
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Post-GA",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Asaf Nakash",
       "engineeringOwner": "Aviram Adiri",
@@ -5452,6 +5498,88 @@
       "targetDate": "2024-03-27T00:00:00Z"
     },
     {
+      "id": 6855,
+      "title": "DevOps: DevOps resources are now in Microsoft Cloud Security Benchmark (MCSB).",
+      "transitions": [
+        {
+          "timestamp": "2024-03-18T22:03:42.62Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-03-18T22:03:46.46Z",
+          "fromState": "New",
+          "toState": "Done",
+          "fromColumn": "New",
+          "toColumn": "Done",
+          "duration": 0
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Karen Dahmen",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Lara Goldstein",
+      "targetDate": "2024-03-18T00:00:00Z"
+    },
+    {
+      "id": 7080,
+      "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
+      "transitions": [
+        {
+          "timestamp": "2024-04-01T22:08:46.59Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-04-17T23:13:39.247Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Public to GA",
+          "duration": 0.21
+        },
+        {
+          "timestamp": "2024-05-29T00:09:55.51Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-05-29T00:10:00.76Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-06-05T17:02:16.84Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 7.7
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Karen Dahmen",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Charles Oxyer",
+      "targetDate": "2024-06-30T00:00:00Z"
+    },
+    {
       "id": 7082,
       "title": "DevOps: Next Gen MDC Sub-Assessment to Assessments. As a Security Admin, I have a contextualized risk-based view (1Q) for all DevOps recommendations and findings",
       "transitions": [
@@ -5582,168 +5710,6 @@
       "targetDate": "2024-12-16T00:00:00Z"
     },
     {
-      "id": 7080,
-      "title": "DevOps: To drive up adoption and usage of DevOps usage with DCSPM customers, launch in-product campaigns and embed DevOps configuration into DCSPM plan enablement flows.",
-      "transitions": [
-        {
-          "timestamp": "2024-04-01T22:08:46.59Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-17T23:13:39.247Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Public to GA",
-          "duration": 0.21
-        },
-        {
-          "timestamp": "2024-05-29T00:09:55.51Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-05-29T00:10:00.76Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-06-05T17:02:16.84Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 7.7
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Karen Dahmen",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Charles Oxyer",
-      "targetDate": "2024-06-30T00:00:00Z"
-    },
-    {
-      "id": 6855,
-      "title": "DevOps: DevOps resources are now in Microsoft Cloud Security Benchmark (MCSB).",
-      "transitions": [
-        {
-          "timestamp": "2024-03-18T22:03:42.62Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-03-18T22:03:46.46Z",
-          "fromState": "New",
-          "toState": "Done",
-          "fromColumn": "New",
-          "toColumn": "Done",
-          "duration": 0
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Karen Dahmen",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Lara Goldstein",
-      "targetDate": "2024-03-18T00:00:00Z"
-    },
-    {
-      "id": 7280,
-      "title": "DevOps: GA for all APEX requirements",
-      "transitions": [
-        {
-          "timestamp": "2024-04-19T18:27:40.377Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-05-29T00:27:35.167Z",
-          "fromState": "New",
-          "toState": "Done",
-          "fromColumn": "New",
-          "toColumn": "Done",
-          "duration": 6.51
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Mike Kippen",
-      "engineeringOwner": "Oleg Isakov",
-      "pmOwner": "John Tri Tran",
-      "targetDate": "2024-05-01T00:00:00Z"
-    },
-    {
-      "id": 7279,
-      "title": "DevOps: Migration to common MDC platforms (AKS, Keel, etc) ",
-      "transitions": [
-        {
-          "timestamp": "2024-04-19T17:51:14.337Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "Backlog",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-04-19T18:26:04.43Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Backlog",
-          "toColumn": "New",
-          "duration": 0.02
-        },
-        {
-          "timestamp": "2024-07-29T19:45:39.493Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 7.44
-        },
-        {
-          "timestamp": "2024-07-29T19:57:33.61Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "to Public - Ring 2",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-08-27T16:19:42.503Z",
-          "fromState": "Active",
-          "toState": "Removed",
-          "fromColumn": "to Public - Ring 2",
-          "duration": 0
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Mike Kippen",
-      "engineeringOwner": "Dmitry Ivanov",
-      "pmOwner": "Lara Goldstein",
-      "targetDate": "2024-12-31T00:00:00Z"
-    },
-    {
       "id": 7430,
       "title": "MDC Pre-Purchase Plan (P3)",
       "transitions": [
@@ -5869,6 +5835,115 @@
       "targetDate": "2024-08-28T00:00:00Z"
     },
     {
+      "id": 7279,
+      "title": "DevOps: Migration to common MDC platforms (AKS, Keel, etc) ",
+      "transitions": [
+        {
+          "timestamp": "2024-04-19T17:51:14.337Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "Backlog",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-04-19T18:26:04.43Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Backlog",
+          "toColumn": "New",
+          "duration": 0.02
+        },
+        {
+          "timestamp": "2024-07-29T19:45:39.493Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 7.44
+        },
+        {
+          "timestamp": "2024-07-29T19:57:33.61Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-08-27T16:19:42.503Z",
+          "fromState": "Active",
+          "toState": "Removed",
+          "fromColumn": "to Public - Ring 2",
+          "duration": 0
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Mike Kippen",
+      "engineeringOwner": "Dmitry Ivanov",
+      "pmOwner": "Lara Goldstein",
+      "targetDate": "2024-12-31T00:00:00Z"
+    },
+    {
+      "id": 7280,
+      "title": "DevOps: GA for all APEX requirements",
+      "transitions": [
+        {
+          "timestamp": "2024-04-19T18:27:40.377Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-05-29T00:27:35.167Z",
+          "fromState": "New",
+          "toState": "Done",
+          "fromColumn": "New",
+          "toColumn": "Done",
+          "duration": 6.51
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Mike Kippen",
+      "engineeringOwner": "Oleg Isakov",
+      "pmOwner": "John Tri Tran",
+      "targetDate": "2024-05-01T00:00:00Z"
+    },
+    {
+      "id": 7614,
+      "title": "Next-Gen MDC: Risk-based Secure Score",
+      "transitions": [
+        {
+          "timestamp": "2024-05-27T16:45:50.413Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-05-27T16:45:53.95Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Yael Genut",
+      "targetDate": "2025-09-01T00:00:00Z"
+    },
+    {
       "id": 8039,
       "title": "D4APIs: API Security Posture packaged within DCSPM as native offering ",
       "transitions": [
@@ -5978,37 +6053,8 @@
       "targetDate": "2025-04-28T00:00:00Z"
     },
     {
-      "id": 7614,
-      "title": "Next-Gen MDC: Risk-based Secure Score",
-      "transitions": [
-        {
-          "timestamp": "2024-05-27T16:45:50.413Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-05-27T16:45:53.95Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Yael Genut",
-      "targetDate": "2025-07-31T00:00:00Z"
-    },
-    {
       "id": 7763,
-      "title": "DevOps: Agentless code scanning | GA @ TBD",
+      "title": "DevOps: Agentless code scanning | PP update",
       "transitions": [
         {
           "timestamp": "2024-06-13T23:01:30.973Z",
@@ -6049,10 +6095,18 @@
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
           "duration": 23.87
+        },
+        {
+          "timestamp": "2025-06-02T18:40:57.073Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Public to GA",
+      "currentColumn": "to Public - Ring 2",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Karen Dahmen",
       "engineeringOwner": "Richard Tucker",
@@ -6224,54 +6278,25 @@
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Execution to private / Ring 1",
           "duration": 1.01
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Eyal Gur",
-      "engineeringOwner": "Idan Gutman",
-      "pmOwner": "Eyal Gur",
-      "targetDate": "2025-05-26T00:00:00Z"
-    },
-    {
-      "id": 8382,
-      "title": "Active user of resources with recommendations ",
-      "transitions": [
-        {
-          "timestamp": "2024-08-04T00:26:49.07Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "Backlog",
-          "duration": 0
         },
         {
-          "timestamp": "2024-08-04T14:06:28.163Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "Backlog",
-          "toColumn": "New",
-          "duration": 0.57
-        },
-        {
-          "timestamp": "2024-09-18T08:27:45.56Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 0.93
-        },
-        {
-          "timestamp": "2024-09-18T08:31:11.97Z",
-          "fromState": "New",
+          "timestamp": "2025-06-18T07:51:46.037Z",
+          "fromState": "Active",
           "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 14.95
         },
         {
-          "timestamp": "2025-01-28T19:04:10.067Z",
+          "timestamp": "2025-06-25T08:04:25.51Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.94
+        },
+        {
+          "timestamp": "2025-06-30T11:39:52.657Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private / Ring 1",
@@ -6282,10 +6307,10 @@
       "currentState": "Active",
       "currentColumn": "to Public - Ring 2",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Maayan Naaman Rand",
-      "engineeringOwner": "Haim Bendanan",
-      "pmOwner": "Maayan Naaman Rand",
-      "targetDate": "2025-07-31T00:00:00Z"
+      "createdBy": "Eyal Gur",
+      "engineeringOwner": "Idan Gutman",
+      "pmOwner": "Eyal Gur",
+      "targetDate": "2025-12-10T00:00:00Z"
     },
     {
       "id": 8135,
@@ -6370,6 +6395,59 @@
       "targetDate": "2026-12-30T00:00:00Z"
     },
     {
+      "id": 8382,
+      "title": "Active user of resources with recommendations ",
+      "transitions": [
+        {
+          "timestamp": "2024-08-04T00:26:49.07Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "Backlog",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-08-04T14:06:28.163Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "Backlog",
+          "toColumn": "New",
+          "duration": 0.57
+        },
+        {
+          "timestamp": "2024-09-18T08:27:45.56Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 0.93
+        },
+        {
+          "timestamp": "2024-09-18T08:31:11.97Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-01-28T19:04:10.067Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "to Public - Ring 2",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Maayan Naaman Rand",
+      "engineeringOwner": "Haim Bendanan",
+      "pmOwner": "Maayan Naaman Rand",
+      "targetDate": "2025-07-31T00:00:00Z"
+    },
+    {
       "id": 8431,
       "title": "Containers: AKS Resource Owner View",
       "transitions": [
@@ -6396,15 +6474,31 @@
           "fromColumn": "Execution to private / Ring 1",
           "toColumn": "to Public - Ring 2",
           "duration": 0.07
+        },
+        {
+          "timestamp": "2025-07-23T08:16:26.557Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Post-GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-23T08:16:28.717Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Post-GA",
+          "toColumn": "Public to GA",
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "to Public - Ring 2",
+      "currentColumn": "Public to GA",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Inbal Beitler",
       "engineeringOwner": "Moran Polack",
       "pmOwner": "Inbal Beitler",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "targetDate": "2025-07-24T00:00:00Z"
     },
     {
       "id": 8457,
@@ -6628,9 +6722,9 @@
       "currentColumn": "Public to GA",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Beatriss Kovernaig",
-      "engineeringOwner": "Miri Cohen",
-      "pmOwner": "Beatriss Kovernaig",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "engineeringOwner": "Dolev Tsuberi",
+      "pmOwner": "Haris Sohail",
+      "targetDate": "2025-08-01T00:00:00Z"
     },
     {
       "id": 8947,
@@ -6643,6 +6737,38 @@
           "fromColumn": null,
           "toColumn": "New",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-06-03T11:08:21.44Z",
+          "fromState": "New",
+          "toState": "Done",
+          "fromColumn": "New",
+          "toColumn": "Done",
+          "duration": 68.9
+        },
+        {
+          "timestamp": "2025-06-03T11:10:28.837Z",
+          "fromState": "Done",
+          "toState": "New",
+          "fromColumn": "Done",
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-03T11:41:05.107Z",
+          "fromState": "New",
+          "toState": "Done",
+          "fromColumn": "New",
+          "toColumn": "Done",
+          "duration": 0.02
+        },
+        {
+          "timestamp": "2025-06-03T11:43:22.013Z",
+          "fromState": "Done",
+          "toState": "New",
+          "fromColumn": "Done",
+          "toColumn": "New",
+          "duration": 0
         }
       ],
       "currentState": "New",
@@ -6651,52 +6777,7 @@
       "createdBy": "Noga Shemer",
       "engineeringOwner": "Noga Shemer",
       "pmOwner": "Noga Shemer",
-      "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 9622,
-      "title": "Excluding Databricks from DFS billing",
-      "transitions": [
-        {
-          "timestamp": "2024-10-13T16:20:13.36Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-06T09:20:05.887Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "to Public - Ring 2",
-          "duration": 23.71
-        },
-        {
-          "timestamp": "2024-11-06T09:20:11.753Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-13T08:43:07.73Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 6.97
-        }
-      ],
-      "currentState": "Done",
-      "currentColumn": "Done",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Aviv Mor",
-      "engineeringOwner": "Daniel Dahan",
-      "pmOwner": "Aviv Mor",
-      "targetDate": "2024-11-13T00:00:00Z"
+      "targetDate": "2025-09-30T00:00:00Z"
     },
     {
       "id": 9157,
@@ -6742,6 +6823,51 @@
       "engineeringOwner": "Arik Noyman",
       "pmOwner": "Arik Noyman",
       "targetDate": "2024-10-06T00:00:00Z"
+    },
+    {
+      "id": 9622,
+      "title": "Excluding Databricks from DFS billing",
+      "transitions": [
+        {
+          "timestamp": "2024-10-13T16:20:13.36Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-06T09:20:05.887Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "to Public - Ring 2",
+          "duration": 23.71
+        },
+        {
+          "timestamp": "2024-11-06T09:20:11.753Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-13T08:43:07.73Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 6.97
+        }
+      ],
+      "currentState": "Done",
+      "currentColumn": "Done",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Aviv Mor",
+      "engineeringOwner": "Daniel Dahan",
+      "pmOwner": "Aviv Mor",
+      "targetDate": "2024-11-13T00:00:00Z"
     },
     {
       "id": 9621,
@@ -6795,6 +6921,43 @@
       "engineeringOwner": "Itai Rosenblatt",
       "pmOwner": "Maayan Naaman Rand",
       "targetDate": "2025-04-23T00:00:00Z"
+    },
+    {
+      "id": 8963,
+      "title": "Advanced Hunting - Process Information",
+      "transitions": [
+        {
+          "timestamp": "2024-09-16T09:19:02.823Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-09-25T07:05:29.903Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-10-08T19:25:27.843Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "to Public - Ring 2",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Eran Shitrit",
+      "engineeringOwner": "Tomer Weinberger",
+      "pmOwner": "Eran Shitrit",
+      "targetDate": "2025-10-22T00:00:00Z"
     },
     {
       "id": 9684,
@@ -6863,14 +7026,14 @@
       "createdBy": "Beatriss Kovernaig",
       "engineeringOwner": "Shilo Ayalon",
       "pmOwner": "Beatriss Kovernaig",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "targetDate": "2025-07-30T00:00:00Z"
     },
     {
-      "id": 8963,
-      "title": "Advanced Hunting - Process Information",
+      "id": 10787,
+      "title": "DF-Storage malware scanning - on-upload blob filtering",
       "transitions": [
         {
-          "timestamp": "2024-09-16T09:19:02.823Z",
+          "timestamp": "2024-11-19T06:47:29.737Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -6878,7 +7041,7 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-09-25T07:05:29.903Z",
+          "timestamp": "2024-11-19T06:50:39.853Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
@@ -6886,127 +7049,77 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-10-08T19:25:27.843Z",
+          "timestamp": "2024-11-19T06:51:02.693Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Ready for Execution",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-19T06:51:05.873Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-19T15:41:26.927Z",
+          "fromState": "Active",
+          "toState": "New",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "Ready for Execution",
+          "duration": 0.37
+        },
+        {
+          "timestamp": "2024-11-19T15:41:42.707Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-01-01T09:12:21.237Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "Execution to private / Ring 1",
           "toColumn": "to Public - Ring 2",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "to Public - Ring 2",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Eran Shitrit",
-      "engineeringOwner": "Tomer Weinberger",
-      "pmOwner": "Eran Shitrit",
-      "targetDate": "2025-08-01T00:00:00Z"
-    },
-    {
-      "id": 9772,
-      "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
-      "transitions": [
-        {
-          "timestamp": "2024-10-27T07:01:13.483Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
+          "duration": 7.01
         },
         {
-          "timestamp": "2024-10-27T07:01:29.057Z",
-          "fromState": "New",
+          "timestamp": "2025-03-26T09:23:49.46Z",
+          "fromState": "Active",
           "toState": "Active",
-          "fromColumn": "New",
+          "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
-          "duration": 0
+          "duration": 75.41
         },
         {
-          "timestamp": "2024-11-11T17:02:29.333Z",
+          "timestamp": "2025-05-28T08:20:04.11Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 22.02
+        },
+        {
+          "timestamp": "2025-06-03T08:28:11.5Z",
           "fromState": "Active",
           "toState": "Done",
-          "fromColumn": "Public to GA",
+          "fromColumn": "Post-GA",
           "toColumn": "Done",
-          "duration": 5.14
-        },
-        {
-          "timestamp": "2024-11-13T09:42:49.437Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Public to GA",
-          "duration": 1.69
-        },
-        {
-          "timestamp": "2024-11-17T06:38:25.25Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 3.86
+          "duration": 6.01
         }
       ],
       "currentState": "Done",
       "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Maya Herskovic",
-      "engineeringOwner": "Shilo Ayalon",
-      "pmOwner": "Melvyn Mildiner",
-      "targetDate": "2024-11-13T00:00:00Z"
-    },
-    {
-      "id": 10090,
-      "title": "Kubernetes host protection- Malware detection",
-      "transitions": [
-        {
-          "timestamp": "2024-11-04T15:33:52.793Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-04T15:33:59.223Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "to Public - Ring 2",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-19T12:33:22.87Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 13.22
-        },
-        {
-          "timestamp": "2025-03-26T09:11:50.703Z",
-          "fromState": "Active",
-          "toState": "Done",
-          "fromColumn": "Public to GA",
-          "toColumn": "Done",
-          "duration": 0.01
-        },
-        {
-          "timestamp": "2025-03-26T09:11:53.44Z",
-          "fromState": "Done",
-          "toState": "Active",
-          "fromColumn": "Done",
-          "toColumn": "Post-GA",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Post-GA",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Gal Fenigshtein",
-      "engineeringOwner": "Dana Peled",
-      "pmOwner": "Gal Fenigshtein",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "createdBy": "Yoav Frandzel",
+      "engineeringOwner": "Yoav Frandzel",
+      "pmOwner": "Eitan Bremler",
+      "targetDate": "2025-06-01T00:00:00Z"
     },
     {
       "id": 9880,
@@ -7115,11 +7228,11 @@
       "targetDate": "2025-02-28T00:00:00Z"
     },
     {
-      "id": 10787,
-      "title": "DF-Storage malware scanning - on-upload blob filtering",
+      "id": 10090,
+      "title": "Kubernetes host protection- Malware detection",
       "transitions": [
         {
-          "timestamp": "2024-11-19T06:47:29.737Z",
+          "timestamp": "2024-11-04T15:33:52.793Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7127,76 +7240,52 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-11-19T06:50:39.853Z",
+          "timestamp": "2024-11-04T15:33:59.223Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-19T06:51:02.693Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Ready for Execution",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-19T06:51:05.873Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2024-11-19T15:41:26.927Z",
-          "fromState": "Active",
-          "toState": "New",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "Ready for Execution",
-          "duration": 0.37
-        },
-        {
-          "timestamp": "2024-11-19T15:41:42.707Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-01-01T09:12:21.237Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
           "toColumn": "to Public - Ring 2",
-          "duration": 7.01
+          "duration": 0
         },
         {
-          "timestamp": "2025-03-26T09:23:49.46Z",
+          "timestamp": "2024-11-19T12:33:22.87Z",
           "fromState": "Active",
           "toState": "Active",
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
-          "duration": 75.41
+          "duration": 13.22
+        },
+        {
+          "timestamp": "2025-03-26T09:11:50.703Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 0.01
+        },
+        {
+          "timestamp": "2025-03-26T09:11:53.44Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Post-GA",
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Public to GA",
+      "currentColumn": "Post-GA",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Yoav Frandzel",
-      "engineeringOwner": "Yoav Frandzel",
-      "pmOwner": "Eitan Bremler",
-      "targetDate": "2025-06-01T00:00:00Z"
+      "createdBy": "Gal Fenigshtein",
+      "engineeringOwner": "Dana Peled",
+      "pmOwner": "Gal Fenigshtein",
+      "targetDate": "2025-09-15T00:00:00Z"
     },
     {
-      "id": 11004,
-      "title": "Next-Gen MDC: Cloud Initiative",
+      "id": 9772,
+      "title": "Latest CIS K8s benchmarks/standards (EY mapping)",
       "transitions": [
         {
-          "timestamp": "2024-11-23T07:56:23.193Z",
+          "timestamp": "2024-10-27T07:01:13.483Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7204,21 +7293,45 @@
           "duration": 0
         },
         {
-          "timestamp": "2024-11-23T07:56:26.253Z",
+          "timestamp": "2024-10-27T07:01:29.057Z",
           "fromState": "New",
           "toState": "Active",
           "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
+          "toColumn": "Public to GA",
           "duration": 0
+        },
+        {
+          "timestamp": "2024-11-11T17:02:29.333Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 5.14
+        },
+        {
+          "timestamp": "2024-11-13T09:42:49.437Z",
+          "fromState": "Done",
+          "toState": "Active",
+          "fromColumn": "Done",
+          "toColumn": "Public to GA",
+          "duration": 1.69
+        },
+        {
+          "timestamp": "2024-11-17T06:38:25.25Z",
+          "fromState": "Active",
+          "toState": "Done",
+          "fromColumn": "Public to GA",
+          "toColumn": "Done",
+          "duration": 3.86
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
+      "currentState": "Done",
+      "currentColumn": "Done",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Arik Noyman",
-      "pmOwner": "Noa Rifinski",
-      "targetDate": "2025-07-30T00:00:00Z"
+      "createdBy": "Maya Herskovic",
+      "engineeringOwner": "Shilo Ayalon",
+      "pmOwner": "Melvyn Mildiner",
+      "targetDate": "2024-11-13T00:00:00Z"
     },
     {
       "id": 11750,
@@ -7248,35 +7361,6 @@
       "engineeringOwner": "Shilo Ayalon",
       "pmOwner": "Inbal Beitler",
       "targetDate": "2025-11-26T00:00:00Z"
-    },
-    {
-      "id": 11640,
-      "title": "Next-Gen MDC: Overview Dashboard",
-      "transitions": [
-        {
-          "timestamp": "2025-01-06T11:27:04.563Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-03-31T14:07:14.073Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Lior Arviv",
-      "engineeringOwner": "Tal Cohen",
-      "pmOwner": "Lior Arviv",
-      "targetDate": "2025-07-10T00:00:00Z"
     },
     {
       "id": 11767,
@@ -7312,6 +7396,35 @@
       "engineeringOwner": "Moran Polack",
       "pmOwner": "Tomer Spivak",
       "targetDate": "2025-02-27T00:00:00Z"
+    },
+    {
+      "id": 11640,
+      "title": "Next-Gen MDC: Overview Dashboard",
+      "transitions": [
+        {
+          "timestamp": "2025-01-06T11:27:04.563Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-03-31T14:07:14.073Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Lior Arviv",
+      "engineeringOwner": "Tal Cohen",
+      "pmOwner": "Lior Arviv",
+      "targetDate": "2025-08-06T00:00:00Z"
     },
     {
       "id": 11109,
@@ -7367,6 +7480,35 @@
       "targetDate": "2025-05-05T00:00:00Z"
     },
     {
+      "id": 11004,
+      "title": "Next-Gen MDC: Cloud Initiative",
+      "transitions": [
+        {
+          "timestamp": "2024-11-23T07:56:23.193Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2024-11-23T07:56:26.253Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Tal Rosler",
+      "targetDate": "2025-09-01T00:00:00Z"
+    },
+    {
       "id": 11787,
       "title": "New VA/recommendations experience SCC/MDC",
       "transitions": [
@@ -7400,60 +7542,6 @@
       "engineeringOwner": "Moran Polack",
       "pmOwner": "Tomer Spivak",
       "targetDate": "2025-02-27T00:00:00Z"
-    },
-    {
-      "id": 11797,
-      "title": "Unified vulnerability experience in SCC",
-      "transitions": [
-        {
-          "timestamp": "2025-01-09T18:57:59.863Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-03-18T16:37:24.73Z",
-          "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "New",
-          "duration": 6.42
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Shahar Bahat",
-      "engineeringOwner": "Amit Aviram",
-      "pmOwner": "Shahar Bahat",
-      "targetDate": "2025-03-23T00:00:00Z"
-    },
-    {
-      "id": 11798,
-      "title": "Secrets recommendations without sub assessments",
-      "transitions": [
-        {
-          "timestamp": "2025-01-09T19:02:42.48Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-03-25T14:41:00.853Z",
-          "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "New",
-          "duration": 6.09
-        }
-      ],
-      "currentState": "Removed",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Shahar Bahat",
-      "engineeringOwner": "Dana Peled",
-      "pmOwner": "Shahar Bahat",
-      "targetDate": "2025-03-30T00:00:00Z"
     },
     {
       "id": 11796,
@@ -7522,32 +7610,11 @@
       "targetDate": "2025-05-22T00:00:00Z"
     },
     {
-      "id": 11801,
-      "title": "Serverless MVP",
+      "id": 11797,
+      "title": "Unified vulnerability experience in SCC",
       "transitions": [
         {
-          "timestamp": "2025-01-09T19:10:25.71Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "New",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Shahar Bahat",
-      "engineeringOwner": "Yossi Haber",
-      "pmOwner": "Shahar Bahat",
-      "targetDate": "2025-05-31T00:00:00Z"
-    },
-    {
-      "id": 11802,
-      "title": "DevOps: Agentless secret scanning in ADO and GitHub | pP",
-      "transitions": [
-        {
-          "timestamp": "2025-01-09T23:37:25.207Z",
+          "timestamp": "2025-01-09T18:57:59.863Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7555,29 +7622,102 @@
           "duration": 0
         },
         {
-          "timestamp": "2025-01-10T20:01:53.577Z",
+          "timestamp": "2025-03-18T16:37:24.73Z",
+          "fromState": "New",
+          "toState": "Removed",
+          "fromColumn": "New",
+          "duration": 6.42
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Shahar Bahat",
+      "engineeringOwner": "Amit Aviram",
+      "pmOwner": "Shahar Bahat",
+      "targetDate": "2025-03-23T00:00:00Z"
+    },
+    {
+      "id": 11798,
+      "title": "Secrets recommendations without sub assessments",
+      "transitions": [
+        {
+          "timestamp": "2025-01-09T19:02:42.48Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-03-25T14:41:00.853Z",
+          "fromState": "New",
+          "toState": "Removed",
+          "fromColumn": "New",
+          "duration": 6.09
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Shahar Bahat",
+      "engineeringOwner": "Dana Peled",
+      "pmOwner": "Shahar Bahat",
+      "targetDate": "2025-03-30T00:00:00Z"
+    },
+    {
+      "id": 11811,
+      "title": "Next-Gen MDC: Unified RBAC and Scopes",
+      "transitions": [
+        {
+          "timestamp": "2025-01-13T08:58:40.457Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-01-15T09:10:42.64Z",
           "fromState": "New",
           "toState": "New",
           "fromColumn": "New",
           "toColumn": "Ready for Execution",
-          "duration": 0.85
-        },
-        {
-          "timestamp": "2025-03-18T15:56:45.777Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 33.71
+          "duration": 0
         }
       ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
+      "currentState": "New",
+      "currentColumn": "Ready for Execution",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Eitan Shteinberg",
-      "engineeringOwner": "Amgad Alaa",
-      "pmOwner": "Eitan Shteinberg",
-      "targetDate": "2025-04-27T21:00:00Z"
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-08-06T00:00:00Z"
+    },
+    {
+      "id": 11812,
+      "title": "COBRA platform for Stateful Detections",
+      "transitions": [
+        {
+          "timestamp": "2025-01-13T12:35:02.447Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-03-19T07:11:25.03Z",
+          "fromState": "New",
+          "toState": "Removed",
+          "fromColumn": "New",
+          "duration": 64.76
+        }
+      ],
+      "currentState": "Removed",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Eyal Gur",
+      "engineeringOwner": "Vladi Lyga",
+      "pmOwner": "Eyal Gur",
+      "targetDate": "2025-03-31T00:00:00Z"
     },
     {
       "id": 11800,
@@ -7625,11 +7765,11 @@
       "targetDate": "2025-02-03T00:00:00Z"
     },
     {
-      "id": 11811,
-      "title": "Next-Gen MDC: Unified RBAC and Scopes",
+      "id": 11801,
+      "title": "Serverless MVP",
       "transitions": [
         {
-          "timestamp": "2025-01-13T08:58:40.457Z",
+          "timestamp": "2025-01-09T19:10:25.71Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7637,90 +7777,58 @@
           "duration": 0
         },
         {
-          "timestamp": "2025-01-15T09:10:42.64Z",
+          "timestamp": "2025-05-27T08:30:12.82Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 14.05
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Shahar Bahat",
+      "engineeringOwner": "Yossi Haber",
+      "pmOwner": "Shahar Bahat",
+      "targetDate": "2025-10-01T00:00:00Z"
+    },
+    {
+      "id": 11802,
+      "title": "DevOps: Agentless secret scanning in ADO and GitHub | pP",
+      "transitions": [
+        {
+          "timestamp": "2025-01-09T23:37:25.207Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-01-10T20:01:53.577Z",
           "fromState": "New",
           "toState": "New",
           "fromColumn": "New",
           "toColumn": "Ready for Execution",
-          "duration": 0
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "Ready for Execution",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Keren Carmeli",
-      "engineeringOwner": "Keren Damari",
-      "pmOwner": "Keren Carmeli",
-      "targetDate": "2025-05-29T00:00:00Z"
-    },
-    {
-      "id": 11812,
-      "title": "COBRA platform for Stateful Detections",
-      "transitions": [
-        {
-          "timestamp": "2025-01-13T12:35:02.447Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
+          "duration": 0.85
         },
         {
-          "timestamp": "2025-03-19T07:11:25.03Z",
+          "timestamp": "2025-03-18T15:56:45.777Z",
           "fromState": "New",
-          "toState": "Removed",
-          "fromColumn": "New",
-          "duration": 64.76
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 33.71
         }
       ],
-      "currentState": "Removed",
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Eyal Gur",
-      "engineeringOwner": "Vladi Lyga",
-      "pmOwner": "Eyal Gur",
-      "targetDate": "2025-03-31T00:00:00Z"
-    },
-    {
-      "id": 12035,
-      "title": "[Private] Integration with Disrupt - Sensitive Interface Isolation  ",
-      "transitions": [
-        {
-          "timestamp": "2025-01-16T11:56:41.273Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "New",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Daniel Davraev",
-      "engineeringOwner": "Yossi Haber",
-      "pmOwner": "Daniel Davraev",
-      "targetDate": "2025-07-01T00:00:00Z"
-    },
-    {
-      "id": 12030,
-      "title": "[Private] Secrets Scanning - Container image across the SDLC",
-      "transitions": [
-        {
-          "timestamp": "2025-01-16T11:55:27.76Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        }
-      ],
-      "currentState": "New",
-      "currentColumn": "New",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Daniel Davraev",
-      "engineeringOwner": "Shilo Ayalon",
-      "pmOwner": "Daniel Davraev",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "createdBy": "Eitan Shteinberg",
+      "engineeringOwner": "Amgad Alaa",
+      "pmOwner": "Eitan Shteinberg",
+      "targetDate": "2025-04-27T21:00:00Z"
     },
     {
       "id": 11973,
@@ -7749,14 +7857,14 @@
       "createdBy": "Or Rapoport",
       "engineeringOwner": "Aviram Adiri",
       "pmOwner": "Or Rapoport",
-      "targetDate": "2025-07-30T00:00:00Z"
+      "targetDate": "2025-09-01T00:00:00Z"
     },
     {
-      "id": 12040,
-      "title": "[Private] Public API For Response Actions ",
+      "id": 12030,
+      "title": "[Private] Secrets Scanning - Container image across the SDLC",
       "transitions": [
         {
-          "timestamp": "2025-01-16T11:59:20.867Z",
+          "timestamp": "2025-01-16T11:55:27.76Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7768,9 +7876,38 @@
       "currentColumn": "New",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Daniel Davraev",
+      "engineeringOwner": "Shilo Ayalon",
+      "pmOwner": "Daniel Davraev",
+      "targetDate": "2025-09-30T00:00:00Z"
+    },
+    {
+      "id": 12035,
+      "title": "[Private] Sensitive Interface Isolation Response Action",
+      "transitions": [
+        {
+          "timestamp": "2025-01-16T11:56:41.273Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-23T13:43:23.37Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 29.17
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Daniel Davraev",
       "engineeringOwner": "Yossi Haber",
       "pmOwner": "Daniel Davraev",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "targetDate": "2025-10-31T00:00:00Z"
     },
     {
       "id": 12187,
@@ -7841,11 +7978,11 @@
       "targetDate": "2025-05-28T00:00:00Z"
     },
     {
-      "id": 12382,
-      "title": "D4APIs: Scanning for API secrets in Defender for Cloud",
+      "id": 12040,
+      "title": "[Private] Public API For Response Actions ",
       "transitions": [
         {
-          "timestamp": "2025-02-10T18:48:24.99Z",
+          "timestamp": "2025-01-16T11:59:20.867Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -7856,121 +7993,10 @@
       "currentState": "New",
       "currentColumn": "New",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Preetham Anand Naik",
-      "engineeringOwner": "Adit Dalvi",
-      "pmOwner": "Preetham Anand Naik",
-      "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 12337,
-      "title": "Internet Exposure Analysis - Trusted IPs",
-      "transitions": [
-        {
-          "timestamp": "2025-02-07T13:23:39.307Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-02-07T13:23:42.317Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Tal Rosler",
-      "engineeringOwner": "Miri Kreitenberger",
-      "pmOwner": "Preetham Anand Naik",
-      "targetDate": "2025-06-24T00:00:00Z"
-    },
-    {
-      "id": 12361,
-      "title": "DF Storage: Index tags enhancements ",
-      "transitions": [
-        {
-          "timestamp": "2025-02-10T10:28:58.247Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-03-04T11:53:33.077Z",
-          "fromState": "New",
-          "toState": "New",
-          "fromColumn": "New",
-          "toColumn": "Ready for Execution",
-          "duration": 6.9
-        },
-        {
-          "timestamp": "2025-03-25T08:20:44.29Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "Ready for Execution",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 20.85
-        },
-        {
-          "timestamp": "2025-04-02T08:12:03.58Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "Execution to private / Ring 1",
-          "toColumn": "to Public - Ring 2",
-          "duration": 6.98
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "to Public - Ring 2",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Eitan Bremler",
-      "engineeringOwner": "Yoav Frandzel",
-      "pmOwner": "Eitan Bremler",
-      "targetDate": "2025-06-30T00:00:00Z"
-    },
-    {
-      "id": 12635,
-      "title": "AI-SPM in GCP",
-      "transitions": [
-        {
-          "timestamp": "2025-03-03T13:27:05.373Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-04-23T08:00:18.9Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "to Public - Ring 2",
-          "duration": 1.98
-        },
-        {
-          "timestamp": "2025-05-13T07:11:49.027Z",
-          "fromState": "Active",
-          "toState": "Active",
-          "fromColumn": "to Public - Ring 2",
-          "toColumn": "Public to GA",
-          "duration": 0
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Public to GA",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Asaf Nakash",
-      "engineeringOwner": "Itai Rosenblatt",
-      "pmOwner": "Asaf Nakash",
-      "targetDate": "2025-08-01T00:00:00Z"
+      "createdBy": "Daniel Davraev",
+      "engineeringOwner": "Yossi Haber",
+      "pmOwner": "Daniel Davraev",
+      "targetDate": "2025-12-31T00:00:00Z"
     },
     {
       "id": 12188,
@@ -8018,11 +8044,130 @@
       "targetDate": "2025-05-13T00:00:00Z"
     },
     {
-      "id": 12875,
-      "title": "CIEM: EPM code migration for existing MDC value",
+      "id": 12635,
+      "title": "AI-SPM in GCP",
       "transitions": [
         {
-          "timestamp": "2025-03-18T12:11:06.413Z",
+          "timestamp": "2025-03-03T13:27:05.373Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-04-23T08:00:18.9Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "to Public - Ring 2",
+          "duration": 1.98
+        },
+        {
+          "timestamp": "2025-05-13T07:11:49.027Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Public to GA",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Asaf Nakash",
+      "engineeringOwner": "Itai Rosenblatt",
+      "pmOwner": "Asaf Nakash",
+      "targetDate": "2025-08-01T00:00:00Z"
+    },
+    {
+      "id": 12337,
+      "title": "Internet Exposure Analysis - Trusted IPs",
+      "transitions": [
+        {
+          "timestamp": "2025-02-07T13:23:39.307Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-02-07T13:23:42.317Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Miri Kreitenberger",
+      "pmOwner": "Preetham Anand Naik",
+      "targetDate": "2025-08-13T00:00:00Z"
+    },
+    {
+      "id": 12361,
+      "title": "DF Storage: Index tags enhancements ",
+      "transitions": [
+        {
+          "timestamp": "2025-02-10T10:28:58.247Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-03-04T11:53:33.077Z",
+          "fromState": "New",
+          "toState": "New",
+          "fromColumn": "New",
+          "toColumn": "Ready for Execution",
+          "duration": 6.9
+        },
+        {
+          "timestamp": "2025-03-25T08:20:44.29Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "Ready for Execution",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 20.85
+        },
+        {
+          "timestamp": "2025-04-02T08:12:03.58Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 6.98
+        },
+        {
+          "timestamp": "2025-06-29T11:03:18.993Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 4.11
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Public to GA",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Eitan Bremler",
+      "engineeringOwner": "Yoav Frandzel",
+      "pmOwner": "Eitan Bremler",
+      "targetDate": "2025-09-01T00:00:00Z"
+    },
+    {
+      "id": 12382,
+      "title": "D4APIs: Scanning for API secrets in Defender for Cloud",
+      "transitions": [
+        {
+          "timestamp": "2025-02-10T18:48:24.99Z",
           "fromState": null,
           "toState": "New",
           "fromColumn": null,
@@ -8033,10 +8178,10 @@
       "currentState": "New",
       "currentColumn": "New",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Lara Goldstein",
-      "engineeringOwner": "Miri Kreitenberger",
-      "pmOwner": "Lara Goldstein",
-      "targetDate": "2025-08-29T00:00:00Z"
+      "createdBy": "Preetham Anand Naik",
+      "engineeringOwner": "Adit Dalvi",
+      "pmOwner": "Preetham Anand Naik",
+      "targetDate": "2025-06-30T00:00:00Z"
     },
     {
       "id": 13520,
@@ -8066,6 +8211,35 @@
       "engineeringOwner": "Amit Aviram",
       "pmOwner": "Shahar Bahat",
       "targetDate": "2025-05-04T00:00:00Z"
+    },
+    {
+      "id": 13525,
+      "title": "Exclude empty cloud storages from billing",
+      "transitions": [
+        {
+          "timestamp": "2025-05-06T09:50:58.27Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-05-13T07:37:03.73Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 6.91
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Maayan Naaman Rand",
+      "engineeringOwner": "Daniel Dahan",
+      "pmOwner": "Lior Tsalovich",
+      "targetDate": "2025-08-07T00:00:00Z"
     },
     {
       "id": 13193,
@@ -8102,36 +8276,7 @@
       "createdBy": "Tal Berdah",
       "engineeringOwner": "Tomer Levav",
       "pmOwner": "Tal Berdah",
-      "targetDate": "2025-06-15T00:00:00Z"
-    },
-    {
-      "id": 13525,
-      "title": "Exclude  empty cloud  storage  from billing",
-      "transitions": [
-        {
-          "timestamp": "2025-05-06T09:50:58.27Z",
-          "fromState": null,
-          "toState": "New",
-          "fromColumn": null,
-          "toColumn": "New",
-          "duration": 0
-        },
-        {
-          "timestamp": "2025-05-13T07:37:03.73Z",
-          "fromState": "New",
-          "toState": "Active",
-          "fromColumn": "New",
-          "toColumn": "Execution to private / Ring 1",
-          "duration": 6.91
-        }
-      ],
-      "currentState": "Active",
-      "currentColumn": "Execution to private / Ring 1",
-      "productArea": "CESEC-Shiproom",
-      "createdBy": "Maayan Naaman Rand",
-      "engineeringOwner": "Daniel Dahan",
-      "pmOwner": "Lior Tsalovich",
-      "targetDate": "2025-06-03T00:00:00Z"
+      "targetDate": "2025-08-12T00:00:00Z"
     },
     {
       "id": 13061,
@@ -8167,8 +8312,66 @@
       "productArea": "CESEC-Shiproom",
       "createdBy": "Haim Bendanan",
       "engineeringOwner": "Haim Bendanan",
-      "pmOwner": "Eran Shitrit",
-      "targetDate": "2025-05-22T00:00:00Z"
+      "pmOwner": "Lior Tsalovich",
+      "targetDate": "2025-08-04T00:00:00Z"
+    },
+    {
+      "id": 12875,
+      "title": "CIEM: EPM code migration for existing MDC value",
+      "transitions": [
+        {
+          "timestamp": "2025-03-18T12:11:06.413Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-25T16:51:38.463Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 64.18
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Lara Goldstein",
+      "engineeringOwner": "Miri Kreitenberger",
+      "pmOwner": "Lara Goldstein",
+      "targetDate": "2025-08-29T00:00:00Z"
+    },
+    {
+      "id": 13881,
+      "title": "Software inventory (SBOM) for Container images",
+      "transitions": [
+        {
+          "timestamp": "2025-06-03T06:46:32.317Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-03T06:47:02.497Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Beatriss Kovernaig",
+      "engineeringOwner": "Shilo Ayalon",
+      "pmOwner": "Beatriss Kovernaig",
+      "targetDate": "2025-06-30T00:00:00Z"
     },
     {
       "id": 13783,
@@ -8189,15 +8392,60 @@
           "fromColumn": "New",
           "toColumn": "to Public - Ring 2",
           "duration": 0
+        },
+        {
+          "timestamp": "2025-06-24T07:33:51.013Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "to Public - Ring 2",
+          "toColumn": "Public to GA",
+          "duration": 19.98
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Public to GA",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Dana Peled",
+      "engineeringOwner": "Dana Peled",
+      "pmOwner": "Aviv Mor",
+      "targetDate": "2025-09-28T00:00:00Z"
+    },
+    {
+      "id": 13819,
+      "title": "Support MDC Behaviors in Advanced Hunting",
+      "transitions": [
+        {
+          "timestamp": "2025-05-28T10:36:39.85Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-05-28T10:37:16.377Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-24T07:34:47.147Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0.68
         }
       ],
       "currentState": "Active",
       "currentColumn": "to Public - Ring 2",
       "productArea": "CESEC-Shiproom",
-      "createdBy": "Dana Peled",
-      "engineeringOwner": "Dana Peled",
-      "pmOwner": "Aviv Mor",
-      "targetDate": "2025-06-08T00:00:00Z"
+      "createdBy": "Eran Shitrit",
+      "engineeringOwner": "Maayan Kremer",
+      "pmOwner": "Eran Shitrit",
+      "targetDate": "2025-07-30T10:40:00Z"
     },
     {
       "id": 13593,
@@ -8234,15 +8482,23 @@
           "fromColumn": "to Public - Ring 2",
           "toColumn": "Public to GA",
           "duration": 7.14
+        },
+        {
+          "timestamp": "2025-07-01T09:36:09.85Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Public to GA",
+          "toColumn": "Post-GA",
+          "duration": 0
         }
       ],
       "currentState": "Active",
-      "currentColumn": "Public to GA",
+      "currentColumn": "Post-GA",
       "productArea": "CESEC-Shiproom",
       "createdBy": "Liran Levy",
       "engineeringOwner": "Lital Lechtman",
       "pmOwner": "Liran Levy",
-      "targetDate": "2025-06-30T00:00:00Z"
+      "targetDate": "2025-12-31T00:00:00Z"
     },
     {
       "id": 13550,
@@ -8262,13 +8518,371 @@
       "productArea": "CESEC-Shiproom",
       "createdBy": "Adi Shua Zucker",
       "engineeringOwner": "Eran Gonen",
-      "pmOwner": "Adi Shua Zucker",
+      "pmOwner": "Hadas Topor Cohen",
       "targetDate": "2025-06-30T00:00:00Z"
+    },
+    {
+      "id": 13931,
+      "title": "Defender for Storage malware scanning - support file shares",
+      "transitions": [
+        {
+          "timestamp": "2025-06-08T05:49:55.163Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-08T05:50:02.84Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Yoav Frandzel",
+      "engineeringOwner": "Yoav Frandzel",
+      "pmOwner": "Eitan Bremler",
+      "targetDate": "2025-09-30T00:00:00Z"
+    },
+    {
+      "id": 14085,
+      "title": "DevOps: Code to cloud mapping for IaC template to cloud resource leveraging build logs and LLMs",
+      "transitions": [
+        {
+          "timestamp": "2025-06-25T16:18:43.15Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-25T16:19:25.477Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Lara Goldstein",
+      "engineeringOwner": "Tomer Hoter",
+      "pmOwner": "Lara Goldstein",
+      "targetDate": "2025-08-04T00:00:00Z"
+    },
+    {
+      "id": 13892,
+      "title": "Defender for Storage antimalware automated response",
+      "transitions": [
+        {
+          "timestamp": "2025-06-04T10:43:27.707Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-04T10:44:49.503Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-07T12:36:59.503Z",
+          "fromState": "Active",
+          "toState": "Active",
+          "fromColumn": "Execution to private / Ring 1",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "to Public - Ring 2",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Yoav Frandzel",
+      "engineeringOwner": "Yoav Frandzel",
+      "pmOwner": "Eitan Bremler",
+      "targetDate": "2025-09-30T00:00:00Z"
+    },
+    {
+      "id": 14135,
+      "title": "Devops: Defender for Cloud CLI platform with MDVM",
+      "transitions": [
+        {
+          "timestamp": "2025-06-25T17:33:00.133Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-25T17:33:14.15Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "James Brotsos",
+      "engineeringOwner": "Richard Tucker",
+      "pmOwner": "James Brotsos",
+      "targetDate": "2025-08-29T00:00:00Z"
+    },
+    {
+      "id": 14157,
+      "title": "Secure AI Agents",
+      "transitions": [
+        {
+          "timestamp": "2025-06-30T10:50:25.83Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-06-30T11:48:19.6Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0.04
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Asaf Nakash",
+      "engineeringOwner": "Lital Lechtman",
+      "pmOwner": "Asaf Nakash",
+      "targetDate": "2025-08-31T00:00:00Z"
+    },
+    {
+      "id": 14220,
+      "title": "4 new regulatory standards",
+      "transitions": [
+        {
+          "timestamp": "2025-07-06T08:34:06.013Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-06T08:34:12.71Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "to Public - Ring 2",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "to Public - Ring 2",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Tal Rosler",
+      "engineeringOwner": "Arik Noyman",
+      "pmOwner": "Tal Rosler",
+      "targetDate": "2025-09-16T00:00:00Z"
+    },
+    {
+      "id": 14246,
+      "title": "Next-Gen MDC: Unified Cloud Configuration Management Platform",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T04:49:19.62Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14249,
+      "title": "Scoping in MSEM (Supporting MDI scoping)",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T05:00:19.79Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Bar Brownshtein",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14248,
+      "title": "Next-Gen MDC: Improved VMs scoping across Device Groups & Cloud Scopes",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T04:56:09.013Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14247,
+      "title": "Next-Gen MDC: Security Policies: CSPM policies",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T04:53:44.557Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Aviram Adiri",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14251,
+      "title": "Next-Gen MDC: Conditions in cloud scopes CRUD",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T05:06:11.273Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Keren Damari",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14252,
+      "title": "Regulatory Compliance for M1 (Supporting for UDS)",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T06:48:11.73Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Ariel Saghiv",
+      "engineeringOwner": "Ronny Keshet",
+      "pmOwner": "Ariel Saghiv",
+      "targetDate": "2025-10-20T00:00:00Z"
+    },
+    {
+      "id": 14250,
+      "title": "Scoping in MSEM (Supporting MDI scoping) - Critical Assets Protection",
+      "transitions": [
+        {
+          "timestamp": "2025-07-07T05:04:46.847Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        }
+      ],
+      "currentState": "New",
+      "currentColumn": "New",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Keren Carmeli",
+      "engineeringOwner": "Bar Brownshtein",
+      "pmOwner": "Keren Carmeli",
+      "targetDate": "2025-11-01T00:00:00Z"
+    },
+    {
+      "id": 14424,
+      "title": "GHAS and Defender Native Integration",
+      "transitions": [
+        {
+          "timestamp": "2025-07-17T06:14:26.843Z",
+          "fromState": null,
+          "toState": "New",
+          "fromColumn": null,
+          "toColumn": "New",
+          "duration": 0
+        },
+        {
+          "timestamp": "2025-07-17T06:14:41.44Z",
+          "fromState": "New",
+          "toState": "Active",
+          "fromColumn": "New",
+          "toColumn": "Execution to private / Ring 1",
+          "duration": 0
+        }
+      ],
+      "currentState": "Active",
+      "currentColumn": "Execution to private / Ring 1",
+      "productArea": "CESEC-Shiproom",
+      "createdBy": "Beatriss Kovernaig",
+      "engineeringOwner": "Roy Hadash",
+      "pmOwner": "Beatriss Kovernaig",
+      "targetDate": "2025-09-01T00:00:00Z"
     }
   ],
   "metadata": {
-    "lastUpdated": "2025-05-26T14:04:37.305Z",
+    "lastUpdated": "2025-07-28T08:35:50.685Z",
     "projectName": "CESEC-Shiproom",
-    "totalFeatures": 153
+    "totalFeatures": 169
   }
 }

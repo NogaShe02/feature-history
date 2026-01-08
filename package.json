@@ -5,8 +5,7 @@
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
-    "start": "node -r dotenv/config dist/index.js",
-    "dev": "ts-node -r dotenv/config src/index.ts",
+    "scenario": "ts-node -r dotenv/config src/scenario-query.ts",
     "serve": "http-server -c-1"
   },
   "keywords": [],

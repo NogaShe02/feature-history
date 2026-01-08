@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADO Query Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 0.95em;
+        }
+
+        .controls {
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .control-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .control-group label {
+            font-size: 0.85em;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .control-group input,
+        .control-group select {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.9em;
+            font-family: inherit;
+        }
+
+        .control-group input:focus,
+        .control-group select:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        button {
+            padding: 8px 16px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+            align-self: flex-end;
+            margin-top: 23px;
+        }
+
+        button:hover {
+            background: #5568d3;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .stat {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .stat-label {
+            font-size: 0.8em;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        .results-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .results-table thead {
+            background: #f8f9fa;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .results-table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            color: #333;
+            font-size: 0.9em;
+        }
+
+        .results-table td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 0.9em;
+        }
+
+        .results-table tbody tr:hover {
+            background: #f8f9fa;
+        }
+
+        .feature-title {
+            color: #667eea;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .feature-title:hover {
+            text-decoration: underline;
+        }
+
+        .state-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 600;
+        }
+
+        .state-active {
+            background: #d4edda;
+            color: #155724;
+        }
+
+        .state-resolved {
+            background: #cfe2ff;
+            color: #084298;
+        }
+
+        .state-closed {
+            background: #e2e3e5;
+            color: #383d41;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            border-radius: 6px;
+            margin: 20px;
+            border: 1px solid #f5c6cb;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .date-cell {
+            font-size: 0.85em;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .controls {
+                flex-direction: column;
+            }
+
+            .results-table {
+                font-size: 0.8em;
+            }
+
+            .results-table th,
+            .results-table td {
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔍 ADO Query Dashboard</h1>
+            <p>Query and filter features from your Azure DevOps project</p>
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="areaPath">Area Path</label>
+                <select id="areaPath">
+                    <option value="">All Areas</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="state">State</label>
+                <select id="state">
+                    <option value="">All States</option>
+                    <option value="New">New</option>
+                    <option value="Active">Active</option>
+                    <option value="Resolved">Resolved</option>
+                    <option value="Closed">Closed</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="searchTitle">Title (Search)</label>
+                <input type="text" id="searchTitle" placeholder="Search...">
+            </div>
+
+            <div class="control-group">
+                <label for="topResults">Top Results</label>
+                <input type="number" id="topResults" value="50" min="1" max="500">
+            </div>
+
+            <button onclick="executeQuery()">🔎 Query</button>
+        </div>
+
+        <div class="stats" id="stats" style="display: none;">
+            <div class="stat">
+                <div class="stat-label">Total Features</div>
+                <div class="stat-value" id="totalCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Active</div>
+                <div class="stat-value" id="activeCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Resolved</div>
+                <div class="stat-value" id="resolvedCount">0</div>
+            </div>
+            <div class="stat">
+                <div class="stat-label">Closed</div>
+                <div class="stat-value" id="closedCount">0</div>
+            </div>
+        </div>
+
+        <div class="content" id="content">
+            <p style="color: #999; text-align: center; padding: 40px;">
+                👆 Select filters above and click "Query" to load data
+            </p>
+        </div>
+    </div>
+
+    <script>
+        // Load area paths on startup
+        async function loadAreaPaths() {
+            try {
+                const response = await fetch('area-paths.json');
+                if (!response.ok) return;
+                
+                const data = await response.json();
+                const select = document.getElementById('areaPath');
+                
+                if (data.areaPaths && Array.isArray(data.areaPaths)) {
+                    data.areaPaths.forEach(path => {
+                        const option = document.createElement('option');
+                        option.value = path;
+                        option.textContent = path;
+                        select.appendChild(option);
+                    });
+                }
+            } catch (error) {
+                console.log('Area paths file not found - will be generated on first query');
+            }
+        }
+
+        async function executeQuery() {
+            const areaPath = document.getElementById('areaPath').value;
+            const state = document.getElementById('state').value;
+            const title = document.getElementById('searchTitle').value;
+            const top = parseInt(document.getElementById('topResults').value) || 50;
+
+            const content = document.getElementById('content');
+            content.innerHTML = '<div class="loading">⏳ Executing query...</div>';
+
+            try {
+                // In a real implementation, this would call your backend
+                // For now, we'll show instructions on how to run the query
+                const queryCmd = `npm run query`;
+                
+                content.innerHTML = `
+                    <div class="content">
+                        <h3>Query Information</h3>
+                        <p>To execute this query from the terminal, run:</p>
+                        <pre style="background: #f8f9fa; padding: 15px; border-radius: 6px; overflow-x: auto;">
+${queryCmd}</pre>
+                        <h3 style="margin-top: 30px;">Query Parameters</h3>
+                        <ul style="margin-left: 20px; line-height: 1.8;">
+                            <li><strong>Area Path:</strong> ${areaPath || 'All'}</li>
+                            <li><strong>State:</strong> ${state || 'All'}</li>
+                            <li><strong>Title Search:</strong> ${title || 'None'}</li>
+                            <li><strong>Top Results:</strong> ${top}</li>
+                        </ul>
+                        <p style="margin-top: 20px; color: #666; font-style: italic;">
+                            After running the query command, refresh this page to see the results.
+                        </p>
+                    </div>
+                `;
+            } catch (error) {
+                content.innerHTML = `<div class="error">❌ Error: ${error.message}</div>`;
+            }
+        }
+
+        // Load results if they exist
+        async function loadResults() {
+            try {
+                const response = await fetch('query-results-by-area.json');
+                if (!response.ok) return;
+
+                const data = await response.json();
+                displayResults(data);
+            } catch (error) {
+                console.log('Results not yet available');
+            }
+        }
+
+        function displayResults(data) {
+            const statsDiv = document.getElementById('stats');
+            const content = document.getElementById('content');
+
+            if (!data.features || data.features.length === 0) {
+                content.innerHTML = '<div class="no-results">📭 No features found matching your criteria</div>';
+                return;
+            }
+
+            // Update stats
+            const states = {};
+            data.features.forEach(f => {
+                states[f.state] = (states[f.state] || 0) + 1;
+            });
+
+            document.getElementById('totalCount').textContent = data.totalCount;
+            document.getElementById('activeCount').textContent = states['Active'] || 0;
+            document.getElementById('resolvedCount').textContent = states['Resolved'] || 0;
+            document.getElementById('closedCount').textContent = states['Closed'] || 0;
+            statsDiv.style.display = 'grid';
+
+            // Build table
+            let html = `
+                <h2>Features (${data.features.length} results)</h2>
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>State</th>
+                            <th>Area Path</th>
+                            <th>Assigned To</th>
+                            <th>Changed Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+            `;
+
+            data.features.forEach(feature => {
+                const stateClass = `state-${feature.state.toLowerCase().replace(/\s/g, '-')}`;
+                const changedDate = new Date(feature.changedDate).toLocaleDateString();
+                
+                html += `
+                    <tr>
+                        <td><strong>${feature.id}</strong></td>
+                        <td><a href="${feature.url}" target="_blank" class="feature-title">${feature.title}</a></td>
+                        <td><span class="state-badge ${stateClass}">${feature.state}</span></td>
+                        <td>${feature.areaPath}</td>
+                        <td>${feature.assignedTo}</td>
+                        <td class="date-cell">${changedDate}</td>
+                    </tr>
+                `;
+            });
+
+            html += `
+                    </tbody>
+                </table>
+            `;
+
+            content.innerHTML = html;
+        }
+
+        // Initialize on page load
+        window.addEventListener('load', () => {
+            loadAreaPaths();
+            loadResults();
+        });
+    </script>
+</body>
+</html>

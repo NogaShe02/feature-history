@@ -128,6 +128,11 @@ export class ADOClient {
             conditions.push(`[System.State] IN (${states.map(s => `'${s}'`).join(', ')})`);
         }
 
+        // Add area path condition
+        if (queryConditions?.areaPath) {
+            conditions.push(`[System.AreaPath] = '${queryConditions.areaPath}'`);
+        }
+
         // Add other conditions as needed
         if (queryConditions?.assignedTo) {
             conditions.push(`[System.AssignedTo] = '${queryConditions.assignedTo}'`);
